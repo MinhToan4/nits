@@ -8,3 +8,6 @@ pytest==9.2.0
 
 # Default pose backend; MediaPipe is optional at runtime.
 onnxruntime==1.31.0
+
+# Khung xương RTMPose (Halpe26)
+rtmlib==0.0.16
