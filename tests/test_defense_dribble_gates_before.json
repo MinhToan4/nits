@@ -1,0 +1,5064 @@
+[
+  {
+    "clip": "D1/mart570_dribble_low_right.mp4",
+    "result": {
+      "action": "D1",
+      "verdict": "KHONG_DU_DU_LIEU",
+      "errors": [],
+      "metrics": {
+        "segment_frames": [
+          0,
+          135
+        ],
+        "foot_events": {
+          "feet": {
+            "left": {
+              "contact_intervals": [],
+              "toe_off": [],
+              "heel_strike": [],
+              "reliability": 0.0,
+              "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit"
+            },
+            "right": {
+              "contact_intervals": [],
+              "toe_off": [],
+              "heel_strike": [],
+              "reliability": 0.0,
+              "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit"
+            }
+          },
+          "airborne": [],
+          "hip_apex_frame": null,
+          "primary_jump": null,
+          "reliability": 0.0,
+          "reason": "Multiple similarly prominent hip excursions; supply a single-jump segment",
+          "floor": {
+            "slope": -0.18467946436409272,
+            "intercept_px": 562.0541984734652,
+            "residual_torso": 0.1614920764518129
+          },
+          "assumptions": [
+            "Upright image vertical; no unobservable smooth camera motion. Single dominant jump.",
+            "Hip/sole velocity extrema estimate contact time; physical contact unverified."
+          ],
+          "torso_px": 136.40882511228992
+        }
+      },
+      "quality": {
+        "valid_frac": 0.8087145969498911,
+        "checks": {
+          "torso": {
+            "status": "unknown",
+            "reason": "Insufficient shoulders/hips",
+            "textbook_lines": [],
+            "tier": "P",
+            "core": false
+          },
+          "dribble_path": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              375,
+              376,
+              377,
+              383,
+              386,
+              389,
+              390,
+              391
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "knee_flexion": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              375,
+              376,
+              377,
+              383,
+              386,
+              389,
+              390,
+              391
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "head_pitch": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              390
+            ],
+            "tier": "R",
+            "core": true
+          },
+          "free_arm": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              391
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "elbow_pivot": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              376
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "trunk_lean": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              375
+            ],
+            "tier": "P",
+            "core": true
+          }
+        },
+        "tier": "P",
+        "event_is_proxy": true,
+        "interpolated_frac": 0.020043572984749455,
+        "unknown": [
+          "torso",
+          "dribble_path",
+          "knee_flexion",
+          "head_pitch",
+          "free_arm",
+          "elbow_pivot",
+          "trunk_lean"
+        ],
+        "core_evaluated": 0,
+        "core_total": 6,
+        "evaluable_P": 0,
+        "total_P": 5,
+        "min_evaluable_P": 2,
+        "coverage_threshold": 0.5,
+        "coverage_P_threshold": 0.5,
+        "quality_gate_passed": false,
+        "quality_gate_reason": "Required supported action/event proxy unavailable",
+        "verdict_scope": "Evaluated 2D proxies only; DUNG is not full certainty",
+        "policy_thresholds": {
+          "min_evaluable_P": {
+            "value": 2,
+            "unit": "checks",
+            "source": "heuristic - needs calibration"
+          },
+          "coverage_P_threshold": {
+            "value": 0.5,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          },
+          "evidence_medium": {
+            "value": 0.6,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          },
+          "evidence_high": {
+            "value": 0.85,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          }
+        },
+        "ball_runtime": {
+          "available": false,
+          "reason": "Ball disabled by --no-ball"
+        }
+      },
+      "unchecked": [
+        {
+          "check": "torso",
+          "rule": "torso",
+          "tier": "P",
+          "reason": "Insufficient shoulders/hips",
+          "textbook_lines": []
+        },
+        {
+          "check": "dribble_path",
+          "rule": "dribble_path",
+          "tier": "P",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            375,
+            376,
+            377,
+            383,
+            386,
+            389,
+            390,
+            391
+          ]
+        },
+        {
+          "check": "knee_flexion",
+          "rule": "knee_flexion",
+          "tier": "P",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            375,
+            376,
+            377,
+            383,
+            386,
+            389,
+            390,
+            391
+          ]
+        },
+        {
+          "check": "head_pitch",
+          "rule": "head_pitch",
+          "tier": "R",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            390
+          ]
+        },
+        {
+          "check": "free_arm",
+          "rule": "free_arm",
+          "tier": "P",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            391
+          ]
+        },
+        {
+          "check": "elbow_pivot",
+          "rule": "elbow_pivot",
+          "tier": "P",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            376
+          ]
+        },
+        {
+          "check": "trunk_lean",
+          "rule": "trunk_lean",
+          "tier": "P",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            375
+          ]
+        }
+      ],
+      "coverage": 0.0,
+      "coverage_P": 0.0,
+      "coverage_all": 0.0,
+      "evidence_level": "thap",
+      "evidence_note_vi": "Ch\u01b0a ki\u1ec3m tra: b\u1ed1i c\u1ea3nh ho\u1eb7c th\u1eddi \u0111i\u1ec3m s\u1ef1 ki\u1ec7n; m\u1ee9c b\u1eb1ng ch\u1ee9ng ch\u1ec9 m\u00f4 t\u1ea3 \u0111\u1ed9 ph\u1ee7 c\u1ee7a pose.",
+      "message_vi": "CH\u01afA \u0110\u1ee6 D\u1eee LI\u1ec6U v\u1edbi 0/5 ti\u00eau ch\u00ed \u0111o \u0111\u01b0\u1ee3c b\u1eb1ng khung x\u01b0\u01a1ng \u0111\u00e3 \u0111\u00e1nh gi\u00e1 v\u00ec ch\u1ea5t l\u01b0\u1ee3ng ho\u1eb7c s\u1ef1 ki\u1ec7n h\u00e0nh \u0111\u1ed9ng ch\u01b0a \u0111\u1ee7 tin c\u1eady; ch\u01b0a ki\u1ec3m tra: khung x\u01b0\u01a1ng ho\u1eb7c g\u00f3c nh\u00ecn, b\u1ed1i c\u1ea3nh ho\u1eb7c th\u1eddi \u0111i\u1ec3m s\u1ef1 ki\u1ec7n."
+    }
+  },
+  {
+    "clip": "D1/mart570_dribble_low_left.mp4",
+    "result": {
+      "action": "D1",
+      "verdict": "KHONG_DU_DU_LIEU",
+      "errors": [],
+      "metrics": {
+        "segment_frames": [
+          0,
+          110
+        ],
+        "foot_events": {
+          "feet": {
+            "left": {
+              "contact_intervals": [],
+              "toe_off": [],
+              "heel_strike": [],
+              "reliability": 0.0,
+              "reason": "Insufficient confident torso for pixel-to-torso normalization"
+            },
+            "right": {
+              "contact_intervals": [],
+              "toe_off": [],
+              "heel_strike": [],
+              "reliability": 0.0,
+              "reason": "Insufficient confident torso for pixel-to-torso normalization"
+            }
+          },
+          "airborne": [],
+          "hip_apex_frame": null,
+          "primary_jump": null,
+          "reliability": 0.0,
+          "reason": "Insufficient confident torso for pixel-to-torso normalization",
+          "floor": null,
+          "assumptions": [
+            "Upright image vertical; no unobservable smooth camera motion. Single dominant jump.",
+            "Hip/sole velocity extrema estimate contact time; physical contact unverified."
+          ]
+        }
+      },
+      "quality": {
+        "valid_frac": 0.48877005347593583,
+        "checks": {
+          "torso": {
+            "status": "unknown",
+            "reason": "Insufficient shoulders/hips",
+            "textbook_lines": [],
+            "tier": "P",
+            "core": false
+          },
+          "dribble_path": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              375,
+              376,
+              377,
+              383,
+              386,
+              389,
+              390,
+              391
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "knee_flexion": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              375,
+              376,
+              377,
+              383,
+              386,
+              389,
+              390,
+              391
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "head_pitch": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              390
+            ],
+            "tier": "R",
+            "core": true
+          },
+          "free_arm": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              391
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "elbow_pivot": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              376
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "trunk_lean": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              375
+            ],
+            "tier": "P",
+            "core": true
+          }
+        },
+        "tier": "P",
+        "event_is_proxy": true,
+        "interpolated_frac": 0.03582887700534759,
+        "unknown": [
+          "torso",
+          "dribble_path",
+          "knee_flexion",
+          "head_pitch",
+          "free_arm",
+          "elbow_pivot",
+          "trunk_lean"
+        ],
+        "core_evaluated": 0,
+        "core_total": 6,
+        "evaluable_P": 0,
+        "total_P": 5,
+        "min_evaluable_P": 2,
+        "coverage_threshold": 0.5,
+        "coverage_P_threshold": 0.5,
+        "quality_gate_passed": false,
+        "quality_gate_reason": "Required supported action/event proxy unavailable",
+        "verdict_scope": "Evaluated 2D proxies only; DUNG is not full certainty",
+        "policy_thresholds": {
+          "min_evaluable_P": {
+            "value": 2,
+            "unit": "checks",
+            "source": "heuristic - needs calibration"
+          },
+          "coverage_P_threshold": {
+            "value": 0.5,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          },
+          "evidence_medium": {
+            "value": 0.6,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          },
+          "evidence_high": {
+            "value": 0.85,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          }
+        },
+        "ball_runtime": {
+          "available": false,
+          "reason": "Ball disabled by --no-ball"
+        }
+      },
+      "unchecked": [
+        {
+          "check": "torso",
+          "rule": "torso",
+          "tier": "P",
+          "reason": "Insufficient shoulders/hips",
+          "textbook_lines": []
+        },
+        {
+          "check": "dribble_path",
+          "rule": "dribble_path",
+          "tier": "P",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            375,
+            376,
+            377,
+            383,
+            386,
+            389,
+            390,
+            391
+          ]
+        },
+        {
+          "check": "knee_flexion",
+          "rule": "knee_flexion",
+          "tier": "P",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            375,
+            376,
+            377,
+            383,
+            386,
+            389,
+            390,
+            391
+          ]
+        },
+        {
+          "check": "head_pitch",
+          "rule": "head_pitch",
+          "tier": "R",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            390
+          ]
+        },
+        {
+          "check": "free_arm",
+          "rule": "free_arm",
+          "tier": "P",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            391
+          ]
+        },
+        {
+          "check": "elbow_pivot",
+          "rule": "elbow_pivot",
+          "tier": "P",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            376
+          ]
+        },
+        {
+          "check": "trunk_lean",
+          "rule": "trunk_lean",
+          "tier": "P",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            375
+          ]
+        }
+      ],
+      "coverage": 0.0,
+      "coverage_P": 0.0,
+      "coverage_all": 0.0,
+      "evidence_level": "thap",
+      "evidence_note_vi": "Ch\u01b0a ki\u1ec3m tra: b\u1ed1i c\u1ea3nh ho\u1eb7c th\u1eddi \u0111i\u1ec3m s\u1ef1 ki\u1ec7n; m\u1ee9c b\u1eb1ng ch\u1ee9ng ch\u1ec9 m\u00f4 t\u1ea3 \u0111\u1ed9 ph\u1ee7 c\u1ee7a pose.",
+      "message_vi": "CH\u01afA \u0110\u1ee6 D\u1eee LI\u1ec6U v\u1edbi 0/5 ti\u00eau ch\u00ed \u0111o \u0111\u01b0\u1ee3c b\u1eb1ng khung x\u01b0\u01a1ng \u0111\u00e3 \u0111\u00e1nh gi\u00e1 v\u00ec ch\u1ea5t l\u01b0\u1ee3ng ho\u1eb7c s\u1ef1 ki\u1ec7n h\u00e0nh \u0111\u1ed9ng ch\u01b0a \u0111\u1ee7 tin c\u1eady; ch\u01b0a ki\u1ec3m tra: khung x\u01b0\u01a1ng ho\u1eb7c g\u00f3c nh\u00ecn, b\u1ed1i c\u1ea3nh ho\u1eb7c th\u1eddi \u0111i\u1ec3m s\u1ef1 ki\u1ec7n."
+    }
+  },
+  {
+    "clip": "D1/mart570_dribble_high.mp4",
+    "result": {
+      "action": "D1",
+      "verdict": "KHONG_DU_DU_LIEU",
+      "errors": [],
+      "metrics": {
+        "segment_frames": [
+          0,
+          145
+        ],
+        "foot_events": {
+          "feet": {
+            "left": {
+              "contact_intervals": [],
+              "toe_off": [],
+              "heel_strike": [],
+              "reliability": 0.0,
+              "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit"
+            },
+            "right": {
+              "contact_intervals": [],
+              "toe_off": [],
+              "heel_strike": [],
+              "reliability": 0.0,
+              "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit"
+            }
+          },
+          "airborne": [],
+          "hip_apex_frame": null,
+          "primary_jump": null,
+          "reliability": 0.0,
+          "reason": "Multiple similarly prominent hip excursions; supply a single-jump segment",
+          "floor": {
+            "slope": 0.01924496690910404,
+            "intercept_px": 321.6931849722357,
+            "residual_torso": 0.15450148556318805
+          },
+          "assumptions": [
+            "Upright image vertical; no unobservable smooth camera motion. Single dominant jump.",
+            "Hip/sole velocity extrema estimate contact time; physical contact unverified."
+          ],
+          "torso_px": 21.20990651647847
+        }
+      },
+      "quality": {
+        "valid_frac": 0.28924949290060853,
+        "checks": {
+          "torso": {
+            "status": "unknown",
+            "reason": "Insufficient shoulders/hips",
+            "textbook_lines": [],
+            "tier": "P",
+            "core": false
+          },
+          "dribble_path": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              375,
+              376,
+              377,
+              383,
+              386,
+              389,
+              390,
+              391
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "knee_flexion": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              375,
+              376,
+              377,
+              383,
+              386,
+              389,
+              390,
+              391
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "head_pitch": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              390
+            ],
+            "tier": "R",
+            "core": true
+          },
+          "free_arm": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              391
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "elbow_pivot": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              376
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "trunk_lean": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              375
+            ],
+            "tier": "P",
+            "core": true
+          }
+        },
+        "tier": "P",
+        "event_is_proxy": true,
+        "interpolated_frac": 0.05720081135902637,
+        "unknown": [
+          "torso",
+          "dribble_path",
+          "knee_flexion",
+          "head_pitch",
+          "free_arm",
+          "elbow_pivot",
+          "trunk_lean"
+        ],
+        "core_evaluated": 0,
+        "core_total": 6,
+        "evaluable_P": 0,
+        "total_P": 5,
+        "min_evaluable_P": 2,
+        "coverage_threshold": 0.5,
+        "coverage_P_threshold": 0.5,
+        "quality_gate_passed": false,
+        "quality_gate_reason": "Required supported action/event proxy unavailable",
+        "verdict_scope": "Evaluated 2D proxies only; DUNG is not full certainty",
+        "policy_thresholds": {
+          "min_evaluable_P": {
+            "value": 2,
+            "unit": "checks",
+            "source": "heuristic - needs calibration"
+          },
+          "coverage_P_threshold": {
+            "value": 0.5,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          },
+          "evidence_medium": {
+            "value": 0.6,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          },
+          "evidence_high": {
+            "value": 0.85,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          }
+        },
+        "ball_runtime": {
+          "available": false,
+          "reason": "Ball disabled by --no-ball"
+        }
+      },
+      "unchecked": [
+        {
+          "check": "torso",
+          "rule": "torso",
+          "tier": "P",
+          "reason": "Insufficient shoulders/hips",
+          "textbook_lines": []
+        },
+        {
+          "check": "dribble_path",
+          "rule": "dribble_path",
+          "tier": "P",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            375,
+            376,
+            377,
+            383,
+            386,
+            389,
+            390,
+            391
+          ]
+        },
+        {
+          "check": "knee_flexion",
+          "rule": "knee_flexion",
+          "tier": "P",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            375,
+            376,
+            377,
+            383,
+            386,
+            389,
+            390,
+            391
+          ]
+        },
+        {
+          "check": "head_pitch",
+          "rule": "head_pitch",
+          "tier": "R",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            390
+          ]
+        },
+        {
+          "check": "free_arm",
+          "rule": "free_arm",
+          "tier": "P",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            391
+          ]
+        },
+        {
+          "check": "elbow_pivot",
+          "rule": "elbow_pivot",
+          "tier": "P",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            376
+          ]
+        },
+        {
+          "check": "trunk_lean",
+          "rule": "trunk_lean",
+          "tier": "P",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            375
+          ]
+        }
+      ],
+      "coverage": 0.0,
+      "coverage_P": 0.0,
+      "coverage_all": 0.0,
+      "evidence_level": "thap",
+      "evidence_note_vi": "Ch\u01b0a ki\u1ec3m tra: b\u1ed1i c\u1ea3nh ho\u1eb7c th\u1eddi \u0111i\u1ec3m s\u1ef1 ki\u1ec7n; m\u1ee9c b\u1eb1ng ch\u1ee9ng ch\u1ec9 m\u00f4 t\u1ea3 \u0111\u1ed9 ph\u1ee7 c\u1ee7a pose.",
+      "message_vi": "CH\u01afA \u0110\u1ee6 D\u1eee LI\u1ec6U v\u1edbi 0/5 ti\u00eau ch\u00ed \u0111o \u0111\u01b0\u1ee3c b\u1eb1ng khung x\u01b0\u01a1ng \u0111\u00e3 \u0111\u00e1nh gi\u00e1 v\u00ec ch\u1ea5t l\u01b0\u1ee3ng ho\u1eb7c s\u1ef1 ki\u1ec7n h\u00e0nh \u0111\u1ed9ng ch\u01b0a \u0111\u1ee7 tin c\u1eady; ch\u01b0a ki\u1ec3m tra: khung x\u01b0\u01a1ng ho\u1eb7c g\u00f3c nh\u00ecn, b\u1ed1i c\u1ea3nh ho\u1eb7c th\u1eddi \u0111i\u1ec3m s\u1ef1 ki\u1ec7n."
+    }
+  },
+  {
+    "clip": "D1/mart570_dribble_crossover.mp4",
+    "result": {
+      "action": "D1",
+      "verdict": "KHONG_DU_DU_LIEU",
+      "errors": [],
+      "metrics": {
+        "torso_px": 46.552672515344064,
+        "gather_frame": 132,
+        "segment_frames": [
+          0,
+          132
+        ],
+        "foot_events": {
+          "feet": {
+            "left": {
+              "contact_intervals": [],
+              "toe_off": [],
+              "heel_strike": [],
+              "reliability": 0.0,
+              "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit"
+            },
+            "right": {
+              "contact_intervals": [],
+              "toe_off": [],
+              "heel_strike": [],
+              "reliability": 0.0,
+              "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit"
+            }
+          },
+          "airborne": [],
+          "hip_apex_frame": null,
+          "primary_jump": null,
+          "reliability": 0.0,
+          "reason": "Hip rise lacks matching lowest-sole lift and return; crouch, depth motion or feet fit unresolved",
+          "floor": {
+            "slope": -0.2977140611373996,
+            "intercept_px": 517.8085050132754,
+            "residual_torso": 0.39207152552137714
+          },
+          "assumptions": [
+            "Upright image vertical; no unobservable smooth camera motion. Single dominant jump.",
+            "Hip/sole velocity extrema estimate contact time; physical contact unverified."
+          ],
+          "torso_px": 46.667335827514655
+        }
+      },
+      "quality": {
+        "valid_frac": 0.9513184584178499,
+        "checks": {
+          "ball_position": {
+            "status": "unknown",
+            "reason": "No ball track: D1d front/central ball position and true bounce height unknown",
+            "textbook_lines": [
+              377,
+              389
+            ],
+            "tier": "B",
+            "core": false
+          },
+          "wrist_stiffness": {
+            "status": "unknown",
+            "reason": "COCO-17 lacks hand orientation/fingers: D1a stiff wrist is unobservable",
+            "textbook_lines": [
+              375,
+              376,
+              383
+            ],
+            "tier": "H",
+            "core": false
+          },
+          "ball_control": {
+            "status": "unknown",
+            "reason": "No ball track: D1b loss of control and actual hand transfer unknown",
+            "textbook_lines": [
+              386
+            ],
+            "tier": "B",
+            "core": false
+          },
+          "dribble_path": {
+            "status": "unknown",
+            "reason": "No supported up/down wrist cycle; not proof of absent dribbling",
+            "textbook_lines": [
+              375,
+              376,
+              377,
+              383,
+              386,
+              389,
+              390,
+              391
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "knee_flexion": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              375,
+              376,
+              377,
+              383,
+              386,
+              389,
+              390,
+              391
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "head_pitch": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              390
+            ],
+            "tier": "R",
+            "core": true
+          },
+          "free_arm": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              391
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "elbow_pivot": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              376
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "trunk_lean": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              375
+            ],
+            "tier": "P",
+            "core": true
+          }
+        },
+        "tier": "P",
+        "event_is_proxy": true,
+        "interpolated_frac": 0.01460446247464503,
+        "unknown": [
+          "ball_position",
+          "wrist_stiffness",
+          "ball_control",
+          "dribble_path",
+          "knee_flexion",
+          "head_pitch",
+          "free_arm",
+          "elbow_pivot",
+          "trunk_lean"
+        ],
+        "core_evaluated": 0,
+        "core_total": 6,
+        "evaluable_P": 0,
+        "total_P": 5,
+        "min_evaluable_P": 2,
+        "coverage_threshold": 0.5,
+        "coverage_P_threshold": 0.5,
+        "quality_gate_passed": false,
+        "quality_gate_reason": "Required supported action/event proxy unavailable",
+        "verdict_scope": "Evaluated 2D proxies only; DUNG is not full certainty",
+        "policy_thresholds": {
+          "min_evaluable_P": {
+            "value": 2,
+            "unit": "checks",
+            "source": "heuristic - needs calibration"
+          },
+          "coverage_P_threshold": {
+            "value": 0.5,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          },
+          "evidence_medium": {
+            "value": 0.6,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          },
+          "evidence_high": {
+            "value": 0.85,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          }
+        },
+        "ball_runtime": {
+          "available": false,
+          "reason": "Ball disabled by --no-ball"
+        }
+      },
+      "unchecked": [
+        {
+          "check": "ball_position",
+          "rule": "ball_position",
+          "tier": "B",
+          "reason": "No ball track: D1d front/central ball position and true bounce height unknown",
+          "textbook_lines": [
+            377,
+            389
+          ]
+        },
+        {
+          "check": "wrist_stiffness",
+          "rule": "wrist_stiffness",
+          "tier": "H",
+          "reason": "COCO-17 lacks hand orientation/fingers: D1a stiff wrist is unobservable",
+          "textbook_lines": [
+            375,
+            376,
+            383
+          ]
+        },
+        {
+          "check": "ball_control",
+          "rule": "ball_control",
+          "tier": "B",
+          "reason": "No ball track: D1b loss of control and actual hand transfer unknown",
+          "textbook_lines": [
+            386
+          ]
+        },
+        {
+          "check": "dribble_path",
+          "rule": "dribble_path",
+          "tier": "P",
+          "reason": "No supported up/down wrist cycle; not proof of absent dribbling",
+          "textbook_lines": [
+            375,
+            376,
+            377,
+            383,
+            386,
+            389,
+            390,
+            391
+          ]
+        },
+        {
+          "check": "knee_flexion",
+          "rule": "knee_flexion",
+          "tier": "P",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            375,
+            376,
+            377,
+            383,
+            386,
+            389,
+            390,
+            391
+          ]
+        },
+        {
+          "check": "head_pitch",
+          "rule": "head_pitch",
+          "tier": "R",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            390
+          ]
+        },
+        {
+          "check": "free_arm",
+          "rule": "free_arm",
+          "tier": "P",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            391
+          ]
+        },
+        {
+          "check": "elbow_pivot",
+          "rule": "elbow_pivot",
+          "tier": "P",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            376
+          ]
+        },
+        {
+          "check": "trunk_lean",
+          "rule": "trunk_lean",
+          "tier": "P",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            375
+          ]
+        }
+      ],
+      "coverage": 0.0,
+      "coverage_P": 0.0,
+      "coverage_all": 0.0,
+      "evidence_level": "thap",
+      "evidence_note_vi": "Ch\u01b0a ki\u1ec3m tra: b\u00f3ng, b\u00e0n tay/ng\u00f3n tay, b\u1ed1i c\u1ea3nh ho\u1eb7c th\u1eddi \u0111i\u1ec3m s\u1ef1 ki\u1ec7n; m\u1ee9c b\u1eb1ng ch\u1ee9ng ch\u1ec9 m\u00f4 t\u1ea3 \u0111\u1ed9 ph\u1ee7 c\u1ee7a pose.",
+      "message_vi": "CH\u01afA \u0110\u1ee6 D\u1eee LI\u1ec6U v\u1edbi 0/5 ti\u00eau ch\u00ed \u0111o \u0111\u01b0\u1ee3c b\u1eb1ng khung x\u01b0\u01a1ng \u0111\u00e3 \u0111\u00e1nh gi\u00e1 v\u00ec ch\u1ea5t l\u01b0\u1ee3ng ho\u1eb7c s\u1ef1 ki\u1ec7n h\u00e0nh \u0111\u1ed9ng ch\u01b0a \u0111\u1ee7 tin c\u1eady; ch\u01b0a ki\u1ec3m tra: khung x\u01b0\u01a1ng ho\u1eb7c g\u00f3c nh\u00ecn, b\u00f3ng, b\u00e0n tay/ng\u00f3n tay, b\u1ed1i c\u1ea3nh ho\u1eb7c th\u1eddi \u0111i\u1ec3m s\u1ef1 ki\u1ec7n."
+    }
+  },
+  {
+    "clip": "D1/mart570_dribble_protect.mp4",
+    "result": {
+      "action": "D1",
+      "verdict": "KHONG_DU_DU_LIEU",
+      "errors": [],
+      "metrics": {
+        "segment_frames": [
+          0,
+          110
+        ],
+        "foot_events": {
+          "feet": {
+            "left": {
+              "contact_intervals": [],
+              "toe_off": [],
+              "heel_strike": [],
+              "reliability": 0.0,
+              "reason": "Low feet confidence: floor/contact evidence insufficient for one or both feet"
+            },
+            "right": {
+              "contact_intervals": [],
+              "toe_off": [],
+              "heel_strike": [],
+              "reliability": 0.0,
+              "reason": "Low feet confidence: floor/contact evidence insufficient for one or both feet"
+            }
+          },
+          "airborne": [],
+          "hip_apex_frame": null,
+          "primary_jump": null,
+          "reliability": 0.0,
+          "reason": "Multiple similarly prominent hip excursions; supply a single-jump segment",
+          "floor": null,
+          "assumptions": [
+            "Upright image vertical; no unobservable smooth camera motion. Single dominant jump.",
+            "Hip/sole velocity extrema estimate contact time; physical contact unverified."
+          ],
+          "torso_px": 199.40722355337581
+        }
+      },
+      "quality": {
+        "valid_frac": 0.618716577540107,
+        "checks": {
+          "torso": {
+            "status": "unknown",
+            "reason": "Insufficient shoulders/hips",
+            "textbook_lines": [],
+            "tier": "P",
+            "core": false
+          },
+          "dribble_path": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              375,
+              376,
+              377,
+              383,
+              386,
+              389,
+              390,
+              391
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "knee_flexion": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              375,
+              376,
+              377,
+              383,
+              386,
+              389,
+              390,
+              391
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "head_pitch": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              390
+            ],
+            "tier": "R",
+            "core": true
+          },
+          "free_arm": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              391
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "elbow_pivot": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              376
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "trunk_lean": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              375
+            ],
+            "tier": "P",
+            "core": true
+          }
+        },
+        "tier": "P",
+        "event_is_proxy": true,
+        "interpolated_frac": 0.021925133689839574,
+        "unknown": [
+          "torso",
+          "dribble_path",
+          "knee_flexion",
+          "head_pitch",
+          "free_arm",
+          "elbow_pivot",
+          "trunk_lean"
+        ],
+        "core_evaluated": 0,
+        "core_total": 6,
+        "evaluable_P": 0,
+        "total_P": 5,
+        "min_evaluable_P": 2,
+        "coverage_threshold": 0.5,
+        "coverage_P_threshold": 0.5,
+        "quality_gate_passed": false,
+        "quality_gate_reason": "Required supported action/event proxy unavailable",
+        "verdict_scope": "Evaluated 2D proxies only; DUNG is not full certainty",
+        "policy_thresholds": {
+          "min_evaluable_P": {
+            "value": 2,
+            "unit": "checks",
+            "source": "heuristic - needs calibration"
+          },
+          "coverage_P_threshold": {
+            "value": 0.5,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          },
+          "evidence_medium": {
+            "value": 0.6,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          },
+          "evidence_high": {
+            "value": 0.85,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          }
+        },
+        "ball_runtime": {
+          "available": false,
+          "reason": "Ball disabled by --no-ball"
+        }
+      },
+      "unchecked": [
+        {
+          "check": "torso",
+          "rule": "torso",
+          "tier": "P",
+          "reason": "Insufficient shoulders/hips",
+          "textbook_lines": []
+        },
+        {
+          "check": "dribble_path",
+          "rule": "dribble_path",
+          "tier": "P",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            375,
+            376,
+            377,
+            383,
+            386,
+            389,
+            390,
+            391
+          ]
+        },
+        {
+          "check": "knee_flexion",
+          "rule": "knee_flexion",
+          "tier": "P",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            375,
+            376,
+            377,
+            383,
+            386,
+            389,
+            390,
+            391
+          ]
+        },
+        {
+          "check": "head_pitch",
+          "rule": "head_pitch",
+          "tier": "R",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            390
+          ]
+        },
+        {
+          "check": "free_arm",
+          "rule": "free_arm",
+          "tier": "P",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            391
+          ]
+        },
+        {
+          "check": "elbow_pivot",
+          "rule": "elbow_pivot",
+          "tier": "P",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            376
+          ]
+        },
+        {
+          "check": "trunk_lean",
+          "rule": "trunk_lean",
+          "tier": "P",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            375
+          ]
+        }
+      ],
+      "coverage": 0.0,
+      "coverage_P": 0.0,
+      "coverage_all": 0.0,
+      "evidence_level": "thap",
+      "evidence_note_vi": "Ch\u01b0a ki\u1ec3m tra: b\u1ed1i c\u1ea3nh ho\u1eb7c th\u1eddi \u0111i\u1ec3m s\u1ef1 ki\u1ec7n; m\u1ee9c b\u1eb1ng ch\u1ee9ng ch\u1ec9 m\u00f4 t\u1ea3 \u0111\u1ed9 ph\u1ee7 c\u1ee7a pose.",
+      "message_vi": "CH\u01afA \u0110\u1ee6 D\u1eee LI\u1ec6U v\u1edbi 0/5 ti\u00eau ch\u00ed \u0111o \u0111\u01b0\u1ee3c b\u1eb1ng khung x\u01b0\u01a1ng \u0111\u00e3 \u0111\u00e1nh gi\u00e1 v\u00ec ch\u1ea5t l\u01b0\u1ee3ng ho\u1eb7c s\u1ef1 ki\u1ec7n h\u00e0nh \u0111\u1ed9ng ch\u01b0a \u0111\u1ee7 tin c\u1eady; ch\u01b0a ki\u1ec3m tra: khung x\u01b0\u01a1ng ho\u1eb7c g\u00f3c nh\u00ecn, b\u1ed1i c\u1ea3nh ho\u1eb7c th\u1eddi \u0111i\u1ec3m s\u1ef1 ki\u1ec7n."
+    }
+  },
+  {
+    "clip": "D1/bball_youth_dribble_01.ogv",
+    "result": {
+      "action": "D1",
+      "verdict": "KHONG_DU_DU_LIEU",
+      "errors": [],
+      "metrics": {
+        "segment_frames": [
+          0,
+          207
+        ],
+        "foot_events": {
+          "feet": {
+            "left": {
+              "contact_intervals": [],
+              "toe_off": [],
+              "heel_strike": [],
+              "reliability": 0.0,
+              "reason": "Aggregate contact-time proxy; last support foot and bilateral landing unresolved"
+            },
+            "right": {
+              "contact_intervals": [],
+              "toe_off": [],
+              "heel_strike": [],
+              "reliability": 0.0,
+              "reason": "Aggregate contact-time proxy; last support foot and bilateral landing unresolved"
+            }
+          },
+          "airborne": [
+            {
+              "start": 180,
+              "end": 191,
+              "hip_apex_frame": 184,
+              "departure_frames": [
+                180
+              ],
+              "landing_frames": [
+                191
+              ],
+              "takeoff_foot": null,
+              "landing_together": null,
+              "reliability": 1.0,
+              "reason": "Aggregate contact-time proxy; last support foot and bilateral landing unresolved",
+              "method": "hip_sole_velocity",
+              "is_proxy": true,
+              "takeoff_frame": 179,
+              "landing_frame": 191,
+              "cues": {
+                "sole_takeoff_peak": 180,
+                "hip_takeoff_peak": 178,
+                "sole_landing_peak": 190,
+                "hip_landing_peak": 196
+              },
+              "contact_verified": false,
+              "foot_specific": false
+            }
+          ],
+          "hip_apex_frame": 184,
+          "primary_jump": {
+            "start": 180,
+            "end": 191,
+            "hip_apex_frame": 184,
+            "departure_frames": [
+              180
+            ],
+            "landing_frames": [
+              191
+            ],
+            "takeoff_foot": null,
+            "landing_together": null,
+            "reliability": 1.0,
+            "reason": "Aggregate contact-time proxy; last support foot and bilateral landing unresolved",
+            "method": "hip_sole_velocity",
+            "is_proxy": true,
+            "takeoff_frame": 179,
+            "landing_frame": 191,
+            "cues": {
+              "sole_takeoff_peak": 180,
+              "hip_takeoff_peak": 178,
+              "sole_landing_peak": 190,
+              "hip_landing_peak": 196
+            },
+            "contact_verified": false,
+            "foot_specific": false
+          },
+          "reliability": 1.0,
+          "reason": null,
+          "floor": null,
+          "assumptions": [
+            "Upright image vertical; no unobservable smooth camera motion. Single dominant jump.",
+            "Hip/sole velocity extrema estimate contact time; physical contact unverified."
+          ],
+          "torso_px": 37.944012173419004,
+          "legacy_floor_diagnostic": {
+            "slope": 0.1829459428342632,
+            "intercept_px": 201.27339666707525,
+            "residual_torso": 0.3283809530055931
+          }
+        }
+      },
+      "quality": {
+        "valid_frac": 0.44671781756180734,
+        "checks": {
+          "torso": {
+            "status": "unknown",
+            "reason": "Insufficient shoulders/hips",
+            "textbook_lines": [],
+            "tier": "P",
+            "core": false
+          },
+          "dribble_path": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              375,
+              376,
+              377,
+              383,
+              386,
+              389,
+              390,
+              391
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "knee_flexion": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              375,
+              376,
+              377,
+              383,
+              386,
+              389,
+              390,
+              391
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "head_pitch": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              390
+            ],
+            "tier": "R",
+            "core": true
+          },
+          "free_arm": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              391
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "elbow_pivot": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              376
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "trunk_lean": {
+            "status": "unknown",
+            "reason": "Required supported pose or independent action event unavailable",
+            "textbook_lines": [
+              375
+            ],
+            "tier": "P",
+            "core": true
+          }
+        },
+        "tier": "P",
+        "event_is_proxy": true,
+        "interpolated_frac": 0.11224779766979255,
+        "unknown": [
+          "torso",
+          "dribble_path",
+          "knee_flexion",
+          "head_pitch",
+          "free_arm",
+          "elbow_pivot",
+          "trunk_lean"
+        ],
+        "core_evaluated": 0,
+        "core_total": 6,
+        "evaluable_P": 0,
+        "total_P": 5,
+        "min_evaluable_P": 2,
+        "coverage_threshold": 0.5,
+        "coverage_P_threshold": 0.5,
+        "quality_gate_passed": false,
+        "quality_gate_reason": "Required supported action/event proxy unavailable",
+        "verdict_scope": "Evaluated 2D proxies only; DUNG is not full certainty",
+        "policy_thresholds": {
+          "min_evaluable_P": {
+            "value": 2,
+            "unit": "checks",
+            "source": "heuristic - needs calibration"
+          },
+          "coverage_P_threshold": {
+            "value": 0.5,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          },
+          "evidence_medium": {
+            "value": 0.6,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          },
+          "evidence_high": {
+            "value": 0.85,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          }
+        },
+        "ball_runtime": {
+          "available": false,
+          "reason": "Ball disabled by --no-ball"
+        }
+      },
+      "unchecked": [
+        {
+          "check": "torso",
+          "rule": "torso",
+          "tier": "P",
+          "reason": "Insufficient shoulders/hips",
+          "textbook_lines": []
+        },
+        {
+          "check": "dribble_path",
+          "rule": "dribble_path",
+          "tier": "P",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            375,
+            376,
+            377,
+            383,
+            386,
+            389,
+            390,
+            391
+          ]
+        },
+        {
+          "check": "knee_flexion",
+          "rule": "knee_flexion",
+          "tier": "P",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            375,
+            376,
+            377,
+            383,
+            386,
+            389,
+            390,
+            391
+          ]
+        },
+        {
+          "check": "head_pitch",
+          "rule": "head_pitch",
+          "tier": "R",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            390
+          ]
+        },
+        {
+          "check": "free_arm",
+          "rule": "free_arm",
+          "tier": "P",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            391
+          ]
+        },
+        {
+          "check": "elbow_pivot",
+          "rule": "elbow_pivot",
+          "tier": "P",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            376
+          ]
+        },
+        {
+          "check": "trunk_lean",
+          "rule": "trunk_lean",
+          "tier": "P",
+          "reason": "Required supported pose or independent action event unavailable",
+          "textbook_lines": [
+            375
+          ]
+        }
+      ],
+      "coverage": 0.0,
+      "coverage_P": 0.0,
+      "coverage_all": 0.0,
+      "evidence_level": "thap",
+      "evidence_note_vi": "Ch\u01b0a ki\u1ec3m tra: b\u1ed1i c\u1ea3nh ho\u1eb7c th\u1eddi \u0111i\u1ec3m s\u1ef1 ki\u1ec7n; m\u1ee9c b\u1eb1ng ch\u1ee9ng ch\u1ec9 m\u00f4 t\u1ea3 \u0111\u1ed9 ph\u1ee7 c\u1ee7a pose.",
+      "message_vi": "CH\u01afA \u0110\u1ee6 D\u1eee LI\u1ec6U v\u1edbi 0/5 ti\u00eau ch\u00ed \u0111o \u0111\u01b0\u1ee3c b\u1eb1ng khung x\u01b0\u01a1ng \u0111\u00e3 \u0111\u00e1nh gi\u00e1 v\u00ec ch\u1ea5t l\u01b0\u1ee3ng ho\u1eb7c s\u1ef1 ki\u1ec7n h\u00e0nh \u0111\u1ed9ng ch\u01b0a \u0111\u1ee7 tin c\u1eady; ch\u01b0a ki\u1ec3m tra: khung x\u01b0\u01a1ng ho\u1eb7c g\u00f3c nh\u00ecn, b\u1ed1i c\u1ea3nh ho\u1eb7c th\u1eddi \u0111i\u1ec3m s\u1ef1 ki\u1ec7n."
+    }
+  },
+  {
+    "clip": "E2/plos_pone_s001_set_shot.ogv",
+    "result": {
+      "action": "E2",
+      "verdict": "KHONG_DU_DU_LIEU",
+      "errors": [],
+      "metrics": {
+        "torso_px": 102.24498496576113,
+        "foot_events": {
+          "feet": {
+            "left": {
+              "contact_intervals": [],
+              "toe_off": [],
+              "heel_strike": [],
+              "reliability": 0.0,
+              "reason": "Aggregate contact-time proxy; last support foot and bilateral landing unresolved"
+            },
+            "right": {
+              "contact_intervals": [],
+              "toe_off": [],
+              "heel_strike": [],
+              "reliability": 0.0,
+              "reason": "Aggregate contact-time proxy; last support foot and bilateral landing unresolved"
+            }
+          },
+          "airborne": [
+            {
+              "start": 64,
+              "end": 76,
+              "hip_apex_frame": 69,
+              "departure_frames": [
+                64
+              ],
+              "landing_frames": [
+                76
+              ],
+              "takeoff_foot": null,
+              "landing_together": null,
+              "reliability": 1.0,
+              "reason": "Aggregate contact-time proxy; last support foot and bilateral landing unresolved",
+              "method": "hip_sole_velocity",
+              "is_proxy": true,
+              "takeoff_frame": 63,
+              "landing_frame": 76,
+              "cues": {
+                "sole_takeoff_peak": 64,
+                "hip_takeoff_peak": 63,
+                "sole_landing_peak": 75,
+                "hip_landing_peak": 76
+              },
+              "contact_verified": false,
+              "foot_specific": false
+            }
+          ],
+          "hip_apex_frame": 69,
+          "primary_jump": {
+            "start": 64,
+            "end": 76,
+            "hip_apex_frame": 69,
+            "departure_frames": [
+              64
+            ],
+            "landing_frames": [
+              76
+            ],
+            "takeoff_foot": null,
+            "landing_together": null,
+            "reliability": 1.0,
+            "reason": "Aggregate contact-time proxy; last support foot and bilateral landing unresolved",
+            "method": "hip_sole_velocity",
+            "is_proxy": true,
+            "takeoff_frame": 63,
+            "landing_frame": 76,
+            "cues": {
+              "sole_takeoff_peak": 64,
+              "hip_takeoff_peak": 63,
+              "sole_landing_peak": 75,
+              "hip_landing_peak": 76
+            },
+            "contact_verified": false,
+            "foot_specific": false
+          },
+          "reliability": 1.0,
+          "reason": null,
+          "floor": null,
+          "assumptions": [
+            "Upright image vertical; no unobservable smooth camera motion. Single dominant jump.",
+            "Hip/sole velocity extrema estimate contact time; physical contact unverified."
+          ],
+          "torso_px": 102.20422389422008,
+          "legacy_floor_diagnostic": {
+            "slope": -0.28981952590326293,
+            "intercept_px": 1165.193740179465,
+            "residual_torso": 0.1492326754321102
+          }
+        }
+      },
+      "quality": {
+        "valid_frac": 0.9929006085192698,
+        "checks": {
+          "elbow_height": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+            "textbook_lines": [
+              454,
+              465
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "prep_elbows": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+            "textbook_lines": [
+              453
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "stance_width": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+            "textbook_lines": [
+              453
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "release_extension": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+            "textbook_lines": [
+              455
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "stance": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+            "textbook_lines": [
+              453,
+              462
+            ],
+            "tier": "R",
+            "core": true
+          },
+          "kinetic_chain": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+            "textbook_lines": [
+              455,
+              476,
+              477
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "early_forearm": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+            "textbook_lines": [
+              467
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "ball_set": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+            "textbook_lines": [
+              453,
+              454
+            ],
+            "tier": "B",
+            "core": true
+          },
+          "wrist_flexion_ball": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+            "textbook_lines": [
+              455,
+              471
+            ],
+            "tier": "H",
+            "core": true
+          },
+          "ball_release": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+            "textbook_lines": [
+              455,
+              465,
+              468
+            ],
+            "tier": "B",
+            "core": true
+          },
+          "weight_transfer": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+            "textbook_lines": [
+              453,
+              455
+            ],
+            "tier": "R",
+            "core": true
+          },
+          "gaze": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+            "textbook_lines": [
+              453
+            ],
+            "tier": "H",
+            "core": true
+          },
+          "ball_lift": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+            "textbook_lines": [
+              453,
+              454
+            ],
+            "tier": "B",
+            "core": true
+          },
+          "shooting_arm": {
+            "status": "unknown",
+            "reason": "Highest wrists are ambiguous or not observed",
+            "textbook_lines": [],
+            "tier": "P",
+            "core": false
+          }
+        },
+        "unknown": [
+          "elbow_height",
+          "prep_elbows",
+          "stance_width",
+          "release_extension",
+          "stance",
+          "kinetic_chain",
+          "early_forearm",
+          "ball_set",
+          "wrist_flexion_ball",
+          "ball_release",
+          "weight_transfer",
+          "gaze",
+          "ball_lift",
+          "shooting_arm"
+        ],
+        "release_is_proxy": true,
+        "interpolated_frac": 0.0005070993914807302,
+        "smooth_window_frames": 5,
+        "arm_valid_frac": {
+          "left": 0.9655172413793104,
+          "right": 0.9224137931034483
+        },
+        "core_evaluated": 0,
+        "core_total": 13,
+        "evaluable_P": 0,
+        "total_P": 6,
+        "min_evaluable_P": 2,
+        "coverage_threshold": 0.5,
+        "coverage_P_threshold": 0.5,
+        "quality_gate_passed": false,
+        "quality_gate_reason": "Prerequisites unavailable: Prerequisite unavailable: Highest wrists are ambiguous or not observed; Prerequisite unavailable: Highest wrists are ambiguous or not observed; Prerequisite unavailable: Highest wrists are ambiguous or not observed; Prerequisite unavailable: Highest wrists are ambiguous or not observed; Prerequisite unavailable: Highest wrists are ambiguous or not observed; Prerequisite unavailable: Highest wrists are ambiguous or not observed; Prerequisite unavailable: Highest wrists are ambiguous or not observed; Prerequisite unavailable: Highest wrists are ambiguous or not observed; Prerequisite unavailable: Highest wrists are ambiguous or not observed; Prerequisite unavailable: Highest wrists are ambiguous or not observed; Prerequisite unavailable: Highest wrists are ambiguous or not observed; Prerequisite unavailable: Highest wrists are ambiguous or not observed; Prerequisite unavailable: Highest wrists are ambiguous or not observed; Highest wrists are ambiguous or not observed",
+        "verdict_scope": "Evaluated 2D proxies only; DUNG is not full certainty",
+        "policy_thresholds": {
+          "min_evaluable_P": {
+            "value": 2,
+            "unit": "checks",
+            "source": "heuristic - needs calibration"
+          },
+          "coverage_P_threshold": {
+            "value": 0.5,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          },
+          "evidence_medium": {
+            "value": 0.6,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          },
+          "evidence_high": {
+            "value": 0.85,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          }
+        },
+        "ball_runtime": {
+          "available": false,
+          "reason": "Ball disabled by --no-ball"
+        }
+      },
+      "unchecked": [
+        {
+          "check": "elbow_height",
+          "rule": "elbow_height",
+          "tier": "P",
+          "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+          "textbook_lines": [
+            454,
+            465
+          ]
+        },
+        {
+          "check": "prep_elbows",
+          "rule": "prep_elbows",
+          "tier": "P",
+          "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+          "textbook_lines": [
+            453
+          ]
+        },
+        {
+          "check": "stance_width",
+          "rule": "stance_width",
+          "tier": "P",
+          "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+          "textbook_lines": [
+            453
+          ]
+        },
+        {
+          "check": "release_extension",
+          "rule": "release_extension",
+          "tier": "P",
+          "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+          "textbook_lines": [
+            455
+          ]
+        },
+        {
+          "check": "stance",
+          "rule": "stance",
+          "tier": "R",
+          "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+          "textbook_lines": [
+            453,
+            462
+          ]
+        },
+        {
+          "check": "kinetic_chain",
+          "rule": "kinetic_chain",
+          "tier": "P",
+          "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+          "textbook_lines": [
+            455,
+            476,
+            477
+          ]
+        },
+        {
+          "check": "early_forearm",
+          "rule": "early_forearm",
+          "tier": "P",
+          "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+          "textbook_lines": [
+            467
+          ]
+        },
+        {
+          "check": "ball_set",
+          "rule": "ball_set",
+          "tier": "B",
+          "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+          "textbook_lines": [
+            453,
+            454
+          ]
+        },
+        {
+          "check": "wrist_flexion_ball",
+          "rule": "wrist_flexion_ball",
+          "tier": "H",
+          "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+          "textbook_lines": [
+            455,
+            471
+          ]
+        },
+        {
+          "check": "ball_release",
+          "rule": "ball_release",
+          "tier": "B",
+          "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+          "textbook_lines": [
+            455,
+            465,
+            468
+          ]
+        },
+        {
+          "check": "weight_transfer",
+          "rule": "weight_transfer",
+          "tier": "R",
+          "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+          "textbook_lines": [
+            453,
+            455
+          ]
+        },
+        {
+          "check": "gaze",
+          "rule": "gaze",
+          "tier": "H",
+          "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+          "textbook_lines": [
+            453
+          ]
+        },
+        {
+          "check": "ball_lift",
+          "rule": "ball_lift",
+          "tier": "B",
+          "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+          "textbook_lines": [
+            453,
+            454
+          ]
+        },
+        {
+          "check": "shooting_arm",
+          "rule": "shooting_arm",
+          "tier": "P",
+          "reason": "Highest wrists are ambiguous or not observed",
+          "textbook_lines": []
+        }
+      ],
+      "coverage": 0.0,
+      "coverage_P": 0.0,
+      "coverage_all": 0.0,
+      "evidence_level": "thap",
+      "evidence_note_vi": "Ch\u01b0a ki\u1ec3m tra: b\u00f3ng, b\u00e0n tay/ng\u00f3n tay, b\u1ed1i c\u1ea3nh ho\u1eb7c th\u1eddi \u0111i\u1ec3m s\u1ef1 ki\u1ec7n; m\u1ee9c b\u1eb1ng ch\u1ee9ng ch\u1ec9 m\u00f4 t\u1ea3 \u0111\u1ed9 ph\u1ee7 c\u1ee7a pose.",
+      "message_vi": "CH\u01afA \u0110\u1ee6 D\u1eee LI\u1ec6U v\u1edbi 0/6 ti\u00eau ch\u00ed \u0111o \u0111\u01b0\u1ee3c b\u1eb1ng khung x\u01b0\u01a1ng \u0111\u00e3 \u0111\u00e1nh gi\u00e1 v\u00ec ch\u1ea5t l\u01b0\u1ee3ng ho\u1eb7c s\u1ef1 ki\u1ec7n h\u00e0nh \u0111\u1ed9ng ch\u01b0a \u0111\u1ee7 tin c\u1eady; ch\u01b0a ki\u1ec3m tra: khung x\u01b0\u01a1ng ho\u1eb7c g\u00f3c nh\u00ecn, b\u00f3ng, b\u00e0n tay/ng\u00f3n tay, b\u1ed1i c\u1ea3nh ho\u1eb7c th\u1eddi \u0111i\u1ec3m s\u1ef1 ki\u1ec7n."
+    }
+  },
+  {
+    "clip": "E2/marianna_tolo_freethrow.ogv",
+    "result": {
+      "action": "E2",
+      "verdict": "KHONG_DU_DU_LIEU",
+      "errors": [],
+      "metrics": {
+        "foot_events": {
+          "feet": {
+            "left": {
+              "contact_intervals": [],
+              "toe_off": [],
+              "heel_strike": [],
+              "reliability": 0.0,
+              "reason": "Low feet confidence: floor/contact evidence insufficient for one or both feet"
+            },
+            "right": {
+              "contact_intervals": [],
+              "toe_off": [],
+              "heel_strike": [],
+              "reliability": 0.0,
+              "reason": "Low feet confidence: floor/contact evidence insufficient for one or both feet"
+            }
+          },
+          "airborne": [],
+          "hip_apex_frame": null,
+          "primary_jump": null,
+          "reliability": 0.0,
+          "reason": "Multiple similarly prominent hip excursions; supply a single-jump segment",
+          "floor": null,
+          "assumptions": [
+            "Upright image vertical; no unobservable smooth camera motion. Single dominant jump.",
+            "Hip/sole velocity extrema estimate contact time; physical contact unverified."
+          ],
+          "torso_px": 156.712294646263
+        }
+      },
+      "quality": {
+        "valid_frac": 0.8143107989464442,
+        "checks": {
+          "elbow_height": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+            "textbook_lines": [
+              454,
+              465
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "prep_elbows": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+            "textbook_lines": [
+              453
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "stance_width": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+            "textbook_lines": [
+              453
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "release_extension": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+            "textbook_lines": [
+              455
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "stance": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+            "textbook_lines": [
+              453,
+              462
+            ],
+            "tier": "R",
+            "core": true
+          },
+          "kinetic_chain": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+            "textbook_lines": [
+              455,
+              476,
+              477
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "early_forearm": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+            "textbook_lines": [
+              467
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "ball_set": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+            "textbook_lines": [
+              453,
+              454
+            ],
+            "tier": "B",
+            "core": true
+          },
+          "wrist_flexion_ball": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+            "textbook_lines": [
+              455,
+              471
+            ],
+            "tier": "H",
+            "core": true
+          },
+          "ball_release": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+            "textbook_lines": [
+              455,
+              465,
+              468
+            ],
+            "tier": "B",
+            "core": true
+          },
+          "weight_transfer": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+            "textbook_lines": [
+              453,
+              455
+            ],
+            "tier": "R",
+            "core": true
+          },
+          "gaze": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+            "textbook_lines": [
+              453
+            ],
+            "tier": "H",
+            "core": true
+          },
+          "ball_lift": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+            "textbook_lines": [
+              453,
+              454
+            ],
+            "tier": "B",
+            "core": true
+          },
+          "torso": {
+            "status": "unknown",
+            "reason": "Insufficient shoulder/hip support",
+            "textbook_lines": [],
+            "tier": "P",
+            "core": false
+          }
+        },
+        "unknown": [
+          "elbow_height",
+          "prep_elbows",
+          "stance_width",
+          "release_extension",
+          "stance",
+          "kinetic_chain",
+          "early_forearm",
+          "ball_set",
+          "wrist_flexion_ball",
+          "ball_release",
+          "weight_transfer",
+          "gaze",
+          "ball_lift",
+          "torso"
+        ],
+        "release_is_proxy": true,
+        "interpolated_frac": 0.016681299385425813,
+        "smooth_window_frames": 5,
+        "core_evaluated": 0,
+        "core_total": 13,
+        "evaluable_P": 0,
+        "total_P": 6,
+        "min_evaluable_P": 2,
+        "coverage_threshold": 0.5,
+        "coverage_P_threshold": 0.5,
+        "quality_gate_passed": false,
+        "quality_gate_reason": "Prerequisites unavailable: Prerequisite unavailable: Insufficient shoulder/hip support; Prerequisite unavailable: Insufficient shoulder/hip support; Prerequisite unavailable: Insufficient shoulder/hip support; Prerequisite unavailable: Insufficient shoulder/hip support; Prerequisite unavailable: Insufficient shoulder/hip support; Prerequisite unavailable: Insufficient shoulder/hip support; Prerequisite unavailable: Insufficient shoulder/hip support; Prerequisite unavailable: Insufficient shoulder/hip support; Prerequisite unavailable: Insufficient shoulder/hip support; Prerequisite unavailable: Insufficient shoulder/hip support; Prerequisite unavailable: Insufficient shoulder/hip support; Prerequisite unavailable: Insufficient shoulder/hip support; Prerequisite unavailable: Insufficient shoulder/hip support; Insufficient shoulder/hip support",
+        "verdict_scope": "Evaluated 2D proxies only; DUNG is not full certainty",
+        "policy_thresholds": {
+          "min_evaluable_P": {
+            "value": 2,
+            "unit": "checks",
+            "source": "heuristic - needs calibration"
+          },
+          "coverage_P_threshold": {
+            "value": 0.5,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          },
+          "evidence_medium": {
+            "value": 0.6,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          },
+          "evidence_high": {
+            "value": 0.85,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          }
+        },
+        "ball_runtime": {
+          "available": false,
+          "reason": "Ball disabled by --no-ball"
+        }
+      },
+      "unchecked": [
+        {
+          "check": "elbow_height",
+          "rule": "elbow_height",
+          "tier": "P",
+          "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+          "textbook_lines": [
+            454,
+            465
+          ]
+        },
+        {
+          "check": "prep_elbows",
+          "rule": "prep_elbows",
+          "tier": "P",
+          "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+          "textbook_lines": [
+            453
+          ]
+        },
+        {
+          "check": "stance_width",
+          "rule": "stance_width",
+          "tier": "P",
+          "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+          "textbook_lines": [
+            453
+          ]
+        },
+        {
+          "check": "release_extension",
+          "rule": "release_extension",
+          "tier": "P",
+          "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+          "textbook_lines": [
+            455
+          ]
+        },
+        {
+          "check": "stance",
+          "rule": "stance",
+          "tier": "R",
+          "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+          "textbook_lines": [
+            453,
+            462
+          ]
+        },
+        {
+          "check": "kinetic_chain",
+          "rule": "kinetic_chain",
+          "tier": "P",
+          "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+          "textbook_lines": [
+            455,
+            476,
+            477
+          ]
+        },
+        {
+          "check": "early_forearm",
+          "rule": "early_forearm",
+          "tier": "P",
+          "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+          "textbook_lines": [
+            467
+          ]
+        },
+        {
+          "check": "ball_set",
+          "rule": "ball_set",
+          "tier": "B",
+          "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+          "textbook_lines": [
+            453,
+            454
+          ]
+        },
+        {
+          "check": "wrist_flexion_ball",
+          "rule": "wrist_flexion_ball",
+          "tier": "H",
+          "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+          "textbook_lines": [
+            455,
+            471
+          ]
+        },
+        {
+          "check": "ball_release",
+          "rule": "ball_release",
+          "tier": "B",
+          "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+          "textbook_lines": [
+            455,
+            465,
+            468
+          ]
+        },
+        {
+          "check": "weight_transfer",
+          "rule": "weight_transfer",
+          "tier": "R",
+          "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+          "textbook_lines": [
+            453,
+            455
+          ]
+        },
+        {
+          "check": "gaze",
+          "rule": "gaze",
+          "tier": "H",
+          "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+          "textbook_lines": [
+            453
+          ]
+        },
+        {
+          "check": "ball_lift",
+          "rule": "ball_lift",
+          "tier": "B",
+          "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+          "textbook_lines": [
+            453,
+            454
+          ]
+        },
+        {
+          "check": "torso",
+          "rule": "torso",
+          "tier": "P",
+          "reason": "Insufficient shoulder/hip support",
+          "textbook_lines": []
+        }
+      ],
+      "coverage": 0.0,
+      "coverage_P": 0.0,
+      "coverage_all": 0.0,
+      "evidence_level": "thap",
+      "evidence_note_vi": "Ch\u01b0a ki\u1ec3m tra: b\u00f3ng, b\u00e0n tay/ng\u00f3n tay, b\u1ed1i c\u1ea3nh ho\u1eb7c th\u1eddi \u0111i\u1ec3m s\u1ef1 ki\u1ec7n; m\u1ee9c b\u1eb1ng ch\u1ee9ng ch\u1ec9 m\u00f4 t\u1ea3 \u0111\u1ed9 ph\u1ee7 c\u1ee7a pose.",
+      "message_vi": "CH\u01afA \u0110\u1ee6 D\u1eee LI\u1ec6U v\u1edbi 0/6 ti\u00eau ch\u00ed \u0111o \u0111\u01b0\u1ee3c b\u1eb1ng khung x\u01b0\u01a1ng \u0111\u00e3 \u0111\u00e1nh gi\u00e1 v\u00ec ch\u1ea5t l\u01b0\u1ee3ng ho\u1eb7c s\u1ef1 ki\u1ec7n h\u00e0nh \u0111\u1ed9ng ch\u01b0a \u0111\u1ee7 tin c\u1eady; ch\u01b0a ki\u1ec3m tra: khung x\u01b0\u01a1ng ho\u1eb7c g\u00f3c nh\u00ecn, b\u00f3ng, b\u00e0n tay/ng\u00f3n tay, b\u1ed1i c\u1ea3nh ho\u1eb7c th\u1eddi \u0111i\u1ec3m s\u1ef1 ki\u1ec7n."
+    }
+  },
+  {
+    "clip": "E2/bball_youth_shot_05.ogv",
+    "result": {
+      "action": "E2",
+      "verdict": "KHONG_DU_DU_LIEU",
+      "errors": [],
+      "metrics": {
+        "foot_events": {
+          "feet": {
+            "left": {
+              "contact_intervals": [],
+              "toe_off": [],
+              "heel_strike": [],
+              "reliability": 0.0,
+              "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit"
+            },
+            "right": {
+              "contact_intervals": [],
+              "toe_off": [],
+              "heel_strike": [],
+              "reliability": 0.0,
+              "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit"
+            }
+          },
+          "airborne": [],
+          "hip_apex_frame": null,
+          "primary_jump": null,
+          "reliability": 0.0,
+          "reason": "Foot occlusion before apex: bilateral ascent boundaries cannot be cross-checked",
+          "floor": {
+            "slope": -0.16807441868853612,
+            "intercept_px": 326.4118114416048,
+            "residual_torso": 0.48786553618330725
+          },
+          "assumptions": [
+            "Upright image vertical; no unobservable smooth camera motion. Single dominant jump.",
+            "Hip/sole velocity extrema estimate contact time; physical contact unverified."
+          ],
+          "torso_px": 27.177034172517637
+        }
+      },
+      "quality": {
+        "valid_frac": 0.5579831932773109,
+        "checks": {
+          "elbow_height": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+            "textbook_lines": [
+              454,
+              465
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "prep_elbows": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+            "textbook_lines": [
+              453
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "stance_width": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+            "textbook_lines": [
+              453
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "release_extension": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+            "textbook_lines": [
+              455
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "stance": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+            "textbook_lines": [
+              453,
+              462
+            ],
+            "tier": "R",
+            "core": true
+          },
+          "kinetic_chain": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+            "textbook_lines": [
+              455,
+              476,
+              477
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "early_forearm": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+            "textbook_lines": [
+              467
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "ball_set": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+            "textbook_lines": [
+              453,
+              454
+            ],
+            "tier": "B",
+            "core": true
+          },
+          "wrist_flexion_ball": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+            "textbook_lines": [
+              455,
+              471
+            ],
+            "tier": "H",
+            "core": true
+          },
+          "ball_release": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+            "textbook_lines": [
+              455,
+              465,
+              468
+            ],
+            "tier": "B",
+            "core": true
+          },
+          "weight_transfer": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+            "textbook_lines": [
+              453,
+              455
+            ],
+            "tier": "R",
+            "core": true
+          },
+          "gaze": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+            "textbook_lines": [
+              453
+            ],
+            "tier": "H",
+            "core": true
+          },
+          "ball_lift": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+            "textbook_lines": [
+              453,
+              454
+            ],
+            "tier": "B",
+            "core": true
+          },
+          "torso": {
+            "status": "unknown",
+            "reason": "Insufficient shoulder/hip support",
+            "textbook_lines": [],
+            "tier": "P",
+            "core": false
+          }
+        },
+        "unknown": [
+          "elbow_height",
+          "prep_elbows",
+          "stance_width",
+          "release_extension",
+          "stance",
+          "kinetic_chain",
+          "early_forearm",
+          "ball_set",
+          "wrist_flexion_ball",
+          "ball_release",
+          "weight_transfer",
+          "gaze",
+          "ball_lift",
+          "torso"
+        ],
+        "release_is_proxy": true,
+        "interpolated_frac": 0.05630252100840336,
+        "smooth_window_frames": 5,
+        "core_evaluated": 0,
+        "core_total": 13,
+        "evaluable_P": 0,
+        "total_P": 6,
+        "min_evaluable_P": 2,
+        "coverage_threshold": 0.5,
+        "coverage_P_threshold": 0.5,
+        "quality_gate_passed": false,
+        "quality_gate_reason": "Prerequisites unavailable: Prerequisite unavailable: Insufficient shoulder/hip support; Prerequisite unavailable: Insufficient shoulder/hip support; Prerequisite unavailable: Insufficient shoulder/hip support; Prerequisite unavailable: Insufficient shoulder/hip support; Prerequisite unavailable: Insufficient shoulder/hip support; Prerequisite unavailable: Insufficient shoulder/hip support; Prerequisite unavailable: Insufficient shoulder/hip support; Prerequisite unavailable: Insufficient shoulder/hip support; Prerequisite unavailable: Insufficient shoulder/hip support; Prerequisite unavailable: Insufficient shoulder/hip support; Prerequisite unavailable: Insufficient shoulder/hip support; Prerequisite unavailable: Insufficient shoulder/hip support; Prerequisite unavailable: Insufficient shoulder/hip support; Insufficient shoulder/hip support",
+        "verdict_scope": "Evaluated 2D proxies only; DUNG is not full certainty",
+        "policy_thresholds": {
+          "min_evaluable_P": {
+            "value": 2,
+            "unit": "checks",
+            "source": "heuristic - needs calibration"
+          },
+          "coverage_P_threshold": {
+            "value": 0.5,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          },
+          "evidence_medium": {
+            "value": 0.6,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          },
+          "evidence_high": {
+            "value": 0.85,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          }
+        },
+        "ball_runtime": {
+          "available": false,
+          "reason": "Ball disabled by --no-ball"
+        }
+      },
+      "unchecked": [
+        {
+          "check": "elbow_height",
+          "rule": "elbow_height",
+          "tier": "P",
+          "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+          "textbook_lines": [
+            454,
+            465
+          ]
+        },
+        {
+          "check": "prep_elbows",
+          "rule": "prep_elbows",
+          "tier": "P",
+          "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+          "textbook_lines": [
+            453
+          ]
+        },
+        {
+          "check": "stance_width",
+          "rule": "stance_width",
+          "tier": "P",
+          "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+          "textbook_lines": [
+            453
+          ]
+        },
+        {
+          "check": "release_extension",
+          "rule": "release_extension",
+          "tier": "P",
+          "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+          "textbook_lines": [
+            455
+          ]
+        },
+        {
+          "check": "stance",
+          "rule": "stance",
+          "tier": "R",
+          "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+          "textbook_lines": [
+            453,
+            462
+          ]
+        },
+        {
+          "check": "kinetic_chain",
+          "rule": "kinetic_chain",
+          "tier": "P",
+          "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+          "textbook_lines": [
+            455,
+            476,
+            477
+          ]
+        },
+        {
+          "check": "early_forearm",
+          "rule": "early_forearm",
+          "tier": "P",
+          "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+          "textbook_lines": [
+            467
+          ]
+        },
+        {
+          "check": "ball_set",
+          "rule": "ball_set",
+          "tier": "B",
+          "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+          "textbook_lines": [
+            453,
+            454
+          ]
+        },
+        {
+          "check": "wrist_flexion_ball",
+          "rule": "wrist_flexion_ball",
+          "tier": "H",
+          "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+          "textbook_lines": [
+            455,
+            471
+          ]
+        },
+        {
+          "check": "ball_release",
+          "rule": "ball_release",
+          "tier": "B",
+          "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+          "textbook_lines": [
+            455,
+            465,
+            468
+          ]
+        },
+        {
+          "check": "weight_transfer",
+          "rule": "weight_transfer",
+          "tier": "R",
+          "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+          "textbook_lines": [
+            453,
+            455
+          ]
+        },
+        {
+          "check": "gaze",
+          "rule": "gaze",
+          "tier": "H",
+          "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+          "textbook_lines": [
+            453
+          ]
+        },
+        {
+          "check": "ball_lift",
+          "rule": "ball_lift",
+          "tier": "B",
+          "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+          "textbook_lines": [
+            453,
+            454
+          ]
+        },
+        {
+          "check": "torso",
+          "rule": "torso",
+          "tier": "P",
+          "reason": "Insufficient shoulder/hip support",
+          "textbook_lines": []
+        }
+      ],
+      "coverage": 0.0,
+      "coverage_P": 0.0,
+      "coverage_all": 0.0,
+      "evidence_level": "thap",
+      "evidence_note_vi": "Ch\u01b0a ki\u1ec3m tra: b\u00f3ng, b\u00e0n tay/ng\u00f3n tay, b\u1ed1i c\u1ea3nh ho\u1eb7c th\u1eddi \u0111i\u1ec3m s\u1ef1 ki\u1ec7n; m\u1ee9c b\u1eb1ng ch\u1ee9ng ch\u1ec9 m\u00f4 t\u1ea3 \u0111\u1ed9 ph\u1ee7 c\u1ee7a pose.",
+      "message_vi": "CH\u01afA \u0110\u1ee6 D\u1eee LI\u1ec6U v\u1edbi 0/6 ti\u00eau ch\u00ed \u0111o \u0111\u01b0\u1ee3c b\u1eb1ng khung x\u01b0\u01a1ng \u0111\u00e3 \u0111\u00e1nh gi\u00e1 v\u00ec ch\u1ea5t l\u01b0\u1ee3ng ho\u1eb7c s\u1ef1 ki\u1ec7n h\u00e0nh \u0111\u1ed9ng ch\u01b0a \u0111\u1ee7 tin c\u1eady; ch\u01b0a ki\u1ec3m tra: khung x\u01b0\u01a1ng ho\u1eb7c g\u00f3c nh\u00ecn, b\u00f3ng, b\u00e0n tay/ng\u00f3n tay, b\u1ed1i c\u1ea3nh ho\u1eb7c th\u1eddi \u0111i\u1ec3m s\u1ef1 ki\u1ec7n."
+    }
+  },
+  {
+    "clip": "E3/plos_pone_s009_jump_shot.ogv",
+    "result": {
+      "action": "E3",
+      "verdict": "KHONG_DU_DU_LIEU",
+      "errors": [],
+      "metrics": {
+        "torso_px": 95.53344104257468,
+        "foot_events": {
+          "feet": {
+            "left": {
+              "contact_intervals": [
+                {
+                  "start": 48,
+                  "end": 120,
+                  "reliability": 0.5404387414455414
+                }
+              ],
+              "toe_off": [
+                {
+                  "frame": 120,
+                  "reliability": 0.8646616541353384,
+                  "kind": "contact_end_heel_or_toe"
+                }
+              ],
+              "heel_strike": [
+                {
+                  "frame": 48,
+                  "reliability": 0.8646616541353384,
+                  "kind": "contact_onset_heel_or_toe"
+                }
+              ],
+              "reliability": 0.8646616541353384,
+              "reason": null
+            },
+            "right": {
+              "contact_intervals": [
+                {
+                  "start": 52,
+                  "end": 114,
+                  "reliability": 0.6519003625838987
+                }
+              ],
+              "toe_off": [
+                {
+                  "frame": 114,
+                  "reliability": 0.8721804511278195,
+                  "kind": "contact_end_heel_or_toe"
+                }
+              ],
+              "heel_strike": [
+                {
+                  "frame": 52,
+                  "reliability": 0.8721804511278195,
+                  "kind": "contact_onset_heel_or_toe"
+                }
+              ],
+              "reliability": 0.8721804511278195,
+              "reason": null
+            }
+          },
+          "airborne": [],
+          "hip_apex_frame": null,
+          "primary_jump": null,
+          "reliability": 0.8646616541353384,
+          "reason": "No interior hip apex with supported rise and descent; truncated or non-jumping motion",
+          "floor": {
+            "slope": 0.029882863331399556,
+            "intercept_px": 356.2540588738943,
+            "residual_torso": 0.11856811419625712
+          },
+          "assumptions": [
+            "Upright image vertical; no unobservable smooth camera motion. Single dominant jump.",
+            "Hip/sole velocity extrema estimate contact time; physical contact unverified."
+          ],
+          "torso_px": 95.55797818005212
+        }
+      },
+      "quality": {
+        "valid_frac": 0.8633348076072535,
+        "checks": {
+          "prep_knees": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+            "textbook_lines": [
+              487
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "stance_width": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+            "textbook_lines": [
+              487
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "arm_raise": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+            "textbook_lines": [
+              488
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "kinetic_chain": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+            "textbook_lines": [
+              488,
+              499
+            ],
+            "tier": "R",
+            "core": true
+          },
+          "apex_timing": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+            "textbook_lines": [
+              488,
+              493,
+              496
+            ],
+            "tier": "B",
+            "core": true
+          },
+          "drift": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+            "textbook_lines": [
+              494,
+              503
+            ],
+            "tier": "R",
+            "core": true
+          },
+          "ball_set": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+            "textbook_lines": [
+              487,
+              488
+            ],
+            "tier": "B",
+            "core": true
+          },
+          "wrist_flexion_ball": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+            "textbook_lines": [
+              488
+            ],
+            "tier": "H",
+            "core": true
+          },
+          "ball_release": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+            "textbook_lines": [
+              488,
+              496
+            ],
+            "tier": "B",
+            "core": true
+          },
+          "foot_push": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+            "textbook_lines": [
+              488
+            ],
+            "tier": "R",
+            "core": true
+          },
+          "guide_hand": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+            "textbook_lines": [
+              488
+            ],
+            "tier": "B",
+            "core": true
+          },
+          "preparation_speed": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+            "textbook_lines": [
+              492,
+              504
+            ],
+            "tier": "R",
+            "core": true
+          },
+          "balance": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+            "textbook_lines": [
+              493
+            ],
+            "tier": "R",
+            "core": true
+          },
+          "takeoff_both": {
+            "status": "unknown",
+            "reason": "No interior hip apex with supported rise and descent; truncated or non-jumping motion",
+            "textbook_lines": [
+              488
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "ball_lift": {
+            "status": "unknown",
+            "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+            "textbook_lines": [
+              487,
+              488
+            ],
+            "tier": "B",
+            "core": true
+          },
+          "shooting_arm": {
+            "status": "unknown",
+            "reason": "Highest wrists are ambiguous or not observed",
+            "textbook_lines": [],
+            "tier": "P",
+            "core": false
+          },
+          "jump_apex": {
+            "status": "unknown",
+            "reason": "No interior hip apex with supported rise and descent; truncated or non-jumping motion",
+            "textbook_lines": [
+              488,
+              493
+            ],
+            "tier": "P",
+            "core": false
+          }
+        },
+        "unknown": [
+          "prep_knees",
+          "stance_width",
+          "arm_raise",
+          "kinetic_chain",
+          "apex_timing",
+          "drift",
+          "ball_set",
+          "wrist_flexion_ball",
+          "ball_release",
+          "foot_push",
+          "guide_hand",
+          "preparation_speed",
+          "balance",
+          "takeoff_both",
+          "ball_lift",
+          "shooting_arm",
+          "jump_apex"
+        ],
+        "release_is_proxy": true,
+        "interpolated_frac": 0.009730207872622734,
+        "smooth_window_frames": 5,
+        "arm_valid_frac": {
+          "left": 0.0,
+          "right": 0.9774436090225563
+        },
+        "core_evaluated": 0,
+        "core_total": 15,
+        "evaluable_P": 0,
+        "total_P": 4,
+        "min_evaluable_P": 2,
+        "coverage_threshold": 0.5,
+        "coverage_P_threshold": 0.5,
+        "quality_gate_passed": false,
+        "quality_gate_reason": "Prerequisites unavailable: Prerequisite unavailable: Highest wrists are ambiguous or not observed; Prerequisite unavailable: Highest wrists are ambiguous or not observed; Prerequisite unavailable: Highest wrists are ambiguous or not observed; Prerequisite unavailable: Highest wrists are ambiguous or not observed; Prerequisite unavailable: Highest wrists are ambiguous or not observed; Prerequisite unavailable: Highest wrists are ambiguous or not observed; Prerequisite unavailable: Highest wrists are ambiguous or not observed; Prerequisite unavailable: Highest wrists are ambiguous or not observed; Prerequisite unavailable: Highest wrists are ambiguous or not observed; Prerequisite unavailable: Highest wrists are ambiguous or not observed; Prerequisite unavailable: Highest wrists are ambiguous or not observed; Prerequisite unavailable: Highest wrists are ambiguous or not observed; Prerequisite unavailable: Highest wrists are ambiguous or not observed; Prerequisite unavailable: Highest wrists are ambiguous or not observed; Prerequisite unavailable: Highest wrists are ambiguous or not observed; Highest wrists are ambiguous or not observed",
+        "verdict_scope": "Evaluated 2D proxies only; DUNG is not full certainty",
+        "policy_thresholds": {
+          "min_evaluable_P": {
+            "value": 2,
+            "unit": "checks",
+            "source": "heuristic - needs calibration"
+          },
+          "coverage_P_threshold": {
+            "value": 0.5,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          },
+          "evidence_medium": {
+            "value": 0.6,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          },
+          "evidence_high": {
+            "value": 0.85,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          }
+        },
+        "ball_runtime": {
+          "available": false,
+          "reason": "Ball disabled by --no-ball"
+        }
+      },
+      "unchecked": [
+        {
+          "check": "prep_knees",
+          "rule": "prep_knees",
+          "tier": "P",
+          "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+          "textbook_lines": [
+            487
+          ]
+        },
+        {
+          "check": "stance_width",
+          "rule": "stance_width",
+          "tier": "P",
+          "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+          "textbook_lines": [
+            487
+          ]
+        },
+        {
+          "check": "arm_raise",
+          "rule": "arm_raise",
+          "tier": "P",
+          "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+          "textbook_lines": [
+            488
+          ]
+        },
+        {
+          "check": "kinetic_chain",
+          "rule": "kinetic_chain",
+          "tier": "R",
+          "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+          "textbook_lines": [
+            488,
+            499
+          ]
+        },
+        {
+          "check": "apex_timing",
+          "rule": "apex_timing",
+          "tier": "B",
+          "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+          "textbook_lines": [
+            488,
+            493,
+            496
+          ]
+        },
+        {
+          "check": "drift",
+          "rule": "drift",
+          "tier": "R",
+          "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+          "textbook_lines": [
+            494,
+            503
+          ]
+        },
+        {
+          "check": "ball_set",
+          "rule": "ball_set",
+          "tier": "B",
+          "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+          "textbook_lines": [
+            487,
+            488
+          ]
+        },
+        {
+          "check": "wrist_flexion_ball",
+          "rule": "wrist_flexion_ball",
+          "tier": "H",
+          "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+          "textbook_lines": [
+            488
+          ]
+        },
+        {
+          "check": "ball_release",
+          "rule": "ball_release",
+          "tier": "B",
+          "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+          "textbook_lines": [
+            488,
+            496
+          ]
+        },
+        {
+          "check": "foot_push",
+          "rule": "foot_push",
+          "tier": "R",
+          "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+          "textbook_lines": [
+            488
+          ]
+        },
+        {
+          "check": "guide_hand",
+          "rule": "guide_hand",
+          "tier": "B",
+          "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+          "textbook_lines": [
+            488
+          ]
+        },
+        {
+          "check": "preparation_speed",
+          "rule": "preparation_speed",
+          "tier": "R",
+          "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+          "textbook_lines": [
+            492,
+            504
+          ]
+        },
+        {
+          "check": "balance",
+          "rule": "balance",
+          "tier": "R",
+          "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+          "textbook_lines": [
+            493
+          ]
+        },
+        {
+          "check": "takeoff_both",
+          "rule": "takeoff_both",
+          "tier": "P",
+          "reason": "No interior hip apex with supported rise and descent; truncated or non-jumping motion",
+          "textbook_lines": [
+            488
+          ]
+        },
+        {
+          "check": "ball_lift",
+          "rule": "ball_lift",
+          "tier": "B",
+          "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+          "textbook_lines": [
+            487,
+            488
+          ]
+        },
+        {
+          "check": "shooting_arm",
+          "rule": "shooting_arm",
+          "tier": "P",
+          "reason": "Highest wrists are ambiguous or not observed",
+          "textbook_lines": []
+        },
+        {
+          "check": "jump_apex",
+          "rule": "jump_apex",
+          "tier": "P",
+          "reason": "No interior hip apex with supported rise and descent; truncated or non-jumping motion",
+          "textbook_lines": [
+            488,
+            493
+          ]
+        }
+      ],
+      "coverage": 0.0,
+      "coverage_P": 0.0,
+      "coverage_all": 0.0,
+      "evidence_level": "thap",
+      "evidence_note_vi": "Ch\u01b0a ki\u1ec3m tra: b\u00f3ng, b\u00e0n tay/ng\u00f3n tay, b\u1ed1i c\u1ea3nh ho\u1eb7c th\u1eddi \u0111i\u1ec3m s\u1ef1 ki\u1ec7n; m\u1ee9c b\u1eb1ng ch\u1ee9ng ch\u1ec9 m\u00f4 t\u1ea3 \u0111\u1ed9 ph\u1ee7 c\u1ee7a pose.",
+      "message_vi": "CH\u01afA \u0110\u1ee6 D\u1eee LI\u1ec6U v\u1edbi 0/4 ti\u00eau ch\u00ed \u0111o \u0111\u01b0\u1ee3c b\u1eb1ng khung x\u01b0\u01a1ng \u0111\u00e3 \u0111\u00e1nh gi\u00e1 v\u00ec ch\u1ea5t l\u01b0\u1ee3ng ho\u1eb7c s\u1ef1 ki\u1ec7n h\u00e0nh \u0111\u1ed9ng ch\u01b0a \u0111\u1ee7 tin c\u1eady; ch\u01b0a ki\u1ec3m tra: khung x\u01b0\u01a1ng ho\u1eb7c g\u00f3c nh\u00ecn, b\u00f3ng, b\u00e0n tay/ng\u00f3n tay, b\u1ed1i c\u1ea3nh ho\u1eb7c th\u1eddi \u0111i\u1ec3m s\u1ef1 ki\u1ec7n."
+    }
+  },
+  {
+    "clip": "E4/plos_pone_s003_layup_1leg.ogv",
+    "result": {
+      "action": "E4",
+      "verdict": "KHONG_DU_DU_LIEU",
+      "errors": [],
+      "metrics": {
+        "torso_px": 112.80216562711172,
+        "shooting_hand": null,
+        "hip_apex_frame": 25,
+        "pose_rise": 0.06510270397773232,
+        "pose_fall": 0.0,
+        "foot_events": {
+          "feet": {
+            "left": {
+              "contact_intervals": [],
+              "toe_off": [],
+              "heel_strike": [],
+              "reliability": 0.0,
+              "reason": "Insufficient confident torso for pixel-to-torso normalization"
+            },
+            "right": {
+              "contact_intervals": [],
+              "toe_off": [],
+              "heel_strike": [],
+              "reliability": 0.0,
+              "reason": "Insufficient confident torso for pixel-to-torso normalization"
+            }
+          },
+          "airborne": [],
+          "hip_apex_frame": null,
+          "primary_jump": null,
+          "reliability": 0.0,
+          "reason": "Insufficient confident torso for pixel-to-torso normalization",
+          "floor": null,
+          "assumptions": [
+            "Upright image vertical; no unobservable smooth camera motion. Single dominant jump.",
+            "Hip/sole velocity extrema estimate contact time; physical contact unverified."
+          ]
+        }
+      },
+      "quality": {
+        "valid_frac": 0.30425963488843816,
+        "checks": {
+          "shooting_hand": {
+            "status": "unknown",
+            "reason": "Shooting hand ambiguous or both wrists not observed near candidate peak",
+            "tier": "P",
+            "textbook_lines": [],
+            "core": false
+          },
+          "last_dribble": {
+            "status": "unknown",
+            "reason": "Ball speed/force unavailable; pose cannot establish strong last dribble",
+            "tier": "B",
+            "textbook_lines": [
+              510
+            ],
+            "core": false
+          },
+          "ball_path": {
+            "status": "unknown",
+            "reason": "Waist-to-shoulder ball path needs ball tracking; wrist path is not the ball",
+            "tier": "B",
+            "textbook_lines": [
+              511
+            ],
+            "core": true
+          },
+          "catch_security": {
+            "status": "unknown",
+            "reason": "Ball retention after gather requires ball observations",
+            "tier": "B",
+            "textbook_lines": [
+              527
+            ],
+            "core": false
+          },
+          "finger_roll": {
+            "status": "unknown",
+            "reason": "COCO-17 lacks palm/finger rotation, spin and release fingers",
+            "tier": "H",
+            "textbook_lines": [
+              513
+            ],
+            "core": false
+          },
+          "step_count": {
+            "status": "unknown",
+            "reason": "Insufficient confident torso for pixel-to-torso normalization",
+            "textbook_lines": [
+              510,
+              515
+            ],
+            "tier": "B",
+            "core": true
+          },
+          "catch_support": {
+            "status": "unknown",
+            "reason": "Ball-hand contact and secure support require ball tracking; wrist separation is insufficient",
+            "tier": "B",
+            "textbook_lines": [
+              529
+            ],
+            "core": true
+          },
+          "hang_time": {
+            "status": "unknown",
+            "reason": "Insufficient confident torso for pixel-to-torso normalization",
+            "textbook_lines": [
+              522
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "arm_raise": {
+            "status": "unknown",
+            "reason": "No interior hip apex with supported rise AND fall above the vertical-excursion tolerance",
+            "tier": "P",
+            "textbook_lines": [
+              512
+            ],
+            "core": true
+          },
+          "gather_airborne": {
+            "status": "unknown",
+            "reason": "Insufficient confident torso for pixel-to-torso normalization",
+            "textbook_lines": [
+              510
+            ],
+            "tier": "B",
+            "core": true
+          },
+          "step_length": {
+            "status": "unknown",
+            "reason": "Insufficient confident torso for pixel-to-torso normalization",
+            "textbook_lines": [
+              510
+            ],
+            "tier": "B",
+            "core": true
+          },
+          "step_low": {
+            "status": "unknown",
+            "reason": "Insufficient confident torso for pixel-to-torso normalization",
+            "textbook_lines": [
+              510
+            ],
+            "tier": "B",
+            "core": true
+          },
+          "takeoff_foot": {
+            "status": "unknown",
+            "reason": "Insufficient confident torso for pixel-to-torso normalization",
+            "textbook_lines": [
+              511
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "knee_drive": {
+            "status": "unknown",
+            "reason": "Insufficient confident torso for pixel-to-torso normalization",
+            "textbook_lines": [
+              511
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "apex_timing": {
+            "status": "unknown",
+            "reason": "Insufficient supported duration/torso; Supported rise/fall around hip apex and distinct release proxy required",
+            "tier": "R",
+            "textbook_lines": [
+              512,
+              524
+            ],
+            "core": true
+          },
+          "lean": {
+            "status": "unknown",
+            "reason": "Insufficient supported duration/torso; True release, supported profile torso and calibrated approach_direction required",
+            "tier": "R",
+            "textbook_lines": [
+              522,
+              524
+            ],
+            "core": true
+          },
+          "landing": {
+            "status": "unknown",
+            "reason": "Insufficient confident torso for pixel-to-torso normalization",
+            "textbook_lines": [
+              513
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "thigh_lowering": {
+            "status": "unknown",
+            "reason": "Insufficient confident torso for pixel-to-torso normalization",
+            "textbook_lines": [
+              513
+            ],
+            "tier": "B",
+            "core": true
+          },
+          "elbow_raise": {
+            "status": "unknown",
+            "reason": "Insufficient supported duration/torso; True release, known shooting hand and visible elbow/shoulder required",
+            "tier": "R",
+            "textbook_lines": [
+              512
+            ],
+            "core": true
+          },
+          "foot_surface": {
+            "status": "unknown",
+            "reason": "COCO-17 lacks heel/toe contact and pressure",
+            "tier": "R",
+            "textbook_lines": [
+              510,
+              513
+            ],
+            "core": false
+          }
+        },
+        "unknown": [
+          "shooting_hand",
+          "last_dribble",
+          "ball_path",
+          "catch_security",
+          "finger_roll",
+          "step_count",
+          "catch_support",
+          "hang_time",
+          "arm_raise",
+          "gather_airborne",
+          "step_length",
+          "step_low",
+          "takeoff_foot",
+          "knee_drive",
+          "apex_timing",
+          "lean",
+          "landing",
+          "thigh_lowering",
+          "elbow_raise",
+          "foot_surface"
+        ],
+        "release_is_proxy": false,
+        "release_available": false,
+        "core_evaluated": 0,
+        "core_total": 15,
+        "evaluable_P": 0,
+        "total_P": 5,
+        "min_evaluable_P": 2,
+        "coverage_threshold": 0.5,
+        "coverage_P_threshold": 0.5,
+        "quality_gate_passed": false,
+        "quality_gate_reason": "Insufficient supported duration/torso",
+        "verdict_scope": "Evaluated 2D proxies only; DUNG is not full certainty",
+        "policy_thresholds": {
+          "min_evaluable_P": {
+            "value": 2,
+            "unit": "checks",
+            "source": "heuristic - needs calibration"
+          },
+          "coverage_P_threshold": {
+            "value": 0.5,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          },
+          "evidence_medium": {
+            "value": 0.6,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          },
+          "evidence_high": {
+            "value": 0.85,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          }
+        },
+        "ball_runtime": {
+          "available": false,
+          "reason": "Ball disabled by --no-ball"
+        }
+      },
+      "unchecked": [
+        {
+          "check": "shooting_hand",
+          "rule": "shooting_hand",
+          "tier": "P",
+          "reason": "Shooting hand ambiguous or both wrists not observed near candidate peak",
+          "textbook_lines": []
+        },
+        {
+          "check": "last_dribble",
+          "rule": "last_dribble",
+          "tier": "B",
+          "reason": "Ball speed/force unavailable; pose cannot establish strong last dribble",
+          "textbook_lines": [
+            510
+          ]
+        },
+        {
+          "check": "ball_path",
+          "rule": "ball_path",
+          "tier": "B",
+          "reason": "Waist-to-shoulder ball path needs ball tracking; wrist path is not the ball",
+          "textbook_lines": [
+            511
+          ]
+        },
+        {
+          "check": "catch_security",
+          "rule": "catch_security",
+          "tier": "B",
+          "reason": "Ball retention after gather requires ball observations",
+          "textbook_lines": [
+            527
+          ]
+        },
+        {
+          "check": "finger_roll",
+          "rule": "finger_roll",
+          "tier": "H",
+          "reason": "COCO-17 lacks palm/finger rotation, spin and release fingers",
+          "textbook_lines": [
+            513
+          ]
+        },
+        {
+          "check": "step_count",
+          "rule": "step_count",
+          "tier": "B",
+          "reason": "Insufficient confident torso for pixel-to-torso normalization",
+          "textbook_lines": [
+            510,
+            515
+          ]
+        },
+        {
+          "check": "catch_support",
+          "rule": "catch_support",
+          "tier": "B",
+          "reason": "Ball-hand contact and secure support require ball tracking; wrist separation is insufficient",
+          "textbook_lines": [
+            529
+          ]
+        },
+        {
+          "check": "hang_time",
+          "rule": "hang_time",
+          "tier": "P",
+          "reason": "Insufficient confident torso for pixel-to-torso normalization",
+          "textbook_lines": [
+            522
+          ]
+        },
+        {
+          "check": "arm_raise",
+          "rule": "arm_raise",
+          "tier": "P",
+          "reason": "No interior hip apex with supported rise AND fall above the vertical-excursion tolerance",
+          "textbook_lines": [
+            512
+          ]
+        },
+        {
+          "check": "gather_airborne",
+          "rule": "gather_airborne",
+          "tier": "B",
+          "reason": "Insufficient confident torso for pixel-to-torso normalization",
+          "textbook_lines": [
+            510
+          ]
+        },
+        {
+          "check": "step_length",
+          "rule": "step_length",
+          "tier": "B",
+          "reason": "Insufficient confident torso for pixel-to-torso normalization",
+          "textbook_lines": [
+            510
+          ]
+        },
+        {
+          "check": "step_low",
+          "rule": "step_low",
+          "tier": "B",
+          "reason": "Insufficient confident torso for pixel-to-torso normalization",
+          "textbook_lines": [
+            510
+          ]
+        },
+        {
+          "check": "takeoff_foot",
+          "rule": "takeoff_foot",
+          "tier": "P",
+          "reason": "Insufficient confident torso for pixel-to-torso normalization",
+          "textbook_lines": [
+            511
+          ]
+        },
+        {
+          "check": "knee_drive",
+          "rule": "knee_drive",
+          "tier": "P",
+          "reason": "Insufficient confident torso for pixel-to-torso normalization",
+          "textbook_lines": [
+            511
+          ]
+        },
+        {
+          "check": "apex_timing",
+          "rule": "apex_timing",
+          "tier": "R",
+          "reason": "Insufficient supported duration/torso; Supported rise/fall around hip apex and distinct release proxy required",
+          "textbook_lines": [
+            512,
+            524
+          ]
+        },
+        {
+          "check": "lean",
+          "rule": "lean",
+          "tier": "R",
+          "reason": "Insufficient supported duration/torso; True release, supported profile torso and calibrated approach_direction required",
+          "textbook_lines": [
+            522,
+            524
+          ]
+        },
+        {
+          "check": "landing",
+          "rule": "landing",
+          "tier": "P",
+          "reason": "Insufficient confident torso for pixel-to-torso normalization",
+          "textbook_lines": [
+            513
+          ]
+        },
+        {
+          "check": "thigh_lowering",
+          "rule": "thigh_lowering",
+          "tier": "B",
+          "reason": "Insufficient confident torso for pixel-to-torso normalization",
+          "textbook_lines": [
+            513
+          ]
+        },
+        {
+          "check": "elbow_raise",
+          "rule": "elbow_raise",
+          "tier": "R",
+          "reason": "Insufficient supported duration/torso; True release, known shooting hand and visible elbow/shoulder required",
+          "textbook_lines": [
+            512
+          ]
+        },
+        {
+          "check": "foot_surface",
+          "rule": "foot_surface",
+          "tier": "R",
+          "reason": "COCO-17 lacks heel/toe contact and pressure",
+          "textbook_lines": [
+            510,
+            513
+          ]
+        }
+      ],
+      "coverage": 0.0,
+      "coverage_P": 0.0,
+      "coverage_all": 0.0,
+      "evidence_level": "thap",
+      "evidence_note_vi": "Ch\u01b0a ki\u1ec3m tra: b\u00f3ng, b\u00e0n tay/ng\u00f3n tay, b\u1ed1i c\u1ea3nh ho\u1eb7c th\u1eddi \u0111i\u1ec3m s\u1ef1 ki\u1ec7n; m\u1ee9c b\u1eb1ng ch\u1ee9ng ch\u1ec9 m\u00f4 t\u1ea3 \u0111\u1ed9 ph\u1ee7 c\u1ee7a pose.",
+      "message_vi": "CH\u01afA \u0110\u1ee6 D\u1eee LI\u1ec6U v\u1edbi 0/5 ti\u00eau ch\u00ed \u0111o \u0111\u01b0\u1ee3c b\u1eb1ng khung x\u01b0\u01a1ng \u0111\u00e3 \u0111\u00e1nh gi\u00e1 v\u00ec ch\u1ea5t l\u01b0\u1ee3ng ho\u1eb7c s\u1ef1 ki\u1ec7n h\u00e0nh \u0111\u1ed9ng ch\u01b0a \u0111\u1ee7 tin c\u1eady; ch\u01b0a ki\u1ec3m tra: khung x\u01b0\u01a1ng ho\u1eb7c g\u00f3c nh\u00ecn, b\u00f3ng, b\u00e0n tay/ng\u00f3n tay, b\u1ed1i c\u1ea3nh ho\u1eb7c th\u1eddi \u0111i\u1ec3m s\u1ef1 ki\u1ec7n."
+    }
+  },
+  {
+    "clip": "E4/plos_pone_s006_layup_2leg.ogv",
+    "result": {
+      "action": "E4",
+      "verdict": "KHONG_DU_DU_LIEU",
+      "errors": [],
+      "metrics": {
+        "torso_px": 179.75907584662056,
+        "shooting_hand": "right",
+        "hip_apex_frame": 67,
+        "pose_rise": 1.1599884421458664,
+        "pose_fall": 1.167231038296685,
+        "thigh_angle_horizontal_deg": 23.224018462697916,
+        "thigh_candidate_hip_reversal": 0.11826712554344754,
+        "thigh_vertical_observed": 0.28589529004667646,
+        "apex_arm_frame": 72,
+        "foot_events": {
+          "feet": {
+            "left": {
+              "contact_intervals": [],
+              "toe_off": [],
+              "heel_strike": [],
+              "reliability": 0.0,
+              "reason": "Aggregate contact-time proxy; last support foot and bilateral landing unresolved"
+            },
+            "right": {
+              "contact_intervals": [],
+              "toe_off": [],
+              "heel_strike": [],
+              "reliability": 0.0,
+              "reason": "Aggregate contact-time proxy; last support foot and bilateral landing unresolved"
+            }
+          },
+          "airborne": [
+            {
+              "start": 64,
+              "end": 75,
+              "hip_apex_frame": 67,
+              "departure_frames": [
+                64
+              ],
+              "landing_frames": [
+                75
+              ],
+              "takeoff_foot": null,
+              "landing_together": null,
+              "reliability": 1.0,
+              "reason": "Aggregate contact-time proxy; last support foot and bilateral landing unresolved",
+              "method": "hip_sole_velocity",
+              "is_proxy": true,
+              "takeoff_frame": 63,
+              "landing_frame": 75,
+              "cues": {
+                "sole_takeoff_peak": 64,
+                "hip_takeoff_peak": 61,
+                "sole_landing_peak": 74,
+                "hip_landing_peak": 77
+              },
+              "contact_verified": false,
+              "foot_specific": false
+            }
+          ],
+          "hip_apex_frame": 67,
+          "primary_jump": {
+            "start": 64,
+            "end": 75,
+            "hip_apex_frame": 67,
+            "departure_frames": [
+              64
+            ],
+            "landing_frames": [
+              75
+            ],
+            "takeoff_foot": null,
+            "landing_together": null,
+            "reliability": 1.0,
+            "reason": "Aggregate contact-time proxy; last support foot and bilateral landing unresolved",
+            "method": "hip_sole_velocity",
+            "is_proxy": true,
+            "takeoff_frame": 63,
+            "landing_frame": 75,
+            "cues": {
+              "sole_takeoff_peak": 64,
+              "hip_takeoff_peak": 61,
+              "sole_landing_peak": 74,
+              "hip_landing_peak": 77
+            },
+            "contact_verified": false,
+            "foot_specific": false
+          },
+          "reliability": 1.0,
+          "reason": null,
+          "floor": null,
+          "assumptions": [
+            "Upright image vertical; no unobservable smooth camera motion. Single dominant jump.",
+            "Hip/sole velocity extrema estimate contact time; physical contact unverified."
+          ],
+          "torso_px": 179.39072004456472,
+          "legacy_floor_diagnostic": {
+            "slope": 0.07311256220889675,
+            "intercept_px": 865.2449816220591,
+            "residual_torso": 0.16706356272105052
+          }
+        },
+        "release_proxy": {
+          "frame": 68,
+          "shooting_hand": "right",
+          "reliability": 0.6749730110168457,
+          "is_proxy": true,
+          "reason": "Raised-wrist/body-apex timing proxy; ball and finger separation unobserved",
+          "method": "body_apex_raised_wrist",
+          "contact_verified": false,
+          "body_apex_frame": 67,
+          "wrist_peak_frame": 69,
+          "search_radius_frames": 3,
+          "uncertainty_frames": null
+        }
+      },
+      "quality": {
+        "valid_frac": 0.9764705882352941,
+        "checks": {
+          "last_dribble": {
+            "status": "unknown",
+            "reason": "Ball speed/force unavailable; pose cannot establish strong last dribble",
+            "tier": "B",
+            "textbook_lines": [
+              510
+            ],
+            "core": false
+          },
+          "ball_path": {
+            "status": "unknown",
+            "reason": "Waist-to-shoulder ball path needs ball tracking; wrist path is not the ball",
+            "tier": "B",
+            "textbook_lines": [
+              511
+            ],
+            "core": true
+          },
+          "catch_security": {
+            "status": "unknown",
+            "reason": "Ball retention after gather requires ball observations",
+            "tier": "B",
+            "textbook_lines": [
+              527
+            ],
+            "core": false
+          },
+          "finger_roll": {
+            "status": "unknown",
+            "reason": "COCO-17 lacks palm/finger rotation, spin and release fingers",
+            "tier": "H",
+            "textbook_lines": [
+              513
+            ],
+            "core": false
+          },
+          "step_count": {
+            "status": "unknown",
+            "reason": "Independent ball gather/release required; feet alone cannot establish possession",
+            "textbook_lines": [
+              510,
+              515
+            ],
+            "tier": "B",
+            "core": true
+          },
+          "catch_support": {
+            "status": "unknown",
+            "reason": "Ball-hand contact and secure support require ball tracking; wrist separation is insufficient",
+            "tier": "B",
+            "textbook_lines": [
+              529
+            ],
+            "core": true
+          },
+          "hang_time": {
+            "status": "unknown",
+            "reason": "Aggregate contact-time proxy; last support foot and bilateral landing unresolved",
+            "textbook_lines": [
+              522
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "knee_drive": {
+            "status": "unknown",
+            "reason": "Last support foot unresolved; cannot identify a unilateral swing-thigh ascent",
+            "textbook_lines": [
+              511
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "arm_raise": {
+            "status": "pass",
+            "value": -0.42729652002431573,
+            "tier": "P",
+            "textbook_lines": [
+              512
+            ],
+            "core": true
+          },
+          "landing": {
+            "status": "unknown",
+            "reason": "Aggregate contact-time proxy; last support foot and bilateral landing unresolved",
+            "textbook_lines": [
+              513
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "takeoff_foot": {
+            "status": "unknown",
+            "reason": "Aggregate contact-time proxy; last support foot and bilateral landing unresolved",
+            "textbook_lines": [
+              511
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "gather_airborne": {
+            "status": "unknown",
+            "reason": "Independent ball gather/release required; feet alone cannot establish possession",
+            "textbook_lines": [
+              510
+            ],
+            "tier": "B",
+            "core": true
+          },
+          "step_length": {
+            "status": "unknown",
+            "reason": "Independent ball gather/release required; feet alone cannot establish possession",
+            "textbook_lines": [
+              510
+            ],
+            "tier": "B",
+            "core": true
+          },
+          "step_low": {
+            "status": "unknown",
+            "reason": "Independent ball gather/release required; feet alone cannot establish possession",
+            "textbook_lines": [
+              510
+            ],
+            "tier": "B",
+            "core": true
+          },
+          "apex_timing": {
+            "status": "unknown",
+            "reason": "Supported rise/fall around hip apex and distinct release proxy required",
+            "tier": "R",
+            "textbook_lines": [
+              512,
+              524
+            ],
+            "core": true
+          },
+          "lean": {
+            "status": "unknown",
+            "reason": "True release, supported profile torso and calibrated approach_direction required",
+            "tier": "R",
+            "textbook_lines": [
+              522,
+              524
+            ],
+            "core": true
+          },
+          "thigh_lowering": {
+            "status": "unknown",
+            "reason": "Independent ball release frame required; a body-apex/wrist proxy cannot judge release coordination",
+            "textbook_lines": [
+              513
+            ],
+            "tier": "B",
+            "core": true
+          },
+          "elbow_raise": {
+            "status": "unknown",
+            "reason": "True release, known shooting hand and visible elbow/shoulder required",
+            "tier": "R",
+            "textbook_lines": [
+              512
+            ],
+            "core": true
+          },
+          "foot_surface": {
+            "status": "unknown",
+            "reason": "COCO-17 lacks heel/toe contact and pressure",
+            "tier": "R",
+            "textbook_lines": [
+              510,
+              513
+            ],
+            "core": false
+          }
+        },
+        "unknown": [
+          "last_dribble",
+          "ball_path",
+          "catch_security",
+          "finger_roll",
+          "step_count",
+          "catch_support",
+          "hang_time",
+          "knee_drive",
+          "landing",
+          "takeoff_foot",
+          "gather_airborne",
+          "step_length",
+          "step_low",
+          "apex_timing",
+          "lean",
+          "thigh_lowering",
+          "elbow_raise",
+          "foot_surface"
+        ],
+        "release_is_proxy": false,
+        "release_available": false,
+        "core_evaluated": 1,
+        "core_total": 15,
+        "evaluable_P": 1,
+        "total_P": 5,
+        "min_evaluable_P": 2,
+        "coverage_threshold": 0.5,
+        "coverage_P_threshold": 0.5,
+        "quality_gate_passed": true,
+        "quality_gate_reason": "",
+        "verdict_scope": "Evaluated 2D proxies only; DUNG is not full certainty",
+        "policy_thresholds": {
+          "min_evaluable_P": {
+            "value": 2,
+            "unit": "checks",
+            "source": "heuristic - needs calibration"
+          },
+          "coverage_P_threshold": {
+            "value": 0.5,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          },
+          "evidence_medium": {
+            "value": 0.6,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          },
+          "evidence_high": {
+            "value": 0.85,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          }
+        },
+        "ball_runtime": {
+          "available": false,
+          "reason": "Ball disabled by --no-ball"
+        }
+      },
+      "unchecked": [
+        {
+          "check": "last_dribble",
+          "rule": "last_dribble",
+          "tier": "B",
+          "reason": "Ball speed/force unavailable; pose cannot establish strong last dribble",
+          "textbook_lines": [
+            510
+          ]
+        },
+        {
+          "check": "ball_path",
+          "rule": "ball_path",
+          "tier": "B",
+          "reason": "Waist-to-shoulder ball path needs ball tracking; wrist path is not the ball",
+          "textbook_lines": [
+            511
+          ]
+        },
+        {
+          "check": "catch_security",
+          "rule": "catch_security",
+          "tier": "B",
+          "reason": "Ball retention after gather requires ball observations",
+          "textbook_lines": [
+            527
+          ]
+        },
+        {
+          "check": "finger_roll",
+          "rule": "finger_roll",
+          "tier": "H",
+          "reason": "COCO-17 lacks palm/finger rotation, spin and release fingers",
+          "textbook_lines": [
+            513
+          ]
+        },
+        {
+          "check": "step_count",
+          "rule": "step_count",
+          "tier": "B",
+          "reason": "Independent ball gather/release required; feet alone cannot establish possession",
+          "textbook_lines": [
+            510,
+            515
+          ]
+        },
+        {
+          "check": "catch_support",
+          "rule": "catch_support",
+          "tier": "B",
+          "reason": "Ball-hand contact and secure support require ball tracking; wrist separation is insufficient",
+          "textbook_lines": [
+            529
+          ]
+        },
+        {
+          "check": "hang_time",
+          "rule": "hang_time",
+          "tier": "P",
+          "reason": "Aggregate contact-time proxy; last support foot and bilateral landing unresolved",
+          "textbook_lines": [
+            522
+          ]
+        },
+        {
+          "check": "knee_drive",
+          "rule": "knee_drive",
+          "tier": "P",
+          "reason": "Last support foot unresolved; cannot identify a unilateral swing-thigh ascent",
+          "textbook_lines": [
+            511
+          ]
+        },
+        {
+          "check": "landing",
+          "rule": "landing",
+          "tier": "P",
+          "reason": "Aggregate contact-time proxy; last support foot and bilateral landing unresolved",
+          "textbook_lines": [
+            513
+          ]
+        },
+        {
+          "check": "takeoff_foot",
+          "rule": "takeoff_foot",
+          "tier": "P",
+          "reason": "Aggregate contact-time proxy; last support foot and bilateral landing unresolved",
+          "textbook_lines": [
+            511
+          ]
+        },
+        {
+          "check": "gather_airborne",
+          "rule": "gather_airborne",
+          "tier": "B",
+          "reason": "Independent ball gather/release required; feet alone cannot establish possession",
+          "textbook_lines": [
+            510
+          ]
+        },
+        {
+          "check": "step_length",
+          "rule": "step_length",
+          "tier": "B",
+          "reason": "Independent ball gather/release required; feet alone cannot establish possession",
+          "textbook_lines": [
+            510
+          ]
+        },
+        {
+          "check": "step_low",
+          "rule": "step_low",
+          "tier": "B",
+          "reason": "Independent ball gather/release required; feet alone cannot establish possession",
+          "textbook_lines": [
+            510
+          ]
+        },
+        {
+          "check": "apex_timing",
+          "rule": "apex_timing",
+          "tier": "R",
+          "reason": "Supported rise/fall around hip apex and distinct release proxy required",
+          "textbook_lines": [
+            512,
+            524
+          ]
+        },
+        {
+          "check": "lean",
+          "rule": "lean",
+          "tier": "R",
+          "reason": "True release, supported profile torso and calibrated approach_direction required",
+          "textbook_lines": [
+            522,
+            524
+          ]
+        },
+        {
+          "check": "thigh_lowering",
+          "rule": "thigh_lowering",
+          "tier": "B",
+          "reason": "Independent ball release frame required; a body-apex/wrist proxy cannot judge release coordination",
+          "textbook_lines": [
+            513
+          ]
+        },
+        {
+          "check": "elbow_raise",
+          "rule": "elbow_raise",
+          "tier": "R",
+          "reason": "True release, known shooting hand and visible elbow/shoulder required",
+          "textbook_lines": [
+            512
+          ]
+        },
+        {
+          "check": "foot_surface",
+          "rule": "foot_surface",
+          "tier": "R",
+          "reason": "COCO-17 lacks heel/toe contact and pressure",
+          "textbook_lines": [
+            510,
+            513
+          ]
+        }
+      ],
+      "coverage": 0.2,
+      "coverage_P": 0.2,
+      "coverage_all": 0.06666666666666667,
+      "evidence_level": "thap",
+      "evidence_note_vi": "Ch\u01b0a ki\u1ec3m tra: b\u00f3ng, b\u00e0n tay/ng\u00f3n tay, b\u1ed1i c\u1ea3nh ho\u1eb7c th\u1eddi \u0111i\u1ec3m s\u1ef1 ki\u1ec7n; m\u1ee9c b\u1eb1ng ch\u1ee9ng ch\u1ec9 m\u00f4 t\u1ea3 \u0111\u1ed9 ph\u1ee7 c\u1ee7a pose.",
+      "message_vi": "CH\u01afA \u0110\u1ee6 D\u1eee LI\u1ec6U v\u1edbi 1/5 ti\u00eau ch\u00ed \u0111o \u0111\u01b0\u1ee3c b\u1eb1ng khung x\u01b0\u01a1ng \u0111\u00e3 \u0111\u00e1nh gi\u00e1; ch\u01b0a ki\u1ec3m tra: khung x\u01b0\u01a1ng ho\u1eb7c g\u00f3c nh\u00ecn, b\u00f3ng, b\u00e0n tay/ng\u00f3n tay, b\u1ed1i c\u1ea3nh ho\u1eb7c th\u1eddi \u0111i\u1ec3m s\u1ef1 ki\u1ec7n."
+    }
+  },
+  {
+    "clip": "E4/plos_pone_s008_layup_run.ogv",
+    "result": {
+      "action": "E4",
+      "verdict": "KHONG_DU_DU_LIEU",
+      "errors": [],
+      "metrics": {
+        "torso_px": 125.69907431251579,
+        "shooting_hand": "right",
+        "hip_apex_frame": 79,
+        "pose_rise": 1.298654290201119,
+        "pose_fall": 1.9224164583295122,
+        "apex_arm_frame": 81,
+        "foot_events": {
+          "feet": {
+            "left": {
+              "contact_intervals": [],
+              "toe_off": [],
+              "heel_strike": [],
+              "reliability": 0.0,
+              "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit"
+            },
+            "right": {
+              "contact_intervals": [],
+              "toe_off": [],
+              "heel_strike": [],
+              "reliability": 0.0,
+              "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit"
+            }
+          },
+          "airborne": [],
+          "hip_apex_frame": null,
+          "primary_jump": null,
+          "reliability": 0.0,
+          "reason": "Hip/sole velocity boundary disagreement exceeds temporal tolerance",
+          "floor": {
+            "slope": -0.3714343725371723,
+            "intercept_px": 1292.0184671415807,
+            "residual_torso": 0.3266632343970608
+          },
+          "assumptions": [
+            "Upright image vertical; no unobservable smooth camera motion. Single dominant jump.",
+            "Hip/sole velocity extrema estimate contact time; physical contact unverified."
+          ],
+          "torso_px": 124.22562895065667
+        }
+      },
+      "quality": {
+        "valid_frac": 0.9861265260821309,
+        "checks": {
+          "last_dribble": {
+            "status": "unknown",
+            "reason": "Ball speed/force unavailable; pose cannot establish strong last dribble",
+            "tier": "B",
+            "textbook_lines": [
+              510
+            ],
+            "core": false
+          },
+          "ball_path": {
+            "status": "unknown",
+            "reason": "Waist-to-shoulder ball path needs ball tracking; wrist path is not the ball",
+            "tier": "B",
+            "textbook_lines": [
+              511
+            ],
+            "core": true
+          },
+          "catch_security": {
+            "status": "unknown",
+            "reason": "Ball retention after gather requires ball observations",
+            "tier": "B",
+            "textbook_lines": [
+              527
+            ],
+            "core": false
+          },
+          "finger_roll": {
+            "status": "unknown",
+            "reason": "COCO-17 lacks palm/finger rotation, spin and release fingers",
+            "tier": "H",
+            "textbook_lines": [
+              513
+            ],
+            "core": false
+          },
+          "step_count": {
+            "status": "unknown",
+            "reason": "Hip/sole velocity boundary disagreement exceeds temporal tolerance",
+            "textbook_lines": [
+              510,
+              515
+            ],
+            "tier": "B",
+            "core": true
+          },
+          "catch_support": {
+            "status": "unknown",
+            "reason": "Ball-hand contact and secure support require ball tracking; wrist separation is insufficient",
+            "tier": "B",
+            "textbook_lines": [
+              529
+            ],
+            "core": true
+          },
+          "hang_time": {
+            "status": "unknown",
+            "reason": "Hip/sole velocity boundary disagreement exceeds temporal tolerance",
+            "textbook_lines": [
+              522
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "knee_drive": {
+            "status": "unknown",
+            "reason": "Hip/sole velocity boundary disagreement exceeds temporal tolerance",
+            "textbook_lines": [
+              511
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "arm_raise": {
+            "status": "pass",
+            "value": -0.6413824989672612,
+            "tier": "P",
+            "textbook_lines": [
+              512
+            ],
+            "core": true
+          },
+          "takeoff_foot": {
+            "status": "unknown",
+            "reason": "Hip/sole velocity boundary disagreement exceeds temporal tolerance",
+            "textbook_lines": [
+              511
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "landing": {
+            "status": "unknown",
+            "reason": "Hip/sole velocity boundary disagreement exceeds temporal tolerance",
+            "textbook_lines": [
+              513
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "gather_airborne": {
+            "status": "unknown",
+            "reason": "Hip/sole velocity boundary disagreement exceeds temporal tolerance",
+            "textbook_lines": [
+              510
+            ],
+            "tier": "B",
+            "core": true
+          },
+          "step_length": {
+            "status": "unknown",
+            "reason": "Hip/sole velocity boundary disagreement exceeds temporal tolerance",
+            "textbook_lines": [
+              510
+            ],
+            "tier": "B",
+            "core": true
+          },
+          "step_low": {
+            "status": "unknown",
+            "reason": "Hip/sole velocity boundary disagreement exceeds temporal tolerance",
+            "textbook_lines": [
+              510
+            ],
+            "tier": "B",
+            "core": true
+          },
+          "apex_timing": {
+            "status": "unknown",
+            "reason": "Supported rise/fall around hip apex and distinct release proxy required",
+            "tier": "R",
+            "textbook_lines": [
+              512,
+              524
+            ],
+            "core": true
+          },
+          "lean": {
+            "status": "unknown",
+            "reason": "True release, supported profile torso and calibrated approach_direction required",
+            "tier": "R",
+            "textbook_lines": [
+              522,
+              524
+            ],
+            "core": true
+          },
+          "thigh_lowering": {
+            "status": "unknown",
+            "reason": "Hip/sole velocity boundary disagreement exceeds temporal tolerance",
+            "textbook_lines": [
+              513
+            ],
+            "tier": "B",
+            "core": true
+          },
+          "elbow_raise": {
+            "status": "unknown",
+            "reason": "True release, known shooting hand and visible elbow/shoulder required",
+            "tier": "R",
+            "textbook_lines": [
+              512
+            ],
+            "core": true
+          },
+          "foot_surface": {
+            "status": "unknown",
+            "reason": "COCO-17 lacks heel/toe contact and pressure",
+            "tier": "R",
+            "textbook_lines": [
+              510,
+              513
+            ],
+            "core": false
+          }
+        },
+        "unknown": [
+          "last_dribble",
+          "ball_path",
+          "catch_security",
+          "finger_roll",
+          "step_count",
+          "catch_support",
+          "hang_time",
+          "knee_drive",
+          "takeoff_foot",
+          "landing",
+          "gather_airborne",
+          "step_length",
+          "step_low",
+          "apex_timing",
+          "lean",
+          "thigh_lowering",
+          "elbow_raise",
+          "foot_surface"
+        ],
+        "release_is_proxy": false,
+        "release_available": false,
+        "core_evaluated": 1,
+        "core_total": 15,
+        "evaluable_P": 1,
+        "total_P": 5,
+        "min_evaluable_P": 2,
+        "coverage_threshold": 0.5,
+        "coverage_P_threshold": 0.5,
+        "quality_gate_passed": true,
+        "quality_gate_reason": "",
+        "verdict_scope": "Evaluated 2D proxies only; DUNG is not full certainty",
+        "policy_thresholds": {
+          "min_evaluable_P": {
+            "value": 2,
+            "unit": "checks",
+            "source": "heuristic - needs calibration"
+          },
+          "coverage_P_threshold": {
+            "value": 0.5,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          },
+          "evidence_medium": {
+            "value": 0.6,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          },
+          "evidence_high": {
+            "value": 0.85,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          }
+        },
+        "ball_runtime": {
+          "available": false,
+          "reason": "Ball disabled by --no-ball"
+        }
+      },
+      "unchecked": [
+        {
+          "check": "last_dribble",
+          "rule": "last_dribble",
+          "tier": "B",
+          "reason": "Ball speed/force unavailable; pose cannot establish strong last dribble",
+          "textbook_lines": [
+            510
+          ]
+        },
+        {
+          "check": "ball_path",
+          "rule": "ball_path",
+          "tier": "B",
+          "reason": "Waist-to-shoulder ball path needs ball tracking; wrist path is not the ball",
+          "textbook_lines": [
+            511
+          ]
+        },
+        {
+          "check": "catch_security",
+          "rule": "catch_security",
+          "tier": "B",
+          "reason": "Ball retention after gather requires ball observations",
+          "textbook_lines": [
+            527
+          ]
+        },
+        {
+          "check": "finger_roll",
+          "rule": "finger_roll",
+          "tier": "H",
+          "reason": "COCO-17 lacks palm/finger rotation, spin and release fingers",
+          "textbook_lines": [
+            513
+          ]
+        },
+        {
+          "check": "step_count",
+          "rule": "step_count",
+          "tier": "B",
+          "reason": "Hip/sole velocity boundary disagreement exceeds temporal tolerance",
+          "textbook_lines": [
+            510,
+            515
+          ]
+        },
+        {
+          "check": "catch_support",
+          "rule": "catch_support",
+          "tier": "B",
+          "reason": "Ball-hand contact and secure support require ball tracking; wrist separation is insufficient",
+          "textbook_lines": [
+            529
+          ]
+        },
+        {
+          "check": "hang_time",
+          "rule": "hang_time",
+          "tier": "P",
+          "reason": "Hip/sole velocity boundary disagreement exceeds temporal tolerance",
+          "textbook_lines": [
+            522
+          ]
+        },
+        {
+          "check": "knee_drive",
+          "rule": "knee_drive",
+          "tier": "P",
+          "reason": "Hip/sole velocity boundary disagreement exceeds temporal tolerance",
+          "textbook_lines": [
+            511
+          ]
+        },
+        {
+          "check": "takeoff_foot",
+          "rule": "takeoff_foot",
+          "tier": "P",
+          "reason": "Hip/sole velocity boundary disagreement exceeds temporal tolerance",
+          "textbook_lines": [
+            511
+          ]
+        },
+        {
+          "check": "landing",
+          "rule": "landing",
+          "tier": "P",
+          "reason": "Hip/sole velocity boundary disagreement exceeds temporal tolerance",
+          "textbook_lines": [
+            513
+          ]
+        },
+        {
+          "check": "gather_airborne",
+          "rule": "gather_airborne",
+          "tier": "B",
+          "reason": "Hip/sole velocity boundary disagreement exceeds temporal tolerance",
+          "textbook_lines": [
+            510
+          ]
+        },
+        {
+          "check": "step_length",
+          "rule": "step_length",
+          "tier": "B",
+          "reason": "Hip/sole velocity boundary disagreement exceeds temporal tolerance",
+          "textbook_lines": [
+            510
+          ]
+        },
+        {
+          "check": "step_low",
+          "rule": "step_low",
+          "tier": "B",
+          "reason": "Hip/sole velocity boundary disagreement exceeds temporal tolerance",
+          "textbook_lines": [
+            510
+          ]
+        },
+        {
+          "check": "apex_timing",
+          "rule": "apex_timing",
+          "tier": "R",
+          "reason": "Supported rise/fall around hip apex and distinct release proxy required",
+          "textbook_lines": [
+            512,
+            524
+          ]
+        },
+        {
+          "check": "lean",
+          "rule": "lean",
+          "tier": "R",
+          "reason": "True release, supported profile torso and calibrated approach_direction required",
+          "textbook_lines": [
+            522,
+            524
+          ]
+        },
+        {
+          "check": "thigh_lowering",
+          "rule": "thigh_lowering",
+          "tier": "B",
+          "reason": "Hip/sole velocity boundary disagreement exceeds temporal tolerance",
+          "textbook_lines": [
+            513
+          ]
+        },
+        {
+          "check": "elbow_raise",
+          "rule": "elbow_raise",
+          "tier": "R",
+          "reason": "True release, known shooting hand and visible elbow/shoulder required",
+          "textbook_lines": [
+            512
+          ]
+        },
+        {
+          "check": "foot_surface",
+          "rule": "foot_surface",
+          "tier": "R",
+          "reason": "COCO-17 lacks heel/toe contact and pressure",
+          "textbook_lines": [
+            510,
+            513
+          ]
+        }
+      ],
+      "coverage": 0.2,
+      "coverage_P": 0.2,
+      "coverage_all": 0.06666666666666667,
+      "evidence_level": "thap",
+      "evidence_note_vi": "Ch\u01b0a ki\u1ec3m tra: b\u00f3ng, b\u00e0n tay/ng\u00f3n tay, b\u1ed1i c\u1ea3nh ho\u1eb7c th\u1eddi \u0111i\u1ec3m s\u1ef1 ki\u1ec7n; m\u1ee9c b\u1eb1ng ch\u1ee9ng ch\u1ec9 m\u00f4 t\u1ea3 \u0111\u1ed9 ph\u1ee7 c\u1ee7a pose.",
+      "message_vi": "CH\u01afA \u0110\u1ee6 D\u1eee LI\u1ec6U v\u1edbi 1/5 ti\u00eau ch\u00ed \u0111o \u0111\u01b0\u1ee3c b\u1eb1ng khung x\u01b0\u01a1ng \u0111\u00e3 \u0111\u00e1nh gi\u00e1; ch\u01b0a ki\u1ec3m tra: khung x\u01b0\u01a1ng ho\u1eb7c g\u00f3c nh\u00ecn, b\u00f3ng, b\u00e0n tay/ng\u00f3n tay, b\u1ed1i c\u1ea3nh ho\u1eb7c th\u1eddi \u0111i\u1ec3m s\u1ef1 ki\u1ec7n."
+    }
+  },
+  {
+    "clip": "G3/bball_youth_defense_footwork_06.ogv",
+    "result": {
+      "action": "G3",
+      "verdict": "KHONG_DU_DU_LIEU",
+      "errors": [],
+      "metrics": {
+        "foot_events": {
+          "feet": {
+            "left": {
+              "contact_intervals": [],
+              "toe_off": [],
+              "heel_strike": [],
+              "reliability": 0.0,
+              "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit"
+            },
+            "right": {
+              "contact_intervals": [],
+              "toe_off": [],
+              "heel_strike": [],
+              "reliability": 0.0,
+              "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit"
+            }
+          },
+          "airborne": [],
+          "hip_apex_frame": null,
+          "primary_jump": null,
+          "reliability": 0.0,
+          "reason": "Multiple similarly prominent hip excursions; supply a single-jump segment",
+          "floor": {
+            "slope": 0.07138636382925002,
+            "intercept_px": 260.679472688924,
+            "residual_torso": 0.20185189814307256
+          },
+          "assumptions": [
+            "Upright image vertical; no unobservable smooth camera motion. Single dominant jump.",
+            "Hip/sole velocity extrema estimate contact time; physical contact unverified."
+          ],
+          "torso_px": 32.12264680022963
+        }
+      },
+      "quality": {
+        "valid_frac": 0.9008823529411765,
+        "checks": {
+          "step_sequence": {
+            "status": "unknown",
+            "reason": "Multiple similarly prominent hip excursions; supply a single-jump segment",
+            "textbook_lines": [
+              647,
+              654,
+              656
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "feet_crossing": {
+            "status": "unknown",
+            "reason": "Multiple similarly prominent hip excursions; supply a single-jump segment",
+            "textbook_lines": [
+              646,
+              647
+            ],
+            "tier": "P",
+            "core": true
+          },
+          "foot_lift": {
+            "status": "unknown",
+            "reason": "Multiple similarly prominent hip excursions; supply a single-jump segment",
+            "textbook_lines": [
+              658
+            ],
+            "tier": "P",
+            "core": false
+          },
+          "knee": {
+            "status": "unknown",
+            "reason": "Insufficient confident shoulders/hips or degenerate torso",
+            "tier": "P",
+            "core": true,
+            "textbook_lines": [
+              644,
+              646
+            ]
+          },
+          "width": {
+            "status": "unknown",
+            "reason": "Insufficient confident shoulders/hips or degenerate torso",
+            "tier": "P",
+            "core": true,
+            "textbook_lines": [
+              639,
+              646
+            ]
+          },
+          "balance": {
+            "status": "unknown",
+            "reason": "Insufficient confident shoulders/hips or degenerate torso",
+            "tier": "P",
+            "core": true,
+            "textbook_lines": [
+              643,
+              658
+            ]
+          },
+          "hands": {
+            "status": "unknown",
+            "reason": "Insufficient confident shoulders/hips or degenerate torso",
+            "tier": "P",
+            "core": true,
+            "textbook_lines": [
+              661
+            ]
+          },
+          "foot_alignment": {
+            "status": "unknown",
+            "reason": "Insufficient confident shoulders/hips or degenerate torso",
+            "tier": "P",
+            "core": true,
+            "textbook_lines": [
+              646
+            ]
+          },
+          "bob": {
+            "status": "unknown",
+            "reason": "Insufficient confident shoulders/hips or degenerate torso",
+            "tier": "P",
+            "core": true,
+            "textbook_lines": [
+              658
+            ]
+          }
+        },
+        "coverage_threshold": 0.5,
+        "verdict_scope": "Evaluated 2D proxies only; DUNG is not full certainty",
+        "unknown": [
+          "step_sequence",
+          "feet_crossing",
+          "foot_lift",
+          "knee",
+          "width",
+          "balance",
+          "hands",
+          "foot_alignment",
+          "bob"
+        ],
+        "core_evaluated": 0,
+        "core_total": 8,
+        "evaluable_P": 0,
+        "total_P": 8,
+        "min_evaluable_P": 2,
+        "coverage_P_threshold": 0.5,
+        "quality_gate_passed": false,
+        "quality_gate_reason": "Insufficient confident shoulders/hips or degenerate torso",
+        "policy_thresholds": {
+          "min_evaluable_P": {
+            "value": 2,
+            "unit": "checks",
+            "source": "heuristic - needs calibration"
+          },
+          "coverage_P_threshold": {
+            "value": 0.5,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          },
+          "evidence_medium": {
+            "value": 0.6,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          },
+          "evidence_high": {
+            "value": 0.85,
+            "unit": "fraction",
+            "source": "heuristic - needs calibration"
+          }
+        },
+        "ball_runtime": {
+          "available": false,
+          "reason": "Ball disabled by --no-ball"
+        }
+      },
+      "coverage": 0.0,
+      "unchecked": [
+        {
+          "check": "step_sequence",
+          "rule": "step_sequence",
+          "tier": "P",
+          "reason": "Multiple similarly prominent hip excursions; supply a single-jump segment",
+          "textbook_lines": [
+            647,
+            654,
+            656
+          ]
+        },
+        {
+          "check": "feet_crossing",
+          "rule": "feet_crossing",
+          "tier": "P",
+          "reason": "Multiple similarly prominent hip excursions; supply a single-jump segment",
+          "textbook_lines": [
+            646,
+            647
+          ]
+        },
+        {
+          "check": "foot_lift",
+          "rule": "foot_lift",
+          "tier": "P",
+          "reason": "Multiple similarly prominent hip excursions; supply a single-jump segment",
+          "textbook_lines": [
+            658
+          ]
+        },
+        {
+          "check": "knee",
+          "rule": "knee",
+          "tier": "P",
+          "reason": "Insufficient confident shoulders/hips or degenerate torso",
+          "textbook_lines": [
+            644,
+            646
+          ]
+        },
+        {
+          "check": "width",
+          "rule": "width",
+          "tier": "P",
+          "reason": "Insufficient confident shoulders/hips or degenerate torso",
+          "textbook_lines": [
+            639,
+            646
+          ]
+        },
+        {
+          "check": "balance",
+          "rule": "balance",
+          "tier": "P",
+          "reason": "Insufficient confident shoulders/hips or degenerate torso",
+          "textbook_lines": [
+            643,
+            658
+          ]
+        },
+        {
+          "check": "hands",
+          "rule": "hands",
+          "tier": "P",
+          "reason": "Insufficient confident shoulders/hips or degenerate torso",
+          "textbook_lines": [
+            661
+          ]
+        },
+        {
+          "check": "foot_alignment",
+          "rule": "foot_alignment",
+          "tier": "P",
+          "reason": "Insufficient confident shoulders/hips or degenerate torso",
+          "textbook_lines": [
+            646
+          ]
+        },
+        {
+          "check": "bob",
+          "rule": "bob",
+          "tier": "P",
+          "reason": "Insufficient confident shoulders/hips or degenerate torso",
+          "textbook_lines": [
+            658
+          ]
+        }
+      ],
+      "coverage_P": 0.0,
+      "coverage_all": 0.0,
+      "evidence_level": "thap",
+      "evidence_note_vi": "M\u1ee9c b\u1eb1ng ch\u1ee9ng ch\u1ec9 m\u00f4 t\u1ea3 \u0111\u1ed9 ph\u1ee7 c\u1ee7a pose, kh\u00f4ng ph\u1ea3i \u0111\u1ed9 ch\u1eafc ch\u1eafn.",
+      "message_vi": "CH\u01afA \u0110\u1ee6 D\u1eee LI\u1ec6U v\u1edbi 0/8 ti\u00eau ch\u00ed \u0111o \u0111\u01b0\u1ee3c b\u1eb1ng khung x\u01b0\u01a1ng \u0111\u00e3 \u0111\u00e1nh gi\u00e1 v\u00ec ch\u1ea5t l\u01b0\u1ee3ng ho\u1eb7c s\u1ef1 ki\u1ec7n h\u00e0nh \u0111\u1ed9ng ch\u01b0a \u0111\u1ee7 tin c\u1eady; ch\u01b0a ki\u1ec3m tra: khung x\u01b0\u01a1ng ho\u1eb7c g\u00f3c nh\u00ecn."
+    }
+  }
+]

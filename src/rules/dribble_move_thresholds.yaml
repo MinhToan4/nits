@@ -1,0 +1,62 @@
+# Legacy coverage/coverage_threshold entries are retained for readers only.
+# Active verdict policy: verdict_thresholds.yaml (coverage now means coverage_P).
+# Numeric thresholds are operational choices, not textbook measurements.
+confidence: {value: 0.6, unit: score, source: "heuristic - needs calibration"}
+max_gap: {value: 0.1, unit: s, source: "heuristic - needs calibration"}
+valid_fraction: {value: 0.8, unit: fraction, source: "heuristic - needs calibration"}
+coverage_threshold: {value: 0.5, unit: fraction, source: "heuristic - needs calibration"}
+min_duration: {value: 0.6, unit: s, source: "heuristic - needs calibration"}
+min_torso: {value: 1.0, unit: pixel, source: "heuristic - needs calibration"}
+min_segment: {value: 0.12, unit: torso, source: "heuristic - needs calibration"}
+smooth_window: {value: 0.1, unit: s, source: "heuristic - needs calibration"}
+wrist_prominence: {value: 0.12, unit: torso, source: "heuristic - needs calibration"}
+cycle_spacing: {value: 0.15, unit: s, source: "heuristic - needs calibration"}
+gather_height: {value: 0.55, unit: torso_above_hip, source: "heuristic - needs calibration"}
+gather_duration: {value: 0.13, unit: s, source: "heuristic - needs calibration"}
+moving_speed: {value: 0.45, unit: torso_per_s, source: "heuristic - needs calibration"}
+stationary_speed: {value: 0.3, unit: torso_per_s, source: "heuristic - needs calibration"}
+wrist_high: {value: -0.1, unit: torso_below_hip, source: "heuristic - needs calibration"}
+hand_margin: {value: 0.08, unit: torso, source: "heuristic - needs calibration"}
+upright_knee: {value: 165.0, unit: degree, source: "heuristic - needs calibration"}
+head_down: {value: 0.15, unit: torso_nose_below_ear, source: "heuristic - needs calibration"}
+profile_offset: {value: 0.12, unit: torso, source: "heuristic - needs calibration"}
+profile_width: {value: 0.5, unit: torso, source: "heuristic - needs calibration"}
+frontal_width: {value: 0.5, unit: torso, source: "heuristic - needs calibration"}
+face_consistency: {value: 0.85, unit: fraction, source: "heuristic - needs calibration"}
+raised_shoulder: {value: 0.18, unit: torso_ear_shoulder_distance, source: "heuristic - needs calibration"}
+free_arm_reach: {value: 0.2, unit: torso, source: "heuristic - needs calibration"}
+free_arm_extended: {value: 155.0, unit: degree, source: "heuristic - needs calibration"}
+leg_excursion: {value: 0.18, unit: torso, source: "heuristic - needs calibration"}
+event_window: {value: 0.3, unit: s, source: "heuristic - needs calibration"}
+turn_speed: {value: 0.5, unit: torso_per_s, source: "heuristic - needs calibration"}
+stop_window: {value: 0.3, unit: s, source: "heuristic - needs calibration"}
+contact_speed: {value: 0.35, unit: torso_per_s, source: "heuristic - needs calibration"}
+two_step_gap: {value: 0.08, unit: s, source: "heuristic - needs calibration"}
+jump_height: {value: 0.15, unit: torso, source: "heuristic - needs calibration"}
+landing_sync: {value: 0.1, unit: s, source: "heuristic - needs calibration"}
+balance_margin: {value: 0.25, unit: torso, source: "heuristic - needs calibration"}
+balance_sway: {value: 0.3, unit: torso, source: "heuristic - needs calibration"}
+pivot_rotation: {value: 15.0, unit: degree_projected, source: "heuristic - needs calibration"}
+pivot_step: {value: 0.25, unit: torso, source: "heuristic - needs calibration"}
+pivot_bobbing: {value: 0.25, unit: torso, source: "heuristic - needs calibration"}
+pivot_drift: {value: 0.15, unit: torso, source: "heuristic - needs calibration"}
+smooth_order: {value: 2, unit: polynomial_degree, source: "heuristic - needs calibration"}
+
+numeric_epsilon: {value: 1.0e-12, unit: squared_torso, source: "heuristic - needs calibration"}
+elbow_excursion: {value: 0.45, unit: torso, source: "heuristic - needs calibration"}
+lean_tolerance: {value: 0.08, unit: torso, source: "heuristic - needs calibration"}
+speed_change: {value: 0.5, unit: torso_per_s, source: "heuristic - needs calibration"}
+speed_high_quantile: {value: 0.85, unit: fraction, source: "heuristic - needs calibration"}
+speed_low_quantile: {value: 0.15, unit: fraction, source: "heuristic - needs calibration"}
+deceleration: {value: 0.3, unit: torso_per_s_squared, source: "heuristic - needs calibration"}
+arm_swing: {value: 0.3, unit: torso, source: "heuristic - needs calibration"}
+swing_leg: {value: 0.2, unit: torso, source: "heuristic - needs calibration"}
+one_foot: {value: 1, unit: contacts, source: "textbook: 'Nhảy bằng 1 chân' (line 140)"}
+two_feet: {value: 2, unit: contacts, source: "textbook: 'Nhảy bằng 2 chân' (line 137)"}
+
+running_arm_angle: {value: 160.0, unit: degree, source: "heuristic - needs calibration"}
+
+short_fast_ratio: {value: 1.15, unit: ratio, source: "heuristic - needs calibration"}
+long_stride_ratio: {value: 1.05, unit: ratio, source: "heuristic - needs calibration"}
+initial_step_min: {value: 4, unit: steps, source: "textbook: '4 - 5 bước đầu tiên cần ngắn song thực hiện với tốc độ nhanh' (line 110)"}
+initial_step_max: {value: 5, unit: steps, source: "textbook: '4 - 5 bước đầu tiên cần ngắn song thực hiện với tốc độ nhanh' (line 110)"}

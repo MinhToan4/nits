@@ -1,0 +1,41 @@
+# Sensor/engineering settings, NOT textbook technique thresholds.
+min_conf: {value: 0.10, unit: detector score, source: heuristic - needs calibration}
+acquire_conf: {value: 0.35, unit: score to initialise without wrist or cross-detector support, source: heuristic - needs calibration}
+pose_conf: {value: 0.30, unit: pose score, source: heuristic - needs calibration}
+min_torso: {value: 5.0, unit: px, source: heuristic - needs calibration}
+diameter_torso: {value: 0.22, unit: ball diameter per torso, source: heuristic - needs calibration}
+min_size: {value: 0.025, unit: torso lengths, source: heuristic - needs calibration}
+max_size: {value: 0.85, unit: torso lengths, source: heuristic - needs calibration}
+max_aspect: {value: 3.0, unit: aspect ratio, source: heuristic - needs calibration}
+max_size_change: {value: 2.5, unit: diameter ratio across observations (except near wrist), source: heuristic - needs calibration}
+fuse_radius: {value: 0.18, unit: torso lengths, source: heuristic - needs calibration}
+max_speed: {value: 40.0, unit: torso lengths per second, source: heuristic - needs calibration}
+prediction_radius: {value: 0.55, unit: torso lengths, source: heuristic - needs calibration}
+acceleration: {value: 100.0, unit: torso lengths per second squared, source: heuristic - needs calibration}
+velocity_alpha: {value: 0.65, unit: blend fraction, source: heuristic - needs calibration}
+max_gap: {value: 0.10, unit: seconds of missing observations, source: heuristic - needs calibration}
+reset_gap: {value: 0.30, unit: seconds, source: heuristic - needs calibration}
+interpolation_conf: {value: 0.65, unit: endpoint confidence multiplier, source: heuristic - needs calibration}
+wrist_radius: {value: 0.65, unit: torso lengths, source: heuristic - needs calibration}
+wrist_weight: {value: 0.25, unit: association score bonus, source: heuristic - needs calibration}
+prediction_weight: {value: 0.50, unit: association score penalty, source: heuristic - needs calibration}
+agreement_weight: {value: 0.15, unit: association score bonus, source: heuristic - needs calibration}
+ambiguity_margin: {value: 0.06, unit: association score, source: heuristic - needs calibration}
+static_radius: {value: 0.12, unit: torso lengths, source: heuristic - needs calibration}
+static_fraction: {value: 0.45, unit: distinct frame fraction, source: heuristic - needs calibration}
+static_seconds: {value: 0.60, unit: seconds of repeated observations, source: heuristic - needs calibration}
+static_wrist_fraction: {value: 0.20, unit: cluster frames near a wrist, source: heuristic - needs calibration}
+subject_excursion: {value: 0.80, unit: torso lengths, source: heuristic - needs calibration}
+smooth_frames: {value: 5, unit: frames, source: heuristic - needs calibration}
+smooth_order: {value: 2, unit: polynomial degree, source: heuristic - needs calibration}
+percentile_low: {value: 10, unit: percentile, source: heuristic - needs calibration}
+percentile_high: {value: 90, unit: percentile, source: heuristic - needs calibration}
+overlay_samples: {value: 8, unit: frames per contact sheet, source: heuristic - needs calibration}
+overlay_width: {value: 480, unit: px, source: heuristic - needs calibration}
+fallback_fps: {value: 30, unit: frames per second, source: heuristic - needs calibration}
+subject_radius: {value: 1.5, unit: torso lengths to nearest supported wrist/hip/ankle, source: heuristic - needs calibration}
+far_conf: {value: 0.8, unit: detector score without consecutive motion support, source: heuristic - needs calibration}
+support_frames: {value: 2, unit: consecutive frames (no interpolation), source: heuristic - needs calibration}
+support_acceleration: {value: 250.0, unit: torso lengths per second squared, source: heuristic - needs calibration}
+min_detection_run: {value: 2, unit: consecutive measured frames, source: heuristic - needs calibration}
+isolation_window: {value: 0.10, unit: seconds to another same-segment measured point, source: heuristic - needs calibration}

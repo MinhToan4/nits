@@ -1,0 +1,14 @@
+# Existing sliding-adapter values copied unchanged from events_thresholds.yaml.
+# Floor fitting/contact extraction still uses the shared detector's own YAML.
+# These are operational 2D proxies, not numerical textbook requirements.
+confidence: {value: 0.3, unit: score, source: heuristic - needs calibration}
+valid_fraction: {value: 0.6, unit: fraction, source: heuristic - needs calibration}
+min_duration: {value: 0.3, unit: s, source: heuristic - needs calibration}
+frontal_width: {value: 0.55, unit: torso, source: heuristic - needs calibration}
+profile_width: {value: 0.55, unit: torso, source: heuristic - needs calibration}
+cross_margin: {value: 0.12, unit: torso, source: heuristic - needs calibration}
+contact_duration: {value: 0.06, unit: s, source: heuristic - needs calibration}
+min_foot_length: {value: 0.12, unit: torso, source: heuristic - needs calibration}
+direction_cosine: {value: 0.5, unit: cosine, source: heuristic - needs calibration}
+foot_clearance: {value: 0.25, unit: torso, source: heuristic - needs calibration}
+takeoff_mismatch: {value: 0, unit: mismatch_boolean, source: heuristic - needs calibration}

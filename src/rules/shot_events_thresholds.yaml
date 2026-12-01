@@ -1,0 +1,14 @@
+event_conf: {value: 0.25, unit: detector score, source: heuristic - needs calibration}
+held_distance: {value: 0.45, unit: torso lengths from wrist (NOT contact), source: heuristic - needs calibration}
+held_seconds: {value: 0.10, unit: seconds, source: heuristic - needs calibration}
+release_distance: {value: 0.70, unit: torso lengths from wrist, source: heuristic - needs calibration}
+release_window: {value: 0.10, unit: seconds sustained separation, source: heuristic - needs calibration}
+transition_window: {value: 0.20, unit: seconds from held to detached, source: heuristic - needs calibration}
+release_growth: {value: 0.15, unit: torso lengths over separation window, source: heuristic - needs calibration}
+distance_jitter: {value: 0.025, unit: torso lengths per frame, source: heuristic - needs calibration}
+shot_ascent: {value: 0.10, unit: torso lengths after departure, source: heuristic - needs calibration}
+apex_window: {value: 0.10, unit: minimum seconds of observed flight each side of ball apex, source: heuristic - needs calibration}
+apex_prominence: {value: 0.15, unit: torso lengths of ascent and descent, source: heuristic - needs calibration}
+rim_fit_seconds: {value: 0.08, unit: seconds each side of crossing, source: heuristic - needs calibration}
+rim_residual: {value: 0.10, unit: rim width, source: heuristic - needs calibration}
+rim_edge_margin: {value: 0.10, unit: rim width, source: heuristic - needs calibration}

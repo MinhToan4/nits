@@ -1,0 +1,580 @@
+﻿id,action,kind,line,quote,impl_file,impl_key,status,observable,faithful,note,code_tier,corrected_status,corrected_faithful
+1,E1,criterion,434,Hai chân đứng rộng bằng vai,chest_shot.py,stance_width,PROXY,yes,yes,Đo khoảng cách 2 cổ chân so với vai trên ảnh chiếu 2D,P,PROXY,yes
+2,E1,criterion,434,"chân trước sau, hoặc đứng song song",chest_shot.py,stance_width,PROXY,yes,yes,Độ rộng chân cho phép cả hai tư thế chân trước sau hoặc song song,P,PROXY,yes
+3,E1,criterion,434,"trọng tâm thấp, hai gối khuỵu",chest_shot.py,prep_knees,PROXY,yes,yes,Đo góc gập khớp gối ở tư thế chuẩn bị,P,PROXY,yes
+4,E1,criterion,434,Hai tay cầm bóng trước ngực,chest_shot.py,ball_path,UNKNOWN_B,yes,na,"Tier B: Cần vị trí bóng trước ngực, không thể suy đoán từ cổ tay",B,UNKNOWN_B,na
+5,E1,criterion,434,các ngón tay của 2 bàn tay cầm bóng mở tự nhiên,chest_shot.py,wrist_fingers,UNKNOWN_H,yes,na,Tier H: COCO-17 không có khớp ngón tay và định hướng bàn tay,H,UNKNOWN_H,na
+6,E1,criterion,434,giữ bóng ở 2 bên chếch nửa sau quả bóng,chest_shot.py,ball_path,UNKNOWN_B,yes,na,Tier B: Cần vị trí tương đối giữa bàn tay và quả bóng,B,UNKNOWN_B,na
+7,E1,criterion,434,2 đầu ngón cái hơi chếch hình chữ V,chest_shot.py,wrist_fingers,UNKNOWN_H,yes,na,Tier H: Cần keypoints ngón tay cái để đo góc chữ V,H,UNKNOWN_H,na
+8,E1,criterion,434,Hai khuỷu tay co ép sát hai bên sườn,chest_shot.py,prep_elbows,PROXY,yes,yes,Đo độ bạnh khuỷu tay so với vai ở tư thế chuẩn bị,P,PROXY,yes
+9,E1,criterion,434,mắt nhìn hướng ném,chest_shot.py,gaze,UNKNOWN_H,yes,na,Tier H: Các điểm mặt COCO không đo được hướng nhìn mắt,H,UNKNOWN_H,na
+10,E1,criterion,435,Hai chân đạp đất vươn người lên cao về phía trước,chest_shot.py,foot_push,UNKNOWN_R,yes,na,Tier R: Cần lực phản lực đạp đất và tiếp xúc chân,R,UNKNOWN_R,na
+11,E1,criterion,435,đưa bóng theo một đường vòng cung nhỏ từ dưới lên trên,chest_shot.py,ball_path,UNKNOWN_B,yes,na,Tier B: Quỹ đạo vòng cung nhỏ của bóng cần bám vết bóng,B,UNKNOWN_B,na
+12,E1,criterion,436,hơi xoay cổ tay vào trong,chest_shot.py,wrist_fingers,UNKNOWN_H,yes,na,Tier H: Cần góc xoay cổ tay và bàn tay 3D,H,UNKNOWN_H,na
+13,E1,criterion,436,nhanh chóng duỗi cẳng tay đưa bóng về trước và chếch lên cao,chest_shot.py,release_extension,PROXY,yes,yes,Đo góc duỗi khuỷu tay cực đại khi ra bóng,P,PROXY,yes
+14,E1,criterion,436,đưa bóng về trước và chếch lên cao,chest_shot.py,arm_ascent,PROXY,yes,yes,Đo hướng nâng tay chếch lên cao so với vai,P,PROXY,yes
+15,E1,criterion,436,"dùng sức chủ yếu là các ngón cái, trỏ và giữa đẩy bóng đi",chest_shot.py,wrist_fingers,UNKNOWN_H,yes,na,Tier H: Lực đẩy của 3 ngón tay cần cảm biến lực/keypoint ngón,H,UNKNOWN_H,na
+16,E1,criterion,436,Để tạo độ xoáy của bóng khi bay cần dùng các ngón tay miết vào bóng,chest_shot.py,ball_release,UNKNOWN_B,yes,na,Tier B: Độ xoáy của bóng khi bay cần camera theo dõi bóng,B,UNKNOWN_B,na
+17,E1,criterion,436,Kết thúc động tác thân người vươn thẳng,chest_shot.py,final_body,PROXY,yes,yes,Đo góc duỗi thẳng thân người tại thời điểm kết thúc ném,P,PROXY,yes
+18,E1,criterion,436,trọng tâm dồn vào chân trước,chest_shot.py,weight_transfer,UNKNOWN_R,yes,na,Tier R: Cần cảm biến áp lực hoặc tiếp xúc chân để đo dồn trọng tâm,R,UNKNOWN_R,na
+19,E1,error,438,Ném rổ đường bóng đi thấp,chest_shot.py,low_trajectory,UNKNOWN_B,yes,na,Tier B: Đường bóng thấp cần quỹ đạo bay của bóng và vị trí rổ,B,UNKNOWN_B,na
+20,E1,error,443,Phối hợp động tác không nhịp nhàng,chest_shot.py,coordination,UNKNOWN_R,yes,na,"Tier R: Đánh giá phối hợp toàn thân định tính, không có chuỗi đỉnh cứng",R,UNKNOWN_R,na
+21,E1,error,447,Không ném bóng tới rổ ở cự ly xa,chest_shot.py,distance_goal,UNKNOWN_B,yes,na,"Tier B: Cần vị trí bóng, rổ và cự ly ném thực tế trên sân",B,UNKNOWN_B,na
+22,E2,criterion,453,Hai chân đứng rộng bằng vai,judge.py,stance_width,PROXY,yes,yes,Đo độ lệch khoảng cách 2 cổ chân so với vai góc chính diện,P,PROXY,yes
+23,E2,criterion,453,"chân trước sau, tay nào ném rổ thì chân đó đứng trước",judge.py,stance,UNKNOWN_R,yes,na,Tier R: Cần hướng rổ và mặt sân để xác định chân cùng bên tay ném ở trước,R,UNKNOWN_R,na
+24,E2,criterion,453,trọng tâm dồn vào chân trước,judge.py,weight_transfer,UNKNOWN_R,yes,na,Tier R: Cần cảm biến áp lực bàn chân để đo dồn trọng tâm chân trước,R,UNKNOWN_R,na
+25,E2,criterion,453,Hai tay cầm bóng trước ngực,judge.py,ball_set,UNKNOWN_B,yes,na,Tier B: Vị trí bóng trước ngực cần nhận diện bóng,B,UNKNOWN_B,na
+26,E2,criterion,453,các ngón tay mở tự nhiên,judge.py,wrist_flexion_ball,UNKNOWN_H,yes,na,Tier H: Ngón tay mở tự nhiên cần keypoints bàn tay,H,UNKNOWN_H,na
+27,E2,criterion,453,hai khuỷu tay co ép sát hai bên sườn,judge.py,prep_elbows,PROXY,yes,yes,Đo độ mở khuỷu tay so với vai ở tư thế chuẩn bị,P,PROXY,yes
+28,E2,criterion,453,mắt nhìn hướng ném,judge.py,gaze,UNKNOWN_H,yes,na,Tier H: Điểm mặt COCO không xác định được hướng nhìn mục tiêu,H,UNKNOWN_H,na
+29,E2,criterion,454,"2 tay đưa bóng theo đường xiên lên bên trán trước mắt bên tay ném, cách trán 5cm",judge.py,ball_set,UNKNOWN_B,yes,na,Tier B: Bóng đưa lên trán cách 5cm cần bám vết bóng,B,UNKNOWN_B,na
+30,E2,criterion,454,tay ném đặt dưới bóng,judge.py,ball_set,UNKNOWN_B,yes,na,Tier B: Vị trí tay ném dưới bóng cần nhận diện bóng,B,UNKNOWN_B,na
+31,E2,criterion,454,bàn tay xoè rộng tự nhiên các ngón tay bám vào bóng,judge.py,wrist_flexion_ball,UNKNOWN_H,yes,na,Tier H: Bàn tay xòe bám bóng cần keypoints bàn tay,H,UNKNOWN_H,na
+32,E2,criterion,454,tay không ném đỡ bên cạnh quả bóng,judge.py,ball_set,UNKNOWN_B,yes,na,Tier B: Tay đỡ cạnh bóng cần bám vết bóng,B,UNKNOWN_B,na
+33,E2,criterion,454,khuỷu tay hướng rổ,judge.py,elbow_height,PROXY,yes,yes,Đo độ cao khuỷu tay so với vai tại set point,P,PROXY,yes
+34,E2,criterion,455,Sau khi đưa bóng tới vị trí trên vai thì đồng thời hạ thấp trọng tâm,judge.py,kinetic_chain,PROXY,yes,yes,Đo độ trễ chuyển động hạ trọng tâm và đẩy bóng,P,PROXY,yes
+35,E2,criterion,455,sau đó 2 chân đạp đất tạo nên lực chuyển qua thân tới cánh tay đến cẳng tay,judge.py,kinetic_chain,PROXY,yes,yes,Đo thứ tự đỉnh vận tốc chuỗi động học gối->hông->khuỷu->cổ tay,P,PROXY,yes
+36,E2,criterion,455,Khi tay gần thẳng hết thì dùng sức của cổ tay và các ngón tay gập miết theo bóng,judge.py,wrist_flexion_ball,UNKNOWN_H,yes,na,Tier H: Gập miết cổ tay và ngón tay cần khớp bàn tay,H,UNKNOWN_H,na
+37,E2,criterion,455,Bóng ra tay cuối cùng là 2 ngón trỏ và giữa,judge.py,wrist_flexion_ball,UNKNOWN_H,yes,na,Tier H: Tiếp xúc 2 ngón trỏ và giữa cần camera độ phân giải cao,H,UNKNOWN_H,na
+38,E2,criterion,455,Sau khi bóng bay ra thân người vươn lên cao,judge.py,release_extension,PROXY,yes,yes,Đo góc duỗi khuỷu tay và vươn người khi kết thúc ném,P,PROXY,yes
+39,E2,criterion,455,trọng tâm dồn vào chân trước,judge.py,weight_transfer,UNKNOWN_R,yes,na,Tier R: Cần cảm biến áp lực bàn chân để đo dồn trọng tâm kết thúc,R,UNKNOWN_R,na
+40,E2,criterion,455,"Do sức miết của các ngón tay, bóng xoáy ngược trở lại theo trục ngang",judge.py,ball_release,UNKNOWN_B,yes,na,Tier B: Độ xoáy ngược của bóng cần theo dõi bóng,B,UNKNOWN_B,na
+41,E2,error,462,"Cầm bóng không đúng, đặt bóng không đúng vị trí",judge.py,ball_set,UNKNOWN_B,yes,na,Tier B: Lỗi cầm đặt bóng sai vị trí cần bám vết bóng,B,UNKNOWN_B,na
+42,E2,error,462,tư thế chuẩn bị không đúng,judge.py,stance,UNKNOWN_R,yes,na,Tier R: Sai tư thế chuẩn bị chân cùng bên tay ném đứng trước,R,UNKNOWN_R,na
+43,E2,error,465,Đường bóng đi thấp không nâng được khuỷu tay khi ném rổ,judge.py,elbow_height,PROXY,yes,yes,Đo khuỷu tay tụt thấp so với vai khi ném,P,PROXY,yes
+44,E2,error,467,Duỗi cẳng tay quá sớm,judge.py,early_forearm,PROXY,yes,yes,Đo thời điểm vận tốc cực đại khuỷu sớm hơn gối,P,PROXY,yes
+45,E2,error,468,Góc độ ra tay quá nhỏ không phù hợp,judge.py,ball_release,UNKNOWN_B,yes,na,Tier B: Góc ra bóng cần quỹ đạo bay của bóng,B,UNKNOWN_B,na
+46,E2,error,471,Không gập được cổ tay và miết ngón tay theo bóng,judge.py,wrist_flexion_ball,UNKNOWN_H,yes,na,Tier H: Lỗi không gập cổ tay và miết ngón tay cần keypoints bàn tay,H,UNKNOWN_H,na
+47,E2,error,476,"Phối hợp động tác không nhịp nhàng, không phối hợp được lực của toàn thân để đẩy bóng đi xa",judge.py,kinetic_chain,PROXY,yes,yes,Đo sai lệch thứ tự truyền lực chuỗi động học,P,PROXY,yes
+48,E2,error,477,Do chưa sử dụng đúng thứ tự dùng lực khi ném,judge.py,chain_0,PROXY,yes,yes,Đo đảo chiều thứ tự đỉnh vận tốc giữa gối và hông,,UNKNOWN_R,na
+49,E2,error,477,Do chưa sử dụng đúng thứ tự dùng lực khi ném,judge.py,chain_1,PROXY,yes,yes,Đo đảo chiều thứ tự đỉnh vận tốc giữa hông và khuỷu,,UNKNOWN_R,na
+50,E3,criterion,487,Hai chân đứng rộng bằng vai,judge.py,stance_width,PROXY,yes,yes,Đo khoảng cách 2 chân chuẩn bị so với vai,P,PROXY,yes
+51,E3,criterion,487,"trọng tâm thấp, hai gối khuỵu",judge.py,prep_knees,PROXY,yes,yes,Đo góc gập gối trước khi giậm nhảy trên góc nghiêng,P,PROXY,yes
+52,E3,criterion,487,Hai tay cầm bóng để ở phía trước ngang thắt lưng,judge.py,ball_set,UNKNOWN_B,yes,na,Tier B: Vị trí bóng ngang thắt lưng cần nhận diện bóng,B,UNKNOWN_B,na
+53,E3,criterion,488,Đạp mạnh 2 chân nhảy thẳng lên thân người hướng về hướng ném,judge.py,foot_push,UNKNOWN_R,yes,na,Tier R: Cần lực phản lực đạp đất 2 chân bật nhảy,R,UNKNOWN_R,na
+54,E3,criterion,488,hai tay chuyển bóng từ thắt lưng sang tay ném rổ và lên trên đầu bên tay ném,judge.py,ball_set,UNKNOWN_B,yes,na,Tier B: Quỹ đạo đưa bóng từ thắt lưng lên đầu cần bám vết bóng,B,UNKNOWN_B,na
+55,E3,criterion,488,tay còn lại giữ bóng phía bên cạnh,judge.py,guide_hand,UNKNOWN_B,yes,na,Tier B: Tay phụ giữ cạnh bóng cần phát hiện bóng,B,UNKNOWN_B,na
+56,E3,criterion,488,người lên đến điểm cao nhất thì hướng bóng vào rổ duỗi tay về trước lên cao,judge.py,arm_raise,PROXY,yes,yes,Đo tay ném đưa lên vùng đầu ở thời điểm nhảy,P,PROXY,yes
+57,E3,criterion,488,"gập cổ tay và miết ngón tay, bóng ra tay cuối cùng là 2 ngón trỏ và giữa",judge.py,wrist_flexion_ball,UNKNOWN_H,yes,na,Tier H: Gập cổ tay và miết 2 ngón tay cần khớp bàn tay,H,UNKNOWN_H,na
+58,E3,criterion,488,Tay trái rời bóng vào thời điểm khi bắt đầu động tác duỗi thẳng tay phải,judge.py,guide_hand,UNKNOWN_B,yes,na,Tier B: Thời điểm tay trái rời bóng so với duỗi tay phải cần theo dõi bóng,B,UNKNOWN_B,na
+59,E3,criterion,492,Phải hết sức rút ngắn thời gian chuẩn bị trước khi bật nhảy,judge.py,preparation_speed,UNKNOWN_R,no,na,"Lời khuyên chiến thuật rút ngắn thời gian chuẩn bị, phụ thuộc đối phương",R,UNKNOWN_R,na
+60,E3,criterion,493,Bóng ra tay phải kịp thời khi người nhảy lên đến điểm cao nhất và dừng lại,judge.py,apex_timing,UNKNOWN_B,yes,na,Tier B: Ra bóng tại đỉnh nhảy cần quỹ đạo bóng thực tế rời tay,B,UNKNOWN_B,na
+61,E3,criterion,493,Muốn ném rổ chính xác phải giữ thăng bằng trên không tốt,judge.py,balance,UNKNOWN_R,yes,na,Tier R: Đánh giá thăng bằng động trên không cần đo độ xoay 3D,R,UNKNOWN_R,na
+62,E3,criterion,494,Khi nhảy ném rổ phải nhảy thẳng không lao người về trước,judge.py,drift,UNKNOWN_R,yes,na,Tier R: Lao người về trước cần trục tọa độ rổ và hướng ném,R,UNKNOWN_R,na
+63,E3,error,496,Bóng ra tay không chính xác thường muộn,judge.py,apex_timing,UNKNOWN_B,yes,na,Tier B: Lỗi ra bóng muộn sau đỉnh nhảy cần bám vết bóng,B,UNKNOWN_B,na
+64,E3,error,496,Khi cầm bóng ném rổ không chắc chắn,judge.py,ball_set,UNKNOWN_B,yes,na,Tier B: Cầm bóng không chắc chắn cần theo dõi tiếp xúc tay-bóng,B,UNKNOWN_B,na
+65,E3,error,499,Phối hợp không nhịp nhàng toàn thân nên lực tác dụng vào bóng yếu,judge.py,kinetic_chain,UNKNOWN_R,yes,na,"Tier R: Phối hợp toàn thân ở nhảy ném là động tác đồng thời, cần dữ liệu lực",R,UNKNOWN_R,na
+66,E3,error,503,Ném rổ khi nhảy được thực hiện bằng cách nghiêng thân người ra sau,judge.py,drift,UNKNOWN_R,yes,na,Tier R: Biến thể nghiêng thân ra sau (fadeaway) cần trục tọa độ rổ,R,UNKNOWN_R,na
+67,E3,error,504,"Thực hiện động tác ném rổ nhanh, hay như người ta thường nói ""bắn bóng nhanh""",judge.py,preparation_speed,UNKNOWN_R,no,na,"Lời khuyên huấn luyện về tốc độ ra bóng nhanh, phụ thuộc ngữ cảnh thi đấu",R,UNKNOWN_R,na
+68,E4,criterion,510,lần dẫn cuối cuối mạnh hơn bình thường,layup.py,last_dribble,UNKNOWN_B,yes,na,Tier B: Cần phát hiện quả đập dẫn bóng cuối cùng,,UNKNOWN_B,na
+69,E4,criterion,510,bật lên trên không hai tay bắt bóng và giữ ngang thắt lưng bên phải,layup.py,gather_airborne,UNKNOWN_B,yes,na,Tier B: Cần thời điểm bắt bóng trên không so với chân chạm đất,B,UNKNOWN_B,na
+70,E4,criterion,510,sau đó rơi xuống bằng chân phải,layup.py,takeoff_foot,PROXY,yes,yes,Đo chân rơi bước 1 cùng bên tay ném,P,PROXY,yes
+71,E4,criterion,510,bước chân bắt bóng dài và thấp,layup.py,step_length,PROXY,yes,yes,Đo độ dài sải bước thứ nhất dài hơn bước thứ hai,B,UNKNOWN_B,na
+72,E4,criterion,510,bước chân bắt bóng dài và thấp,layup.py,step_low,PROXY,yes,yes,Đo độ hạ thấp trọng tâm ở bước 1 so với bước 2,B,UNKNOWN_B,na
+73,E4,criterion,510,chân trái bước lên một bước ngắn hơn,layup.py,step_length,PROXY,yes,yes,Đo bước 2 ngắn hơn bước 1,B,UNKNOWN_B,na
+74,E4,criterion,510,chân trái rơi xuống đất bằng gót sau đó là cả bàn chân,layup.py,foot_surface,UNKNOWN_R,yes,na,Tier R: Cần cảm biến tiếp xúc gót-mũi bàn chân,R,UNKNOWN_R,na
+75,E4,criterion,511,chân trái đạp mạnh giậm nhảy (đạp chếch về trước),layup.py,takeoff_foot,PROXY,yes,yes,Đo chân giậm nhảy là chân đối diện tay ném,P,PROXY,yes
+76,E4,criterion,511,"dùng sức nâng đùi phải lên trên, khi đùi phải song song với mặt phẳng đất thì đột nhiên dừng lại",layup.py,knee_drive,PROXY,yes,yes,Đo đùi chân lăng nâng lên ngang mức hông,P,PROXY,yes
+77,E4,criterion,511,bóng được đưa từ thắt lưng lên vai chuẩn bị ném rổ,layup.py,ball_path,UNKNOWN_B,yes,na,Tier B: Cần bám vết bóng đưa từ thắt lưng lên vai,B,UNKNOWN_B,na
+78,E4,criterion,512,"Khi người bật lên đến điểm cao nhất, và thân người đã giữ được thăng bằng",layup.py,apex_timing,PROXY,yes,yes,Đo thời điểm vươn tay đẩy bóng gần đỉnh bật nhảy,R,UNKNOWN_R,na
+79,E4,criterion,512,nâng khuỷu tay lên cao,layup.py,elbow_raise,UNKNOWN_R,yes,na,Tier R: Pha nâng khuỷu cần phân biệt với duỗi cẳng tay và thời điểm bóng rời,R,UNKNOWN_R,na
+80,E4,criterion,512,nâng khuỷu tay lên cao,layup.py,arm_raise,PROXY,yes,yes,Đo nâng cánh tay lên cao trên mức vai,P,PROXY,yes
+81,E4,criterion,512,dùng lực cổ tay và các ngón  đẩy bóng đi về phía rổ,layup.py,finger_roll,UNKNOWN_H,yes,na,Tier H: Lực đẩy cổ tay và ngón tay cần khớp bàn tay,,UNKNOWN_H,na
+82,E4,criterion,512,đồng thời tay trái rời khỏi bóng,layup.py,catch_support,PROXY,yes,yes,Đo tay phụ rời khỏi vị trí bóng khi tay ném vươn lên,B,UNKNOWN_B,na
+83,E4,criterion,512,"đồng thời tay trái rời khỏi bóng, hạ đùi phải",layup.py,thigh_lowering,PROXY,yes,yes,Đo thời điểm hạ đùi chân lăng sau khi đạt đỉnh nhảy,B,UNKNOWN_B,na
+84,E4,criterion,513,Khi hạ đùi phải thì bóng ra tay,layup.py,thigh_lowering,PROXY,yes,yes,Đo hạ đùi phối hợp với thời điểm ra tay,B,UNKNOWN_B,na
+85,E4,criterion,513,tay cuối cùng chạm bóng là ở 2 ngón trỏ và giữa trước khi người ở điểm cao nhất rơi xuống,layup.py,finger_roll,UNKNOWN_H,yes,na,Tier H: Điểm tiếp xúc cuối ở ngón trỏ và giữa cần khớp bàn tay,,UNKNOWN_H,na
+86,E4,criterion,513,Kết thúc động tác hai chân rơi xuống đất cùng 1 lúc,layup.py,landing,PROXY,yes,yes,Đo chênh lệch thời điểm 2 bàn chân tiếp đất,P,PROXY,yes
+87,E4,criterion,513,tiếp xúc đất bằng nửa bàn chân trên sau đó bằng cả bàn chân,layup.py,foot_surface,UNKNOWN_R,yes,na,Tier R: Cảm biến lực tiếp xúc nửa trước và cả bàn chân,R,UNKNOWN_R,na
+88,E4,error,515,"Bước chân không đúng, phạm luật chạy bước",layup.py,step_count,PROXY,yes,yes,Đo số bước chân sau khi bắt bóng (vượt quá 2 bước phạm luật),B,UNKNOWN_B,na
+89,E4,error,522,Thực hiện động tác người bị lao về trước không có độ dừng trên không,layup.py,lean,PROXY,yes,yes,Đo góc nghiêng lao người về trước khi bật nhảy,R,UNKNOWN_R,na
+90,E4,error,522,không có độ dừng trên không,layup.py,hang_time,PROXY,yes,yes,Đo thời gian duy trì độ cao quanh đỉnh nhảy (hang time),P,PROXY,yes
+91,E4,error,524,"Khi bật nhảy chưa đến điểm cao nhất, cơ thể chưa thăng bằng đã đẩy bóng đi",layup.py,apex_timing,PROXY,yes,yes,Đo thời điểm đẩy bóng trước khi đạt đỉnh nhảy,R,UNKNOWN_R,na
+92,E4,error,524,Bóng rời tay muộn,layup.py,apex_timing,PROXY,yes,yes,Đo thời điểm đẩy bóng bị trễ sau khi đã qua đỉnh rơi xuống,R,UNKNOWN_R,na
+93,E4,error,527,Bắt bóng ném rổ không chắc,layup.py,catch_security,UNKNOWN_B,yes,na,Tier B: Cần bám vết bóng để phát hiện bóng rơi/tuột khi bắt,,UNKNOWN_B,na
+94,E4,error,529,tay không ném rổ phải đỡ bên cạnh bóng cho đến khi bóng ra tay,layup.py,catch_support,PROXY,yes,yes,Đo tay phụ duy trì hỗ trợ cạnh bóng đến khi ra tay,B,UNKNOWN_B,na
+95,E4,error,529,Khả năng phối hợp động tác không nhịp nhàng toàn thân,layup.py,lean,PROXY,yes,yes,Đo sai lệch tư thế phối hợp toàn thân qua góc nghiêng thân,R,UNKNOWN_R,na
+96,E5,criterion,541,bước chân hoàn toàn giống kỹ thuật di động 2 bước ném rổ 1 tay trên vai,layup.py,step_count,PROXY,yes,yes,Kế thừa quy tắc bước chân 2 bước và giậm nhảy của layup,B,UNKNOWN_B,na
+97,E5,criterion,541,tay đưa bóng từ ngang thắt lưng bên phải theo đường vòng cung nhỏ lên chếch phía trước mặt,layup.py,arm_raise,PROXY,yes,yes,Đo chuyển động đưa tay chếch lên phía trước mặt,P,PROXY,yes
+98,E5,criterion,541,bàn tay ném rổ ngửa,layup.py,palm_wrist,UNKNOWN_H,yes,na,Tier H: Hướng ngửa của lòng bàn tay cần keypoints bàn tay,,UNKNOWN_H,na
+99,E5,criterion,541,Khi tay và thân người đã vươn lên đến điểm cao nhất thì dùng lực cổ tay và các ngón tay đẩy bóng đi,layup.py,apex_timing,PROXY,yes,yes,Đo thời điểm đẩy bóng tại đỉnh vươn người,R,UNKNOWN_R,na
+100,E5,criterion,541,bóng ra tay cuối cùng ở 2 ngón trỏ và giữa,layup.py,finger_roll,UNKNOWN_H,yes,na,Tier H: Tiếp xúc 2 ngón trỏ và giữa cần khớp bàn tay,,UNKNOWN_H,na
+101,E5,criterion,541,"Khi ném rổ lòng bàn tay hướng rổ, bóng xoáy theo chiều lăn đi",layup.py,palm_wrist,UNKNOWN_H,yes,na,Tier H: Lòng bàn tay hướng rổ và chiều xoáy bóng cần camera hướng rổ,,UNKNOWN_H,na
+102,E5,error,545,"Bước chân sai, phạm luật chạy bước",layup.py,step_count,PROXY,yes,yes,Đo lỗi bước chân chạy bước,B,UNKNOWN_B,na
+103,E5,error,546,Khi cầm bóng ném rổ không chắc chắn,layup.py,catch_security,UNKNOWN_B,yes,na,Tier B: Cầm bóng không chắc cần dữ liệu bóng,,UNKNOWN_B,na
+104,E5,error,548,"Động tác cứng góc độ tay thấp, tay không thẳng",layup.py,release_extension,PROXY,yes,yes,Đo góc duỗi thẳng tay khi ném dưới thấp,R,UNKNOWN_R,na
+105,E5,error,549,Không dùng được lực của cổ tay và ngón tay vẩy bóng đi,layup.py,E5d,UNKNOWN_H,yes,na,Tier H: Lỗi không dùng lực cổ tay vẩy bóng cần keypoints bàn tay,,UNKNOWN_H,na
+106,E6,criterion,556,bước chân hoàn toàn giống kỹ thuật di động 2 bước ném rổ 1 tay trên vai,layup.py,step_count,PROXY,yes,yes,Kế thừa quy tắc bước chân 2 bước của layup,B,UNKNOWN_B,na
+107,E6,criterion,556,hai bàn tay ngửa đỡ dưới quả bóng,layup.py,palm_wrist,UNKNOWN_H,yes,na,Tier H: Hai bàn tay ngửa đỡ dưới bóng cần keypoints bàn tay,,UNKNOWN_H,na
+108,E6,criterion,556,bước 2 đưa bóng từ ngang thắt lưng theo đường vòng cung nhỏ về phía trước mặt,layup.py,arm_raise,PROXY,yes,yes,Đo hai tay đưa bóng vòng cung lên trước mặt,P,PROXY,yes
+109,E6,criterion,556,Khi thân người và tay ở điểm cao nhất thì dùng sức của cổ tay và các ngón tay đẩy bóng đi,layup.py,apex_timing,PROXY,yes,yes,Đo đẩy bóng tại điểm cao nhất của thân người,R,UNKNOWN_R,na
+110,E6,criterion,556,"Khi bóng dời tay, 2 lòng bàn tay xoay lên hướng rổ",layup.py,palm_wrist,UNKNOWN_H,yes,na,Tier H: Định hướng 2 lòng bàn tay xoay lên cần khớp bàn tay,,UNKNOWN_H,na
+111,E6,criterion,556,"bóng ra tay cuối cùng bằng 6 ngón (giữa, áp út, út) của 2 bàn tay",layup.py,finger_roll,UNKNOWN_H,yes,na,Tier H: Ra bóng bằng 6 ngón tay cần khớp ngón tay,,UNKNOWN_H,na
+112,E6,error,560,Bước chân sai không đúng và thường bị phạm luật chạy bước,layup.py,step_count,PROXY,yes,yes,Đo lỗi bước chân chạy bước,B,UNKNOWN_B,na
+113,E6,error,561,Khi di chuyển ném rổ thường vội vàng không chuẩn xác,layup.py,arm_raise,PROXY,yes,yes,Đo vội vàng qua thời gian đưa tay và thân người,P,PROXY,yes
+114,E6,error,561,"Cầm bóng ném rổ không chuẩn xác, 2 tay ra bóng không thẳng",layup.py,release_extension,PROXY,yes,yes,Đo góc duỗi thẳng của 2 tay khi ra bóng,R,UNKNOWN_R,na
+115,E7,criterion,567,bước chân hoàn toàn giống như di động 2 bước ném rổ 1 tay dưới thấp,layup.py,step_count,PROXY,yes,yes,Kế thừa quy tắc bước chân của layup,B,UNKNOWN_B,na
+116,E7,criterion,567,tay đưa bóng từ ngang thắt lưng theo đường vòng cung lên chếch trước mặt và áp sát mang tai,layup.py,hook_arm,PROXY,yes,yes,Đo tay đưa bóng vòng cung áp sát mang tai (móc xuôi),R,UNKNOWN_R,na
+117,E7,criterion,568,Khi chân trái chạm đất thì tiến hành giậm nhảy,layup.py,takeoff_foot,PROXY,yes,yes,Đo chân giậm nhảy,P,PROXY,yes
+118,E7,criterion,568,khi tay và thân đã vươn lên đến điểm cao nhất thì xoay cổ tay theo chiều kim đồng hồ,layup.py,apex_timing,PROXY,yes,yes,Đo thời điểm ra bóng ở đỉnh vươn người,R,UNKNOWN_R,na
+119,E7,criterion,568,vẩy bóng chạm bảng để bóng vào rổ,layup.py,backboard,UNKNOWN_B,yes,na,Tier B: Điểm bóng chạm bảng cần bám vết bóng và vị trí bảng,B,UNKNOWN_B,na
+120,E7,criterion,568,bóng ra tay cuối cùng là ngón trỏ và ngón giữa,layup.py,palm_wrist,UNKNOWN_H,yes,na,Tier H: Ra bóng ngón trỏ và giữa cần khớp bàn tay,,UNKNOWN_H,na
+121,E7,error,570,Khi di chuyển ném rổ thường vội vàng không chuẩn xác,layup.py,step_length,PROXY,yes,yes,Đo lỗi bước vội vàng qua tỷ lệ chiều dài bước 1 và 2,B,UNKNOWN_B,na
+122,E7,error,570,Không thực hiện được động tác xoay cổ tay,layup.py,E7b,UNKNOWN_H,yes,na,Tier H: Lỗi không xoay được cổ tay theo chiều kim đồng hồ cần khớp bàn tay,,UNKNOWN_H,na
+123,E7,error,571,"Phối hợp động tác không nhịp nhàng, ném rổ không chính xác",layup.py,lean,PROXY,yes,yes,Đo phối hợp nhịp điệu thân và bước chân,R,UNKNOWN_R,na
+124,E7,error,571,Thực hiện động tác di chuyển thường bị đối phương cản phá,layup.py,E7d,UNKNOWN_R,yes,na,Tier R: Cản phá của đối phương cần nhận diện đối thủ kèm,,UNKNOWN_R,na
+125,E8,criterion,576,bước chân hoàn toàn giống như di động 2 bước ném rổ 1 tay dưới thấp,layup.py,step_count,PROXY,yes,yes,Kế thừa quy tắc bước chân của layup,B,UNKNOWN_B,na
+126,E8,criterion,576,khi chân trái bước lên thì lúc này phải mở góc ném,layup.py,open_shooting_angle,UNKNOWN_R,yes,na,Tier R: Mở góc ném cần tọa độ bảng rổ và hướng di chuyển,R,UNKNOWN_R,na
+127,E8,criterion,576,tay đưa bóng từ ngang thắt lưng theo đường vòng cung lên chếch trước mặt và áp sát mang tai,layup.py,hook_arm,PROXY,yes,yes,Đo cánh tay đưa bóng móc vòng cung sát mang tai,R,UNKNOWN_R,na
+128,E8,criterion,577,Khi chân trái chạm đất và mở góc ném thì tiến hành giậm nhảy,layup.py,takeoff_foot,PROXY,yes,yes,Đo chân giậm nhảy,P,PROXY,yes
+129,E8,criterion,577,khi tay và thân đã vươn lên đến điểm cao nhất thì xoay cổ tay ngược chiều kim đồng hồ,layup.py,apex_timing,PROXY,yes,yes,Đo ra bóng tại đỉnh vươn người,R,UNKNOWN_R,na
+130,E8,criterion,577,vẩy bóng chạm bảng để vào rổ,layup.py,backboard,UNKNOWN_B,yes,na,Tier B: Điểm chạm bảng rổ cần theo dõi bóng,B,UNKNOWN_B,na
+131,E8,criterion,577,bóng ra tay cuối cùng là hai ngón áp út và ngón út,layup.py,palm_wrist,UNKNOWN_H,yes,na,Tier H: Ra bóng ngón áp út và út cần khớp bàn tay,,UNKNOWN_H,na
+132,E8,error,580,Khi di chuyển ném rổ thường vội vàng không chuẩn xác,layup.py,step_length,PROXY,yes,yes,Đo lỗi bước vội qua bước chân,B,UNKNOWN_B,na
+133,E8,error,581,Không xoay được cổ tay,layup.py,E8b,UNKNOWN_H,yes,na,Tier H: Lỗi không xoay cổ tay ngược chiều kim đồng hồ cần khớp bàn tay,,UNKNOWN_H,na
+134,E8,error,582,"Phối hợp động tác không nhịp nhàng, ném rổ không chính xác",layup.py,lean,PROXY,yes,yes,Đo phối hợp thân người và bước,R,UNKNOWN_R,na
+135,E9,criterion,586,chân khác bên với tay ném rổ bước lên một bước,layup.py,takeoff_foot,PROXY,yes,yes,Đo bước chân khác bên với tay ném,P,PROXY,yes
+136,E9,criterion,586,"quay thân và vai về hướng rổ, mắt nhìn rổ",layup.py,basket_orientation,UNKNOWN_R,yes,na,Tier R: Quay thân về hướng rổ cần vị trí rổ,R,UNKNOWN_R,na
+137,E9,criterion,586,chân cùng tay cầm bóng co lên đồng thời tay cầm bóng đưa lên cao áp sát vào mang tai,layup.py,knee_drive,PROXY,yes,yes,Đo chân cùng bên co gối nâng đùi,R,UNKNOWN_R,na
+138,E9,criterion,586,tay cầm bóng đưa lên cao áp sát vào mang tai,layup.py,hook_arm,PROXY,yes,yes,Đo tay cầm bóng nâng cao áp sát mang tai,R,UNKNOWN_R,na
+139,E9,criterion,586,Khi thân người và tay vươn lên đến điểm cao nhất,layup.py,apex_timing,PROXY,yes,yes,Đo thời điểm vươn người cao nhất,R,UNKNOWN_R,na
+140,E9,criterion,586,"dùng cổ tay cùng các ngón tay trỏ và giữa đẩy bóng đi, lòng bàn tay hướng rổ",layup.py,palm_wrist,UNKNOWN_H,yes,na,Tier H: Đẩy bóng bằng ngón trỏ giữa lòng bàn tay hướng rổ cần khớp bàn tay,,UNKNOWN_H,na
+141,E9,error,590,Sự phối hợp không nhịp nhàng giữa tay và chân,layup.py,thigh_lowering,PROXY,yes,yes,Đo hạ đùi chân co phối hợp khi tay ném rổ,B,UNKNOWN_B,na
+142,E9,error,590,"Đối phương dễ cản phá, hiệu quả ném rổ không cao",layup.py,defender,UNKNOWN_R,yes,na,Tier R: Ném bằng tay gần người phòng thủ cần phát hiện đối thủ,,UNKNOWN_R,na
+143,E9,error,591,Tay cầm bóng đưa đường vòng cung áp sát vào tai để cự ly ném rổ gần hơn,layup.py,hook_arm,PROXY,yes,yes,Đo đường vòng cung tay sát tai,R,UNKNOWN_R,na
+144,E5,criterion,541,Trong kỹ thuật này bước chân hoàn toàn giống kỹ thuật di động 2 bước ném rổ 1 tay trên vai,layup.py,takeoff_foot,PROXY,yes,yes,Kế thừa quy tắc chân giậm nhảy khác bên tay ném,P,PROXY,yes
+145,E5,criterion,541,Trong kỹ thuật này bước chân hoàn toàn giống kỹ thuật di động 2 bước ném rổ 1 tay trên vai,layup.py,step_length,PROXY,yes,yes,Kế thừa độ dài bước 1 dài hơn bước 2,B,UNKNOWN_B,na
+146,E5,criterion,541,Trong kỹ thuật này bước chân hoàn toàn giống kỹ thuật di động 2 bước ném rổ 1 tay trên vai,layup.py,step_low,PROXY,yes,yes,Kế thừa hạ thấp trọng tâm bước 1,B,UNKNOWN_B,na
+147,E5,criterion,541,Trong kỹ thuật này bước chân hoàn toàn giống kỹ thuật di động 2 bước ném rổ 1 tay trên vai,layup.py,knee_drive,PROXY,yes,yes,Kế thừa nâng đùi chân lăng,P,PROXY,yes
+148,E5,criterion,541,Trong kỹ thuật này bước chân hoàn toàn giống kỹ thuật di động 2 bước ném rổ 1 tay trên vai,layup.py,landing,PROXY,yes,yes,Kế thừa tiếp đất 2 chân cùng lúc,P,PROXY,yes
+149,E5,criterion,541,Trong kỹ thuật này bước chân hoàn toàn giống kỹ thuật di động 2 bước ném rổ 1 tay trên vai,layup.py,gather_airborne,UNKNOWN_B,yes,na,Kế thừa bắt bóng trên không,B,UNKNOWN_B,na
+150,E5,criterion,541,Trong kỹ thuật này bước chân hoàn toàn giống kỹ thuật di động 2 bước ném rổ 1 tay trên vai,layup.py,last_dribble,UNKNOWN_B,yes,na,Kế thừa quả đập dẫn bóng cuối,,UNKNOWN_B,na
+151,E5,criterion,541,Trong kỹ thuật này bước chân hoàn toàn giống kỹ thuật di động 2 bước ném rổ 1 tay trên vai,layup.py,ball_path,UNKNOWN_B,yes,na,Kế thừa đường đưa bóng từ thắt lưng,,UNKNOWN_B,na
+152,E5,criterion,541,Trong kỹ thuật này bước chân hoàn toàn giống kỹ thuật di động 2 bước ném rổ 1 tay trên vai,layup.py,foot_surface,UNKNOWN_R,yes,na,Kế thừa tiếp xúc bàn chân,R,UNKNOWN_R,na
+153,E5,criterion,541,Trong kỹ thuật này bước chân hoàn toàn giống kỹ thuật di động 2 bước ném rổ 1 tay trên vai,layup.py,catch_support,PROXY,yes,yes,Kế thừa tay phụ đỡ bóng khi bắt,B,UNKNOWN_B,na
+154,E5,criterion,541,Trong kỹ thuật này bước chân hoàn toàn giống kỹ thuật di động 2 bước ném rổ 1 tay trên vai,layup.py,hang_time,PROXY,yes,yes,Kế thừa thời gian dừng trên không,P,PROXY,yes
+155,E5,criterion,541,Trong kỹ thuật này bước chân hoàn toàn giống kỹ thuật di động 2 bước ném rổ 1 tay trên vai,layup.py,lean,PROXY,yes,yes,Kế thừa độ nghiêng thân người,R,UNKNOWN_R,na
+156,E6,criterion,556,Trong kỹ thuật này bước chân hoàn toàn giống kỹ thuật di động 2 bước ném rổ 1 tay trên vai,layup.py,takeoff_foot,PROXY,yes,yes,Kế thừa chân giậm nhảy,P,PROXY,yes
+157,E6,criterion,556,Trong kỹ thuật này bước chân hoàn toàn giống kỹ thuật di động 2 bước ném rổ 1 tay trên vai,layup.py,step_length,PROXY,yes,yes,Kế thừa độ dài bước chân,B,UNKNOWN_B,na
+158,E6,criterion,556,Trong kỹ thuật này bước chân hoàn toàn giống kỹ thuật di động 2 bước ném rổ 1 tay trên vai,layup.py,step_low,PROXY,yes,yes,Kế thừa bước 1 thấp trọng tâm,B,UNKNOWN_B,na
+159,E6,criterion,556,Trong kỹ thuật này bước chân hoàn toàn giống kỹ thuật di động 2 bước ném rổ 1 tay trên vai,layup.py,knee_drive,PROXY,yes,yes,Kế thừa nâng đùi chân lăng,P,PROXY,yes
+160,E6,criterion,556,Trong kỹ thuật này bước chân hoàn toàn giống kỹ thuật di động 2 bước ném rổ 1 tay trên vai,layup.py,landing,PROXY,yes,yes,Kế thừa tiếp đất 2 chân,P,PROXY,yes
+161,E6,criterion,556,Trong kỹ thuật này bước chân hoàn toàn giống kỹ thuật di động 2 bước ném rổ 1 tay trên vai,layup.py,gather_airborne,UNKNOWN_B,yes,na,Kế thừa bắt bóng trên không,B,UNKNOWN_B,na
+162,E6,criterion,556,Trong kỹ thuật này bước chân hoàn toàn giống kỹ thuật di động 2 bước ném rổ 1 tay trên vai,layup.py,last_dribble,UNKNOWN_B,yes,na,Kế thừa đập bóng cuối,,UNKNOWN_B,na
+163,E6,criterion,556,Trong kỹ thuật này bước chân hoàn toàn giống kỹ thuật di động 2 bước ném rổ 1 tay trên vai,layup.py,ball_path,UNKNOWN_B,yes,na,Kế thừa đường đưa bóng,,UNKNOWN_B,na
+164,E6,criterion,556,Trong kỹ thuật này bước chân hoàn toàn giống kỹ thuật di động 2 bước ném rổ 1 tay trên vai,layup.py,foot_surface,UNKNOWN_R,yes,na,Kế thừa tiếp xúc gót-mũi chân,R,UNKNOWN_R,na
+165,E6,criterion,556,Trong kỹ thuật này bước chân hoàn toàn giống kỹ thuật di động 2 bước ném rổ 1 tay trên vai,layup.py,catch_security,UNKNOWN_B,yes,na,Kế thừa bắt bóng chắc chắn,,UNKNOWN_B,na
+166,E6,criterion,556,Trong kỹ thuật này bước chân hoàn toàn giống kỹ thuật di động 2 bước ném rổ 1 tay trên vai,layup.py,hang_time,PROXY,yes,yes,Kế thừa thời gian treo người trên không,P,PROXY,yes
+167,E6,criterion,556,Trong kỹ thuật này bước chân hoàn toàn giống kỹ thuật di động 2 bước ném rổ 1 tay trên vai,layup.py,lean,PROXY,yes,yes,Kế thừa độ nghiêng thân người,R,UNKNOWN_R,na
+168,E7,criterion,567,Trong kỹ thuật này thì bước chân hoàn toàn giống như di động 2 bước ném rổ 1 tay dưới thấp,layup.py,takeoff_foot,PROXY,yes,yes,Kế thừa chân giậm nhảy,P,PROXY,yes
+169,E7,criterion,567,Trong kỹ thuật này thì bước chân hoàn toàn giống như di động 2 bước ném rổ 1 tay dưới thấp,layup.py,step_length,PROXY,yes,yes,Kế thừa độ dài bước chân,B,UNKNOWN_B,na
+170,E7,criterion,567,Trong kỹ thuật này thì bước chân hoàn toàn giống như di động 2 bước ném rổ 1 tay dưới thấp,layup.py,step_low,PROXY,yes,yes,Kế thừa bước 1 thấp trọng tâm,B,UNKNOWN_B,na
+171,E7,criterion,567,Trong kỹ thuật này thì bước chân hoàn toàn giống như di động 2 bước ném rổ 1 tay dưới thấp,layup.py,knee_drive,PROXY,yes,yes,Kế thừa nâng đùi chân lăng,P,PROXY,yes
+172,E7,criterion,567,Trong kỹ thuật này thì bước chân hoàn toàn giống như di động 2 bước ném rổ 1 tay dưới thấp,layup.py,landing,PROXY,yes,yes,Kế thừa tiếp đất 2 chân,P,PROXY,yes
+173,E7,criterion,567,Trong kỹ thuật này thì bước chân hoàn toàn giống như di động 2 bước ném rổ 1 tay dưới thấp,layup.py,gather_airborne,UNKNOWN_B,yes,na,Kế thừa bắt bóng trên không,B,UNKNOWN_B,na
+174,E7,criterion,567,Trong kỹ thuật này thì bước chân hoàn toàn giống như di động 2 bước ném rổ 1 tay dưới thấp,layup.py,last_dribble,UNKNOWN_B,yes,na,Kế thừa đập bóng cuối,,UNKNOWN_B,na
+175,E7,criterion,567,Trong kỹ thuật này thì bước chân hoàn toàn giống như di động 2 bước ném rổ 1 tay dưới thấp,layup.py,ball_path,UNKNOWN_B,yes,na,Kế thừa đường bóng đưa từ thắt lưng,,UNKNOWN_B,na
+176,E7,criterion,567,Trong kỹ thuật này thì bước chân hoàn toàn giống như di động 2 bước ném rổ 1 tay dưới thấp,layup.py,foot_surface,UNKNOWN_R,yes,na,Kế thừa tiếp xúc chân,R,UNKNOWN_R,na
+177,E7,criterion,567,Trong kỹ thuật này thì bước chân hoàn toàn giống như di động 2 bước ném rổ 1 tay dưới thấp,layup.py,catch_security,UNKNOWN_B,yes,na,Kế thừa bắt bóng chắc chắn,,UNKNOWN_B,na
+178,E7,criterion,567,Trong kỹ thuật này thì bước chân hoàn toàn giống như di động 2 bước ném rổ 1 tay dưới thấp,layup.py,catch_support,PROXY,yes,yes,Kế thừa tay phụ đỡ bóng,B,UNKNOWN_B,na
+179,E7,criterion,567,Trong kỹ thuật này thì bước chân hoàn toàn giống như di động 2 bước ném rổ 1 tay dưới thấp,layup.py,hang_time,PROXY,yes,yes,Kế thừa thời gian dừng trên không,P,PROXY,yes
+180,E7,criterion,567,Trong kỹ thuật này thì bước chân hoàn toàn giống như di động 2 bước ném rổ 1 tay dưới thấp,layup.py,finger_roll,UNKNOWN_H,yes,na,Kế thừa ngón tay đẩy bóng,,UNKNOWN_H,na
+181,E8,criterion,576,Trong kỹ thuật này thì bước chân hoàn toàn giống như di động 2 bước ném rổ 1 tay dưới thấp,layup.py,takeoff_foot,PROXY,yes,yes,Kế thừa chân giậm nhảy,P,PROXY,yes
+182,E8,criterion,576,Trong kỹ thuật này thì bước chân hoàn toàn giống như di động 2 bước ném rổ 1 tay dưới thấp,layup.py,step_length,PROXY,yes,yes,Kế thừa độ dài bước chân,B,UNKNOWN_B,na
+183,E8,criterion,576,Trong kỹ thuật này thì bước chân hoàn toàn giống như di động 2 bước ném rổ 1 tay dưới thấp,layup.py,step_low,PROXY,yes,yes,Kế thừa bước 1 thấp trọng tâm,B,UNKNOWN_B,na
+184,E8,criterion,576,Trong kỹ thuật này thì bước chân hoàn toàn giống như di động 2 bước ném rổ 1 tay dưới thấp,layup.py,knee_drive,PROXY,yes,yes,Kế thừa nâng đùi chân lăng,P,PROXY,yes
+185,E8,criterion,576,Trong kỹ thuật này thì bước chân hoàn toàn giống như di động 2 bước ném rổ 1 tay dưới thấp,layup.py,landing,PROXY,yes,yes,Kế thừa tiếp đất 2 chân,P,PROXY,yes
+186,E8,criterion,576,Trong kỹ thuật này thì bước chân hoàn toàn giống như di động 2 bước ném rổ 1 tay dưới thấp,layup.py,gather_airborne,UNKNOWN_B,yes,na,Kế thừa bắt bóng trên không,B,UNKNOWN_B,na
+187,E8,criterion,576,Trong kỹ thuật này thì bước chân hoàn toàn giống như di động 2 bước ném rổ 1 tay dưới thấp,layup.py,last_dribble,UNKNOWN_B,yes,na,Kế thừa đập bóng cuối,,UNKNOWN_B,na
+188,E8,criterion,576,Trong kỹ thuật này thì bước chân hoàn toàn giống như di động 2 bước ném rổ 1 tay dưới thấp,layup.py,ball_path,UNKNOWN_B,yes,na,Kế thừa đường đưa bóng,,UNKNOWN_B,na
+189,E8,criterion,576,Trong kỹ thuật này thì bước chân hoàn toàn giống như di động 2 bước ném rổ 1 tay dưới thấp,layup.py,foot_surface,UNKNOWN_R,yes,na,Kế thừa tiếp xúc chân,R,UNKNOWN_R,na
+190,E8,criterion,576,Trong kỹ thuật này thì bước chân hoàn toàn giống như di động 2 bước ném rổ 1 tay dưới thấp,layup.py,catch_security,UNKNOWN_B,yes,na,Kế thừa bắt bóng chắc chắn,,UNKNOWN_B,na
+191,E8,criterion,576,Trong kỹ thuật này thì bước chân hoàn toàn giống như di động 2 bước ném rổ 1 tay dưới thấp,layup.py,catch_support,PROXY,yes,yes,Kế thừa tay phụ đỡ bóng,B,UNKNOWN_B,na
+192,E8,criterion,576,Trong kỹ thuật này thì bước chân hoàn toàn giống như di động 2 bước ném rổ 1 tay dưới thấp,layup.py,hang_time,PROXY,yes,yes,Kế thừa thời gian dừng trên không,P,PROXY,yes
+193,E8,criterion,576,Trong kỹ thuật này thì bước chân hoàn toàn giống như di động 2 bước ném rổ 1 tay dưới thấp,layup.py,finger_roll,UNKNOWN_H,yes,na,Kế thừa ngón tay đẩy bóng,,UNKNOWN_H,na
+194,E3,criterion,488,"gập cổ tay và miết ngón tay, bóng ra tay cuối cùng là 2 ngón trỏ và giữa",judge.py,ball_release,UNKNOWN_B,yes,na,Tier B: Điểm bóng rời tay và độ xoáy cần theo dõi bóng,B,UNKNOWN_B,na
+195,G1,criterion,630,khoảng cách 2 chân rộng bằng vai,defense.py,width,PROXY,yes,yes,Đo khoảng cách 2 cổ chân chuẩn hóa theo vai góc chính diện,P,PROXY,yes
+196,G1,criterion,630,"khoảng cách 2 chân rộng bằng vai, 2 gối khuỵu",defense.py,knee,PROXY,yes,yes,Đo góc gập khớp gối tư thế chuẩn bị phòng thủ,P,PROXY,yes
+197,G1,criterion,630,2 gót chân hơi kiễng,defense.py,heel_raise,UNKNOWN_R,yes,na,Tier R: Kiễng gót chân cần cảm biến áp lực hoặc camera cận cảnh bàn chân,P,UNKNOWN_R,na
+198,G1,criterion,630,thân trên hơi ngả về trước,defense.py,trunk_lean,PROXY,yes,yes,Đo góc nghiêng thân trên về phía trước,,UNKNOWN_R,na
+199,G1,criterion,630,trọng tâm ở giữa 2 chân,defense.py,balance,PROXY,yes,yes,Đo vị trí hình chiếu trọng tâm hông ở giữa hai chân,P,PROXY,yes
+200,G1,criterion,630,"Tay cùng bên với chân trước giơ lên cao, tay kia dang ngang sang bên cạnh",defense.py,hands,PROXY,yes,yes,"Đo vị trí tay cùng bên chân trước giơ cao, tay kia dang ngang",P,PROXY,yes
+201,G1,criterion,630,Tay cùng bên với chân trước giơ lên cao,defense.py,hand_side,PROXY,yes,yes,Đo tay giơ cao cùng bên với chân phía trước,,UNKNOWN_R,na
+202,G1,criterion,630,Ở tư thế này khoảng cách 2 chân rộng bằng vai,defense.py,foot_alignment,PROXY,yes,yes,Đo tư thế đứng chân trước chân sau theo độ lệch hai cổ chân,P,PROXY,yes
+203,G1,criterion,643,người phòng thủ cần luôn giữ tư thế thăng bằng và sẵn sàng di chuyển,defense.py,opponent_context,UNKNOWN_R,yes,na,Tier R: Sẵn sàng di chuyển theo đối phương cần ngữ cảnh người tấn công,,UNKNOWN_R,na
+204,G2,criterion,639,Hai chân đứng song song,defense.py,foot_alignment,PROXY,yes,yes,Đo tư thế 2 chân song song không có chân trước chân sau rõ rệt,P,PROXY,yes
+205,G2,criterion,639,tách rộng hơn vai,defense.py,width,PROXY,yes,yes,Đo khoảng cách 2 chân rộng hơn độ rộng vai,P,PROXY,yes
+206,G2,criterion,639,"2 gối khuỵu, 2 gót hơi kiễng",defense.py,knee,PROXY,yes,yes,Đo góc khuỵu 2 đầu gối,P,PROXY,yes
+207,G2,criterion,639,2 gót hơi kiễng thân trên hơi ngả về trước,defense.py,heel_raise,UNKNOWN_R,yes,na,Tier R: Kiễng gót chân cần cảm biến tiếp xúc bàn chân,P,UNKNOWN_R,na
+208,G2,criterion,639,thân trên hơi ngả về trước,defense.py,trunk_lean,PROXY,yes,yes,Đo độ ngả thân trên về trước,,UNKNOWN_R,na
+209,G2,criterion,639,Trọng tâm dồn vào giữa 2 chân,defense.py,balance,PROXY,yes,yes,Đo trọng tâm dồn cân bằng giữa 2 chân,P,PROXY,yes
+210,G2,criterion,0,,defense.py,hands,NOT_IN_TEXTBOOK,yes,na,Mục 1.1.2 giáo trình không nêu tiêu chí tay riêng cho tư thế song song,P,NOT_IN_TEXTBOOK,na
+211,G3,criterion,646,Bắt đầu tư tư thế hai chân đứng song song,defense.py,foot_alignment,PROXY,yes,yes,Đo tư thế chuẩn bị 2 chân song song,P,PROXY,yes
+212,G3,criterion,646,"hai đầu gối khuỵu, than người hạ thấp",defense.py,knee,PROXY,yes,yes,Đo góc khuỵu 2 gối và hạ thấp thân người,P,PROXY,yes
+213,G3,criterion,646,mắt quan sát đối phương,defense.py,gaze,UNKNOWN_H,yes,na,Tier H: Mắt quan sát đối phương cần nhận diện hướng mắt nhìn,,UNKNOWN_H,na
+214,G3,criterion,639,"Hai chân đứng song song, tách rộng hơn vai",defense.py,width,PROXY,yes,yes,Kế thừa độ rộng chân lớn hơn vai của tư thế đứng song song,P,PROXY,yes
+215,G3,criterion,647,dùng sức của má trong bàn chân phải đạp đất,defense.py,step_sequence,PROXY,yes,yes,Đo thứ tự bước chân bắt đầu từ chân đối diện hướng di chuyển,P,PROXY,yes
+216,G3,criterion,647,tiếp đó chân trái di chuyển về phía bên trái,defense.py,step_sequence,PROXY,yes,yes,Đo chân cùng hướng bước sang trước,P,PROXY,yes
+217,G3,criterion,647,chân phải nhanh chóng di chuyển theo sang bên trái,defense.py,step_sequence,PROXY,yes,yes,Đo chân sau trượt kéo theo không bắt chéo chân,P,PROXY,yes
+218,G3,criterion,647,trọng tâm chuyển sang chân trái,defense.py,balance,PROXY,yes,yes,Đo chuyển dịch trọng tâm theo chân bước,P,PROXY,yes
+219,G3,criterion,643,người phòng thủ cần luôn giữ tư thế thăng bằng và sẵn sàng di chuyển,defense.py,opponent_context,UNKNOWN_R,yes,na,Tier R: Thăng bằng sẵn sàng đổi hướng theo đối thủ,,UNKNOWN_R,na
+220,G3,error,658,"Tốc độ trượt chậm, thân người không thăng bằng",defense.py,balance,PROXY,yes,yes,Đo mất thăng bằng khi trượt ngang,P,PROXY,yes
+221,G3,error,658,"thân người luôn hạ thấp, không nhấp nhô",defense.py,bob,PROXY,yes,yes,Đo dao động độ cao hông (nhấp nhô) khi trượt,P,PROXY,yes
+222,G3,error,658,bàn chân trượt không nhấc cao,defense.py,foot_lift,PROXY,yes,yes,Đo độ nâng bàn chân quá cao khỏi mặt sàn,P,PROXY,yes
+223,G3,error,658,Khi chuyển hướng các bước trượt chậm,defense.py,reaction_speed,PROXY,yes,yes,Đo thời gian trễ đổi hướng bước trượt,,UNKNOWN_R,na
+224,G3,error,659,Phối hợp tay chân không nhịp nhàng,defense.py,reaction_speed,PROXY,yes,yes,Đo sai nhịp phối hợp tay chân khi trượt,,UNKNOWN_R,na
+225,G3,error,661,Trượt ngang về bên nào tay bên đó hạ thấp,defense.py,hands,PROXY,yes,yes,Đo tay bên hướng di chuyển hạ thấp,P,PROXY,yes
+226,G4,criterion,654,dùng má trong của bàn chân sau xoay chếch đạp đất,defense.py,step_sequence,PROXY,yes,yes,Đo chân sau đạp đất mở bước trượt tiến,P,PROXY,yes
+227,G4,criterion,654,chân trước nhấc khỏi mặt đất bước về trước,defense.py,step_sequence,PROXY,yes,yes,Đo chân trước bước về trước,P,PROXY,yes
+228,G4,criterion,654,chân sau kéo trượt theo ngay và cứ thế 2 chân lần lượt về trước,defense.py,step_sequence,PROXY,yes,yes,Đo chân sau kéo trượt theo không bước chéo,P,PROXY,yes
+229,G4,criterion,654,"chân trước vừa chạm đất, chân sau kéo trượt theo ngay",defense.py,foot_alignment,PROXY,yes,yes,Đo duy trì chân trước chân sau khi trượt tiến,P,PROXY,yes
+230,G4,criterion,654,"tay của chân trước luôn giơ cao trước mặt, tay kia dang ngang",defense.py,hands,PROXY,yes,yes,"Đo tay chân trước giơ cao trước mặt, tay kia dang ngang",P,PROXY,yes
+231,G4,criterion,654,"khi họ dẫn bóng lên, người phòng thủ dùng bước trượt về trước",defense.py,width,PROXY,yes,yes,Đo độ rộng chân phù hợp khi trượt tiến,P,PROXY,yes
+232,G4,criterion,644,người phòng thủ ở đây cần phải di động trên hai chân hơi khuỵu,defense.py,knee,PROXY,yes,yes,Đo góc gối luôn khuỵu khi trượt tiến,P,PROXY,yes
+233,G4,error,658,"thân người luôn hạ thấp, không nhấp nhô",defense.py,bob,PROXY,yes,yes,Đo nhấp nhô hông khi trượt tiến,P,PROXY,yes
+234,G4,error,658,"Tốc độ trượt chậm, thân người không thăng bằng",defense.py,balance,PROXY,yes,yes,Đo mất thăng bằng khi trượt tiến,P,PROXY,yes
+235,G4,error,658,Khi chuyển hướng các bước trượt chậm,defense.py,reaction_speed,PROXY,yes,yes,Đo trễ chuyển hướng khi trượt tiến,,UNKNOWN_R,na
+236,G4,error,662,"tay nào cùng bên với chân phía trước giơ lên cao, tay cùng bên với chân sau dang ngang",defense.py,hands,PROXY,yes,yes,"Đo tay cùng bên chân trước giơ cao, tay chân sau dang ngang",P,PROXY,yes
+237,G5,criterion,656,dùng lực của nửa bàn chân trước đạp đất,defense.py,step_sequence,PROXY,yes,yes,Đo nửa bàn chân trước đạp đất mở bước trượt lùi,P,PROXY,yes
+238,G5,criterion,656,chân sau xoáy chếch khỏi mặt đất bước lùi về phía sau,defense.py,step_sequence,PROXY,yes,yes,Đo chân sau bước lùi về sau,P,PROXY,yes
+239,G5,criterion,656,chân trước bước trượt lùi theo ngay và cứ thế hai chân lần lượt trượt về sau,defense.py,step_sequence,PROXY,yes,yes,Đo chân trước trượt lùi theo lần lượt,P,PROXY,yes
+240,G5,criterion,656,"chân sau vừa chạm đất, chân trước bước trượt lùi theo ngay",defense.py,foot_alignment,PROXY,yes,yes,Đo duy trì chân trước chân sau khi trượt lùi,P,PROXY,yes
+241,G5,criterion,656,ngược với hướng của người phòng thủ,defense.py,width,PROXY,yes,yes,Đo khoảng cách chân khi trượt lùi,P,PROXY,yes
+242,G5,criterion,644,người phòng thủ ở đây cần phải di động trên hai chân hơi khuỵu,defense.py,knee,PROXY,yes,yes,Đo góc gối khuỵu khi trượt lùi,P,PROXY,yes
+243,G5,error,658,"thân người luôn hạ thấp, không nhấp nhô",defense.py,bob,PROXY,yes,yes,Đo nhấp nhô hông khi trượt lùi,P,PROXY,yes
+244,G5,error,658,"Tốc độ trượt chậm, thân người không thăng bằng",defense.py,balance,PROXY,yes,yes,Đo mất thăng bằng khi trượt lùi,P,PROXY,yes
+245,G5,error,658,Khi chuyển hướng các bước trượt chậm,defense.py,reaction_speed,PROXY,yes,yes,Đo phản ứng chuyển hướng khi trượt lùi,,UNKNOWN_R,na
+246,G5,error,662,"tay nào cùng bên với chân phía trước giơ lên cao, tay cùng bên với chân sau dang ngang",defense.py,hands,PROXY,yes,yes,"Đo tay chân trước giơ cao, tay chân sau dang ngang khi trượt lùi",P,PROXY,yes
+247,I1,criterion,713,"Đứng chân trước chân sau, hai chân tách rộng bằng vai",defense.py,width,PROXY,yes,yes,Đo khoảng cách chân bằng vai ở tư thế cao,P,PROXY,yes
+248,I1,criterion,713,"hai chân tách rộng bằng vai, gối hơi khuỵu",defense.py,knee,PROXY,yes,yes,Đo gối hơi khuỵu ở tư thế phòng thủ cao,P,PROXY,yes
+249,I1,criterion,713,"một tay giơ lên cao trước mặt, một tay dang ngang chếch xuống dưới",defense.py,hands,PROXY,yes,yes,"Đo một tay giơ cao trước mặt, một tay dang ngang chếch xuống ở tư thế cao",P,PROXY,yes
+250,I1,criterion,713,Đứng chân trước chân sau,defense.py,foot_alignment,PROXY,yes,yes,Đo tư thế đứng chân trước chân sau,P,PROXY,yes
+251,I1,criterion,713,"gối hơi khuỵu, một tay giơ lên cao trước mặt",defense.py,stance_height_subtype,PROXY,yes,yes,Đo phân loại biến thể tư thế phòng thủ cao,,UNKNOWN_R,na
+252,I1,criterion,715,"Đứng chân trước chân sau, hai chân tách rộng hơn vai",defense.py,width,PROXY,yes,yes,Đo khoảng cách chân rộng hơn vai ở tư thế trung bình,P,PROXY,yes
+253,I1,criterion,715,"hai chân tách rộng hơn vai, hai gối khuỵu",defense.py,knee,PROXY,yes,yes,Đo gối khuỵu trung bình,P,PROXY,yes
+254,I1,criterion,715,"một tay giơ cao trước mặt, một tay dang ngang chếch xuống dưới",defense.py,hands,PROXY,yes,yes,Đo tay giơ cao và tay dang ngang chếch xuống ở tư thế trung bình,P,PROXY,yes
+255,I1,criterion,715,Đứng chân trước chân sau,defense.py,foot_alignment,PROXY,yes,yes,Đo chân trước chân sau ở tư thế trung bình,P,PROXY,yes
+256,I1,criterion,715,Tư thế này vận dụng khi đối phương ném rổ hoặc qua người,defense.py,stance_height_subtype,PROXY,yes,yes,Đo phân loại biến thể tư thế phòng thủ trung bình,,UNKNOWN_R,na
+257,I1,criterion,717,Hai chân đứng hơi chếch trước sau hoặc song song,defense.py,foot_alignment,PROXY,yes,yes,Đo tư thế chân chếch trước sau hoặc song song ở tư thế thấp,P,PROXY,yes
+258,I1,criterion,717,hai gối khuỵu nhiều,defense.py,knee,PROXY,yes,yes,Đo gối khuỵu sâu ở tư thế phòng thủ thấp,P,PROXY,yes
+259,I1,criterion,717,hai tay dang ngang chếch xuống dưới,defense.py,hands,PROXY,yes,yes,Đo hai tay dang ngang chếch xuống dưới ở tư thế thấp,P,PROXY,yes
+260,I1,criterion,717,"hai gối khuỵu nhiều, hai tay dang ngang chếch xuống dưới",defense.py,stance_height_subtype,PROXY,yes,yes,Đo phân loại biến thể tư thế phòng thủ thấp,,UNKNOWN_R,na
+261,I2,criterion,706,giơ một tay lên cao trước mặt người cầm bóng để chắn,defense.py,hands,PROXY,yes,yes,Đo giơ một tay lên cao chắn ném rổ,P,PROXY,yes
+262,I2,criterion,706,Một tay dang ngang hơi chếch xuống đề phòng đối phương thoát người dẫn bóng,defense.py,hands,PROXY,yes,yes,Đo một tay dang ngang chếch xuống ngăn đột phá,P,PROXY,yes
+263,I2,criterion,734,"Đứng chân trước, chân sau",defense.py,foot_alignment,PROXY,yes,yes,Đo tư thế đứng chân trước chân sau khi phòng thủ ném rổ,P,PROXY,yes
+264,I2,criterion,734,tay cùng bên của chân trước giơ lên cao để chắn đối phương ném rổ,defense.py,hand_side,PROXY,yes,yes,Đo tay cùng bên chân trước giơ cao chắn bóng,,UNKNOWN_R,na
+265,I2,criterion,734,một tay dang ngang đề phòng đối phương qua người,defense.py,hands,PROXY,yes,yes,Đo một tay dang ngang kèm phòng thủ,P,PROXY,yes
+266,I2,criterion,734,dùng bước nhỏ để điều chỉnh vị trí,defense.py,adjustment_steps,UNKNOWN_R,yes,na,Tier R: Bước nhỏ điều chỉnh vị trí cần chuỗi di chuyển,,UNKNOWN_R,na
+267,I2,criterion,734,khoảng cách phòng thủ từ 1 đến 2 bước,defense.py,opponent_distance,UNKNOWN_R,yes,na,Tier R: Cự ly phòng thủ 1-2 bước cần phát hiện người tấn công,,UNKNOWN_R,na
+268,I2,criterion,630,"khoảng cách 2 chân rộng bằng vai, 2 gối khuỵu",defense.py,knee,PROXY,yes,yes,Kế thừa tư thế gối khuỵu của tư thế đứng chân trước sau,P,PROXY,yes
+269,I3,criterion,707,hai tay giơ ngang hơi chếch xuống dưới để tạo nên diện phòng thủ rộng,defense.py,hands,PROXY,yes,yes,Đo hai tay giơ ngang chếch xuống tạo diện phòng thủ,P,PROXY,yes
+270,I3,criterion,738,Đứng hai chân song song,defense.py,foot_alignment,PROXY,yes,yes,Đo hai chân đứng song song khi kèm người dẫn bóng,P,PROXY,yes
+271,I3,criterion,738,hai tay dang ngang hơi chếch xuống,defense.py,hands,PROXY,yes,yes,Đo hai tay dang ngang chếch xuống,P,PROXY,yes
+272,I3,criterion,639,"Hai chân đứng song song, tách rộng hơn vai",defense.py,width,PROXY,yes,yes,Kế thừa độ rộng chân lớn hơn vai của tư thế đứng song song,P,PROXY,yes
+273,I3,criterion,738,"chủ yếu dùng các bước trượt ngang, tiến, lùi để chặn và hạn chế đường dẫn bóng",defense.py,knee,PROXY,yes,yes,Đo khuỵu gối di chuyển các bước trượt chặn dẫn bóng,P,PROXY,yes
+274,I4,criterion,742,Đứng chân trước chân sau,defense.py,foot_alignment,PROXY,yes,yes,Đo tư thế đứng chân trước chân sau phòng thủ đột phá,P,PROXY,yes
+275,I4,criterion,742,"trọng tâm hạ thấp, gối khuỵu nhiều",defense.py,knee,PROXY,yes,yes,Đo gối khuỵu sâu hạ thấp trọng tâm,P,PROXY,yes
+276,I4,criterion,742,hai tay dang ngang hơi chếch xuống dưới,defense.py,hands,PROXY,yes,yes,Đo hai tay dang ngang chếch xuống dưới,P,PROXY,yes
+277,I4,criterion,742,mắt theo dõi đối phương có bóng,defense.py,gaze,UNKNOWN_H,yes,na,Tier H: Mắt theo dõi đối thủ có bóng cần nhận diện hướng nhìn,,UNKNOWN_H,na
+278,I4,criterion,630,khoảng cách 2 chân rộng bằng vai,defense.py,width,PROXY,yes,yes,Kế thừa độ rộng chân tư thế trước sau,P,PROXY,yes
+279,I1,error,748,Động tác phòng thủ không phù hợp với sự di chuyển các hướng của người tấn công,defense.py,opponent_context,UNKNOWN_R,yes,na,Tier R: Phù hợp với di chuyển của người tấn công cần phát hiện đối thủ,,UNKNOWN_R,na
+280,I1,error,749,Tốc độ di chuyển chậm và động tác phòng thủ không đúng,defense.py,reaction_speed,UNKNOWN_R,yes,na,Tier R: Tốc độ phản ứng di chuyển phòng thủ cần ngữ cảnh đối thủ,,UNKNOWN_R,na
+281,I1,error,750,Khi phòng thủ bị mất thăng bằng để đối phương qua người,defense.py,balance,PROXY,yes,yes,Đo mất thăng bằng thân người khi phòng thủ,P,PROXY,yes
+282,I1,error,751,Khi di chuyển thân người phòng thủ phải thấp và giữ thăng bằng,defense.py,balance,PROXY,yes,yes,Đo duy trì hạ thấp và thăng bằng thân người,P,PROXY,yes
+283,I1,error,751,Phòng thủ không linh hoạt và thiếu chủ động,defense.py,initiative,UNKNOWN_R,yes,na,Tier R: Tính chủ động phòng thủ cần diễn biến trận đấu,,UNKNOWN_R,na
+284,I1,error,753,"Phải nhanh chóng nắm được đặc điểm, sở trường của đối phương để chủ động khi phòng thủ",defense.py,initiative,UNKNOWN_R,no,na,Lời khuyên chiến thuật về nắm bắt sở trường đối phương,,UNKNOWN_R,na
+285,D1,criterion,375,hai gối khuỵu trọng tâm thấp,dribble_move.py,knee_flexion,PROXY,yes,yes,Đo góc khuỵu khớp gối hạ thấp trọng tâm khi dẫn bóng,P,PROXY,yes
+286,D1,criterion,375,thân lao về trước và hơi nghiêng về phía có bóng,dribble_move.py,trunk_lean,PROXY,yes,yes,Đo góc nghiêng thân người về phía trước khi dẫn bóng,P,PROXY,yes
+287,D1,criterion,375,hơi nghiêng về phía có bóng,dribble_move.py,ball_side_lean,PROXY,yes,yes,Đo góc nghiêng thân về bên tay dẫn bóng,,UNKNOWN_R,na
+288,D1,criterion,375,mắt qua sát trên sân,dribble_move.py,head_pitch,PROXY,yes,yes,Đo góc cúi đầu để đánh giá quan sát sân,R,UNKNOWN_R,na
+289,D1,criterion,375,"bàn tay xoè rộng tự nhiên, cánh tay, cổ tay và các ngón tay thả lỏng tự nhiên",dribble_move.py,wrist_stiffness,UNKNOWN_H,yes,na,Tier H: Thả lỏng cổ tay và ngón tay cần khớp bàn tay,,UNKNOWN_H,na
+290,D1,criterion,376,Khi dẫn lấy khuỷu tay làm trụ,dribble_move.py,elbow_pivot,PROXY,yes,yes,Đo biên độ chuyển động khớp khuỷu làm trụ,P,PROXY,yes
+291,D1,criterion,376,bóng nảy lên ngang tới thắt lưng thì chủ động đưa tay đón bóng,dribble_move.py,dribble_path,UNKNOWN_B,yes,na,Tier B: Độ cao bóng nảy ngang thắt lưng cần theo dõi bóng,P,UNKNOWN_B,na
+292,D1,criterion,376,dùng lực hoãn xung thông qua cổ tay rồi tới các ngón tay,dribble_move.py,wrist_stiffness,UNKNOWN_H,yes,na,Tier H: Hoãn xung qua cổ tay cần keypoints bàn tay,,UNKNOWN_H,na
+293,D1,criterion,376,dùng lực của cổ tay và các ngón tay miết bóng xuống đất,dribble_move.py,wrist_stiffness,UNKNOWN_H,yes,na,Tier H: Miết bóng xuống đất cần khớp ngón tay,,UNKNOWN_H,na
+294,D1,criterion,377,Khi dẫn bóng cao tay tại chỗ điểm tiếp xúc tay trên bóng,dribble_move.py,ball_position,UNKNOWN_B,yes,na,Tier B: Điểm tiếp xúc tay trên bóng cần camera bám vết bóng,,UNKNOWN_B,na
+295,D1,criterion,377,"điểm rơi của bóng bao giờ cũng phải ở phía trước, bên cạnh chân cùng bên tay dẫn",dribble_move.py,ball_position,UNKNOWN_B,yes,na,Tier B: Vị trí bóng rơi bên cạnh chân cần tọa độ bóng,,UNKNOWN_B,na
+296,D1,criterion,377,lấy người yểm hộ cho bóng,dribble_move.py,free_arm,PROXY,yes,yes,Đo vị trí tay tự do và thân người yểm hộ bóng,P,PROXY,yes
+297,D1,error,383,"Khi dẫn bóng cổ tay quá cứng, tay tiếp xúc bóng không đúng vị trí",dribble_move.py,wrist_stiffness,UNKNOWN_H,yes,na,Tier H: Lỗi cổ tay cứng và tiếp xúc bóng sai cần khớp bàn tay,,UNKNOWN_H,na
+298,D1,error,386,Khi dẫn bóng thường bị mất bóng,dribble_move.py,ball_control,UNKNOWN_B,yes,na,Tier B: Mất bóng trong khi dẫn cần phát hiện bóng rời quyền kiểm soát,,UNKNOWN_B,na
+299,D1,error,389,"Khi dẫn bóng, bóng nên ở hai bên người không nên ở phía trước mặt khi di chuyển",dribble_move.py,ball_position,UNKNOWN_B,yes,na,Tier B: Bóng ở phía trước mặt thay vì bên cạnh chân cần bám vết bóng,,UNKNOWN_B,na
+300,D1,error,390,Khi dẫn bóng không nên nhìn vào bóng mà mắt phải quan sát đồng đội và đối phương,dribble_move.py,head_pitch,PROXY,yes,yes,Đo góc cúi đầu nhìn xuống đất thay vì quan sát,R,UNKNOWN_R,na
+301,D1,error,391,tay không có bóng cần phải có ý thức ngăn cản đối phương vào phá cướp bóng,dribble_move.py,free_arm,PROXY,yes,yes,Đo tay tự do giơ che chắn bảo vệ bóng,P,PROXY,yes
+302,D3,criterion,394,"Để thay đổi dẫn bóng một cách bất ngờ, các vận động viên phải chạy để tách người phòng thủ",dribble_move.py,speed_change,UNKNOWN_R,yes,na,Tier R: Tách người phòng thủ cần ngữ cảnh đối thủ,P,UNKNOWN_R,na
+303,D3,criterion,394,Bóng bật lại càng cao và góc nghiêng càng nhỏ thì tốc độ di chuyển càng lớn,dribble_move.py,bounce_speed_relation,UNKNOWN_B,yes,na,Tier B: Mối quan hệ độ nảy bóng và góc nghiêng cần bám vết bóng,B,UNKNOWN_B,na
+304,D3,criterion,394,"Khi bóng bật lại thấp và gần so với chiều thẳng đứng, thì cầu thủ dẫn bóng chậm",dribble_move.py,bounce_speed_relation,UNKNOWN_B,yes,na,Tier B: Độ nảy thấp chiều thẳng đứng cần theo dõi bóng,B,UNKNOWN_B,na
+305,D2,criterion,398,bàn tay đặt lên các điểm khác nhau ở mặt bên của bóng và duỗi thẳng tay theo hướng cần thiết,dribble_move.py,hand_change,UNKNOWN_B,yes,na,Tier B: Tay đặt mặt bên bóng và đổi hướng cần bám vết bóng,P,UNKNOWN_B,na
+306,D2,criterion,398,"thay đổi độ nảy của bóng, để xoay người và để chuyền bóng",dribble_move.py,knee_flexion,PROXY,yes,yes,Đo hạ thấp trọng tâm và xoay người khi đổi hướng dẫn bóng,P,PROXY,yes
+307,D2,criterion,399,chuyển bóng từ tay này sang tay kia,dribble_move.py,change_subtype,UNKNOWN_B,yes,na,Tier B: Đổi bóng giữa hai tay cần bám vết bóng,,UNKNOWN_B,na
+308,D2,criterion,399,dẫn bóng đổi tay qua sau lưng,dribble_move.py,change_subtype,UNKNOWN_B,yes,na,Tier B: Đổi tay qua sau lưng cần bám vết bóng,,UNKNOWN_B,na
+309,D2,criterion,399,dẫn bóng đổi tay qua giữa 2 chân,dribble_move.py,change_subtype,UNKNOWN_B,yes,na,Tier B: Đổi tay qua giữa hai chân cần bám vết bóng,,UNKNOWN_B,na
+310,C1,criterion,226,"đứng chân trước, chân sau khoảng cách 2 chân rộng bằng vai",passing.py,stance_width,PROXY,yes,yes,Đo khoảng cách 2 chân chuẩn bị chuyền bóng,P,PROXY,yes
+311,C1,criterion,226,gối khuỵu mắt qua sát hướng chuyền,passing.py,knees_flexed,PROXY,yes,yes,Đo góc khuỵu 2 gối tư thế chuẩn bị,P,PROXY,yes
+312,C1,criterion,226,"đứng chân trước, chân sau",passing.py,stance_depth,PROXY,yes,yes,Đo chân trước chân sau theo độ lệch hai cổ chân,R,UNKNOWN_R,na
+313,C1,criterion,226,mắt qua sát hướng chuyền,passing.py,gaze_target,UNKNOWN_H,yes,na,Tier H: Mắt quan sát hướng chuyền cần nhận diện ánh mắt,R,UNKNOWN_H,na
+314,C1,criterion,227,"các ngón tay xòe tự nhiên, bóng tiếp xúc vào phần chai tay và các ngón tay",passing.py,wrist_use_hold,UNKNOWN_H,yes,na,Tier H: Tiếp xúc chai tay và ngón tay cần khớp bàn tay,H,UNKNOWN_H,na
+315,C1,criterion,227,Cánh tay thả lỏng tự nhiên,passing.py,relaxed_preparation,PROXY,yes,yes,Đo tư thế cánh tay thả lỏng tự nhiên ở chuẩn bị,R,UNKNOWN_R,na
+316,C1,criterion,227,bóng để ở trước bụng trên,passing.py,preparation_ball,UNKNOWN_B,yes,na,Tier B: Vị trí bóng trước bụng trên cần bám vết bóng,B,UNKNOWN_B,na
+317,C1,criterion,228,chân sau đạp đất hai tay đưa từ dưới lên tạo thành một đường vòng cung nhỏ,passing.py,arm_arc,PROXY,yes,yes,Đo quỹ đạo hai tay đưa từ dưới lên hình vòng cung,B,UNKNOWN_B,na
+318,C1,criterion,228,chân sau đạp đất,passing.py,rear_foot_push,UNKNOWN_R,yes,na,Tier R: Chân sau đạp đất cần cảm biến lực tiếp xúc sàn,R,UNKNOWN_R,na
+319,C1,criterion,228,cổ tay hơi bẻ và duỗi cánh tay về hướng chuyền,passing.py,arm_extension,PROXY,yes,yes,Đo góc duỗi cẳng tay và bẻ cổ tay về hướng chuyền,P,PROXY,yes
+320,C1,criterion,228,"Khi tay gần thẳng hết dùng lực cổ tay, các ngón tay (trỏ, giữa và cái) đẩy bóng đi",passing.py,wrist_use_hold,UNKNOWN_H,yes,na,Tier H: Dùng lực 3 ngón tay đẩy bóng cần khớp ngón tay,H,UNKNOWN_H,na
+321,C1,criterion,228,kết thúc động tác 2 lưng bàn tay hướng vào nhau,passing.py,arm_extension,PROXY,yes,yes,Đo vị trí hai cổ tay kết thúc duỗi thẳng hướng vào nhau,P,PROXY,yes
+322,C1,criterion,228,trọng tâm dồn về hướng chuyền,passing.py,forward_transfer,UNKNOWN_R,yes,na,Tier R: Dồn trọng tâm về trước cần cảm biến áp lực,R,UNKNOWN_R,na
+323,C1,error,230,"Chuyền bóng không đúng, không sử dụng được lực của cổ tay khi chuyền",passing.py,wrist_use_hold,UNKNOWN_H,yes,na,Tier H: Lỗi không sử dụng được lực cổ tay cần khớp bàn tay,H,UNKNOWN_H,na
+324,C1,error,233,"Phối hợp động tác không nhịp nhàng  giữa tay, chân và thân",passing.py,coordination,UNKNOWN_R,yes,na,Tier R: Chuỗi phối hợp nhịp nhàng toàn thân cần dữ liệu lực,R,UNKNOWN_R,na
+325,C1,error,234,Tập miết đều 2 tay vào bóng,passing.py,coordination,UNKNOWN_R,yes,na,Tier R: Động tác miết đều 2 tay vào bóng cần tiếp xúc bóng,R,UNKNOWN_R,na
+326,C2,criterion,244,"Đứng chân trước, chân sau khoảng cách 2 chân rộng bằng vai",passing_more.py,stance_width,PROXY,yes,yes,Đo khoảng cách 2 chân ở tư thế chuẩn bị chuyền bật đất,P,PROXY,yes
+327,C2,criterion,244,"gối khuỵu, trọng tâm thấp",passing_more.py,knees_flexed,PROXY,yes,yes,Đo gối khuỵu tư thế chuẩn bị,P,PROXY,yes
+328,C2,criterion,244,"gối khuỵu, trọng tâm thấp, 2 tay cầm bóng",passing_more.py,low_weight,PROXY,yes,yes,Đo hạ thấp trọng tâm khi chuyền bật đất,R,UNKNOWN_R,na
+329,C2,criterion,244,"Đứng chân trước, chân sau",passing_more.py,stance_depth,PROXY,yes,yes,Đo chân trước chân sau theo độ lệch hai cổ chân,R,UNKNOWN_R,na
+330,C2,criterion,244,2 tay cầm bóng để ở trước bụng trên,passing_more.py,preparation_ball,UNKNOWN_B,yes,na,Tier B: Vị trí bóng trước bụng trên cần bám vết bóng,B,UNKNOWN_B,na
+331,C2,criterion,245,xoay hai cổ tay và lòng bàn tay hướng xuống mặt sân nơi chuyền,passing_more.py,wrist_down,UNKNOWN_H,yes,na,Tier H: Xoay cổ tay và lòng bàn tay hướng xuống sân cần khớp bàn tay,H,UNKNOWN_H,na
+332,C2,criterion,245,duỗi cánh tay về phía hướng chuyền,passing_more.py,arm_extension,PROXY,yes,yes,Đo góc duỗi cánh tay về hướng chuyền,P,PROXY,yes
+333,C2,criterion,245,"khi tay gần thẳng hết dùng lực cổ tay, các ngón tay đẩy bóng đi",passing_more.py,arc_and_release,PROXY,yes,yes,Đo thời điểm đẩy bóng khi tay gần thẳng hết,B,UNKNOWN_B,na
+334,C2,criterion,245,Điểm chạm bóng của động tác chuyền bóng bật đất ở 1/3 khoảng cách giữa người bắt và người chuyền,passing_more.py,bounce_location,UNKNOWN_B,yes,na,Tier B: Điểm bóng chạm đất 2/3 quãng đường cần camera bám vết bóng,B,UNKNOWN_B,na
+335,C2,criterion,245,trọng tâm dồn về hướng chuyền,passing_more.py,weight_transfer,UNKNOWN_R,yes,na,Tier R: Dồn trọng tâm về hướng chuyền cần cảm biến áp lực chân,R,UNKNOWN_R,na
+336,C2,error,251,Chuyền bóng dễ bị đối phương đoán được ý định chuyền,passing_more.py,concealment,UNKNOWN_R,yes,na,Tier R: Bị đối phương đoán ý định cần bối cảnh người phòng thủ,R,UNKNOWN_R,na
+337,C2,error,256,Khi kéo bóng về thường bị rơi mất bóng ảnh hưởng đến động tác tiếp theo,passing_more.py,even_force_wrist_fingers,UNKNOWN_H,yes,na,Tier H: Rơi bóng khi kéo về cần theo dõi tiếp xúc tay-bóng,H,UNKNOWN_H,na
+338,C2,error,257,chọn điểm chạm nền nảy lên thích hợp,passing_more.py,bounce_location,UNKNOWN_B,yes,na,Tier B: Điểm chạm nền nảy lên cần camera theo dõi bóng,B,UNKNOWN_B,na
+339,C2,error,258,khi chuyền nên kết hợp với các động tác giả,passing_more.py,concealment,UNKNOWN_R,yes,na,Tier R: Động tác giả đánh lừa đối phương cần phân tích chuỗi động tác,R,UNKNOWN_R,na
+340,C2,error,260,"Tập chuyền với hai tay dùng lực đều, xoay cổ tay, miết các ngón tay đều vào bóng",passing_more.py,even_force_wrist_fingers,UNKNOWN_H,yes,na,Tier H: Lực đều hai tay và miết ngón tay cần khớp bàn tay,H,UNKNOWN_H,na
+341,C3,criterion,268,"Đứng chân trước sau, hoặc hai chân đứng song song",passing.py,stance_depth,PROXY,yes,yes,Đo tư thế đứng chân trước sau hoặc song song,R,UNKNOWN_R,na
+342,C3,criterion,268,Hai tay cầm bóng ở phía nửa sau của quả bóng để cách trán khoảng 5cm,passing.py,overhead_ball,UNKNOWN_B,yes,na,Tier B: Bóng cách trán 5cm cần nhận diện bóng và đầu,B,UNKNOWN_B,na
+343,C3,criterion,268,2 cánh tay co tự nhiên khép sát nách,passing.py,elbows_tucked,PROXY,yes,yes,Đo độ khép sát nách của hai khuỷu tay,P,PROXY,yes
+344,C3,criterion,268,thân trên thẳng,passing.py,upright_preparation,PROXY,yes,yes,Đo độ thẳng của thân trên ở tư thế chuẩn bị,R,UNKNOWN_R,na
+345,C3,criterion,269,Người ngả nhanh về phía trước kết hợp với 2 cẳng tay duỗi thẳng,passing.py,forward_lean,PROXY,yes,yes,Đo góc ngả thân về trước khi chuyền bóng trên đầu,R,UNKNOWN_R,na
+346,C3,criterion,269,kết hợp với 2 cẳng tay duỗi thẳng,passing.py,arm_extension,PROXY,yes,yes,Đo góc duỗi thẳng hai cẳng tay,P,PROXY,yes
+347,C3,criterion,269,dùng sức của cổ tay và các ngón tay chuyền bóng đi,passing.py,wrist_fingers,UNKNOWN_H,yes,na,Tier H: Sức cổ tay và ngón tay cần keypoints bàn tay,H,UNKNOWN_H,na
+348,C3,error,272,Chuyền bóng không đi được xa,passing.py,distance,UNKNOWN_B,yes,na,Tier B: Khoảng cách đường bay của bóng cần quỹ đạo bóng,B,UNKNOWN_B,na
+349,C3,error,274,Phối hợp tay chân không nhịp nhàng,passing.py,coordination,UNKNOWN_R,yes,na,Tier R: Phối hợp nhịp nhàng giữa tay và chân cần dữ liệu lực,R,UNKNOWN_R,na
+350,C3,error,275,Thân ngả về sau rồi nhanh chóng gập về trước và 2 tay cầm bóng đồng thời vút ngay,passing.py,coordination,UNKNOWN_R,yes,na,Tier R: Động tác ngả sau gập trước vút tay cần phân tích chuỗi thời gian,R,UNKNOWN_R,na
+351,C4,criterion,280,"Chân trước chân sau, khoảng cách 2 chân rộng hơn vai",passing_more.py,stance_width,PROXY,yes,yes,Đo khoảng cách 2 chân rộng hơn vai khi chuyền dưới thấp,P,PROXY,yes
+352,C4,criterion,280,"2 gối khuỵu, trọng tâm thấp",passing_more.py,knees_flexed,PROXY,yes,yes,Đo gối khuỵu sâu hạ thấp trọng tâm,P,PROXY,yes
+353,C4,criterion,280,"trọng tâm thấp, 2 tay cầm bóng để ngang thắt lưng",passing_more.py,low_weight,PROXY,yes,yes,Đo hạ thấp trọng tâm thân người,R,UNKNOWN_R,na
+354,C4,criterion,280,Chân trước chân sau,passing_more.py,stance_depth,PROXY,yes,yes,Đo tư thế đứng chân trước chân sau,R,UNKNOWN_R,na
+355,C4,criterion,280,2 tay cầm bóng để ngang thắt lưng,passing_more.py,preparation_ball,UNKNOWN_B,yes,na,Tier B: Vị trí bóng ngang thắt lưng cần bám vết bóng,B,UNKNOWN_B,na
+356,C4,criterion,280,các ngón tay đặt thoải mái lên bóng,passing_more.py,grip,UNKNOWN_H,yes,na,Tier H: Ngón tay đặt thoải mái trên bóng cần khớp bàn tay,H,UNKNOWN_H,na
+357,C4,criterion,281,Bóng được đưa theo đùi của chân sau và hơi nâng lên,passing_more.py,swing_along_thigh,PROXY,yes,yes,Đo hai tay đưa bóng dọc theo đùi chân sau,B,UNKNOWN_B,na
+358,C4,criterion,282,lên trước và đồng thời duỗi thẳng tay để chuyền bóng,passing_more.py,arm_extension,PROXY,yes,yes,Đo vung tay lên trước và duỗi thẳng hai tay chuyền bóng,P,PROXY,yes
+359,C4,criterion,282,tạo cho bóng xoáy theo chiều ngược lại,passing_more.py,backspin_height,UNKNOWN_B,yes,na,Tier B: Độ xoáy ngược của bóng cần theo dõi bóng,B,UNKNOWN_B,na
+360,C4,criterion,282,Thường thực hiện chuyền bóng bằng một bước lên trước,passing_more.py,step_forward,PROXY,yes,yes,Đo bước chân tiến lên trước khi chuyền,R,UNKNOWN_R,na
+361,C4,criterion,278,Động tác này được áp dụng ở cự ly 4 - 6m,passing_more.py,use_distance,UNKNOWN_B,yes,na,Tier B: Cự ly chuyền 4-6m cần tọa độ sân và bóng,R,UNKNOWN_B,na
+362,C5,criterion,287,"Đứng chân trước chân sau, hai chân tách rộng hay hẹp tùy theo cự ly chuyền",passing.py,stance,PROXY,yes,yes,Đo tư thế đứng chân trước chân sau,R,UNKNOWN_R,na
+363,C5,criterion,287,hai tay cầm bóng để trước ngực,passing.py,preparation_ball,UNKNOWN_B,yes,na,Tier B: Bóng để trước ngực cần bám vết bóng,B,UNKNOWN_B,na
+364,C5,criterion,288,hai tay cầm bóng từ trước ngực đưa lên vai,passing.py,preparation_ball,UNKNOWN_B,yes,na,Tier B: Bóng đưa từ ngực lên vai cần bám vết bóng,B,UNKNOWN_B,na
+365,C5,criterion,288,thân người hơi ngả ra sau rồi nhanh chóng xoay người về hướng chuyền,passing.py,rotation_toward_target,PROXY,yes,yes,Đo xoay vai và thân về hướng chuyền bóng,R,UNKNOWN_R,na
+366,C5,criterion,288,khuỷu tay chuyền bóng đưa từ sau ra trước,passing.py,winding_motion,PROXY,yes,yes,Đo khuỷu tay đưa từ sau ra trước,R,UNKNOWN_R,na
+367,C5,criterion,288,cẳng tay duỗi và đưa bóng về phía trước,passing.py,arm_extension,PROXY,yes,yes,Đo góc duỗi thẳng của cẳng tay khi chuyền,P,PROXY,yes
+368,C5,criterion,288,Bóng ra tay cuối cùng ở ngón trỏ và giữa lòng bàn tay hướng về nơi chuyền,passing.py,wrist_fingers,UNKNOWN_H,yes,na,Tier H: Ra bóng ngón trỏ giữa lòng bàn tay hướng đích cần khớp bàn tay,H,UNKNOWN_H,na
+369,C5,criterion,288,thân người lao về phía trước,passing.py,forward_transfer,UNKNOWN_R,yes,na,Tier R: Thân người lao về trước cần cảm biến chuyển động và tiếp xúc,R,UNKNOWN_R,na
+370,C5,error,293,Phối hợp tay chân không nhịp nhàng. Bóng không chuyền đi xa được,passing.py,coordination,UNKNOWN_R,yes,na,Tier R: Lỗi phối hợp không nhịp nhàng cần chuỗi lực toàn thân,R,UNKNOWN_R,na
+371,C5,error,294,ngả người về sau rồi xoay vai thành hình cánh cung,passing.py,rotation_toward_target,PROXY,yes,yes,Đo góc xoay vai hình cánh cung khi lấy đà,R,UNKNOWN_R,na
+372,C5,error,295,Chuyền bóng thân vặn vỏ đỗ và không chuyền bóng được,passing.py,awkward_twist,PROXY,yes,yes,Đo góc vặn xoắn bất thường giữa vai và hông,R,UNKNOWN_R,na
+373,C5,error,296,Tập cách cầm bóng đưa lên vai,passing.py,awkward_twist,PROXY,yes,yes,Đo tư thế tay đưa bóng lên vai chuẩn bị chuyền,R,UNKNOWN_R,na
+374,C5,error,297,Tập xoay vai và chuyền bóng đi,passing.py,rotation_toward_target,PROXY,yes,yes,Đo biên độ góc xoay vai khi phát lực,R,UNKNOWN_R,na
+375,C6,criterion,302,"Đứng chân trước, chân sau trọng tâm hạ thấp, 2 gối khuỵu",passing.py,knees_flexed,PROXY,yes,yes,Đo gối khuỵu ở tư thế chuẩn bị chuyền 1 tay dưới thấp,P,PROXY,yes
+376,C6,criterion,302,"Đứng chân trước, chân sau",passing.py,stance_depth,PROXY,yes,yes,Đo chân trước chân sau theo độ lệch hai cổ chân,R,UNKNOWN_R,na
+377,C6,criterion,302,"trọng tâm hạ thấp, 2 gối khuỵu",passing.py,low_weight,PROXY,yes,yes,Đo hạ thấp trọng tâm hông,R,UNKNOWN_R,na
+378,C6,criterion,302,2 tay cầm bóng về phía trước ngực,passing.py,preparation_ball,UNKNOWN_B,yes,na,Tier B: Vị trí bóng trước ngực cần bám vết bóng,B,UNKNOWN_B,na
+379,C6,criterion,303,Bóng đưa từ trước ngực ra phía sau dọc theo thân người,passing.py,backswing,PROXY,yes,yes,Đo tay lăng bóng ra sau dọc theo thân người,B,UNKNOWN_B,na
+380,C6,criterion,303,Sau đó lăng bóng từ sau ra trước thẳng với hướng bóng đi,passing.py,arm_extension,PROXY,yes,yes,Đo lăng tay từ sau ra trước duỗi thẳng,P,PROXY,yes
+381,C6,criterion,303,thân người hơi quay về phía có bóng,passing.py,awkward_twist,PROXY,yes,yes,Đo góc quay thân trên về bên tay có bóng,R,UNKNOWN_R,na
+382,C6,criterion,303,Khi tay đã thẳng dùng lực cổ tay và các ngón tay chuyền bóng đi,passing.py,arm_extension,PROXY,yes,yes,Đo duỗi thẳng tay khi ra bóng,P,PROXY,yes
+383,C6,error,309,"Động tác chuyền không chắc chắn, không sử dụng được lực của cổ tay và ngón tay khi chuyền",passing.py,wrist_support,UNKNOWN_H,yes,na,Tier H: Lỗi không dùng lực cổ tay ngón tay cần khớp bàn tay,H,UNKNOWN_H,na
+384,C6,error,312,"Thân vặn vỏ đỗ, động tác làm thiếu linh hoạt",passing.py,awkward_twist,PROXY,yes,yes,Đo góc vặn xoắn bất thường của thân người khi lăng bóng,R,UNKNOWN_R,na
+385,C6,error,313,sử dụng sức cổ tay và các ngón tay chuyền bóng đi,passing.py,wrist_support,UNKNOWN_H,yes,na,Tier H: Sức cổ tay và ngón tay khi tay gần thẳng cần khớp bàn tay,H,UNKNOWN_H,na
+386,C6,error,314,Chân đối diện với tay cầm bóng để ở phía trước,passing.py,opposite_foot_forward,PROXY,yes,yes,Đo chân đặt trước là chân đối diện với tay chuyền bóng,R,UNKNOWN_R,na
+387,C6,error,315,Phải có tư thế chuẩn bị sớm và gọn chú ý đường bóng đi,passing.py,awkward_twist,PROXY,yes,yes,Đo độ gọn gàng của tư thế chuẩn bị không bị vặn người,R,UNKNOWN_R,na
+388,C7,criterion,320,"Hai chân đứng rộng gần bằng vai, chân trước chân sau",passing.py,stance_width,PROXY,yes,yes,Đo khoảng cách hai chân tư thế chuẩn bị,P,PROXY,yes
+389,C7,criterion,320,"chân trước chân sau, trọng tâm thấp",passing.py,stance_depth,PROXY,yes,yes,Đo chân trước chân sau theo độ lệch hai cổ chân,R,UNKNOWN_R,na
+390,C7,criterion,320,"trọng tâm thấp, hai tay cầm bóng trước ngực",passing.py,low_weight,PROXY,yes,yes,Đo hạ thấp trọng tâm thân người,R,UNKNOWN_R,na
+391,C7,criterion,320,hai tay cầm bóng trước ngực,passing.py,preparation_ball,UNKNOWN_B,yes,na,Tier B: Hai tay cầm bóng trước ngực cần bám vết bóng,B,UNKNOWN_B,na
+392,C7,criterion,321,đưa tay có bóng sang bên - ra sau để lấy đà kết hợp xoay thân người,passing.py,backswing_rotation,PROXY,yes,yes,Đo đưa tay ra sau lấy đà kết hợp xoay thân,R,UNKNOWN_R,na
+393,C7,criterion,321,Vung tay có bóng về phía trước theo mặt phẳng song song với mặt sân,passing.py,horizontal_swing,PROXY,yes,yes,Đo quỹ đạo vung tay trong mặt phẳng ngang,R,UNKNOWN_R,na
+394,C7,criterion,321,khi tay gần thẳng hết thì dùng lực cổ tay vẩy bóng đi,passing.py,arm_extension,PROXY,yes,yes,Đo góc duỗi thẳng tay khi vẩy bóng,P,PROXY,yes
+395,C7,criterion,321,bóng ra tay cuối cùng là ngón trỏ và giữa,passing.py,wrist_finger_release,UNKNOWN_H,yes,na,Tier H: Ra bóng ngón trỏ và giữa cần khớp bàn tay,H,UNKNOWN_H,na
+396,C7,criterion,322,"Trong khi chuyền không để đối phương biết ý định chuyền bóng, có động tác giả",passing.py,concealment,UNKNOWN_R,yes,na,Tier R: Giấu ý định chuyền và động tác giả cần bối cảnh đối thủ,R,UNKNOWN_R,na
+397,C7,error,329,Phối hợp động tác không nhịp nhàng,passing.py,force_order,UNKNOWN_R,yes,na,Tier R: Phối hợp không nhịp nhàng cần phân tích chuỗi động học,H,UNKNOWN_R,na
+398,C7,error,331,Thứ tự dùng lực khi chuyền không chuẩn xác,passing.py,force_order,UNKNOWN_R,yes,na,Tier R: Thứ tự truyền lực sai cần cảm biến lực toàn thân,H,UNKNOWN_R,na
+399,C7,error,331,"vung tay xoay thân về phía trước, khi tay gần thẳng hết thì mới vẩy bóng đi",passing.py,backswing_rotation,PROXY,yes,yes,Đo thứ tự vung tay xoay thân trước khi duỗi thẳng tay vẩy bóng,R,UNKNOWN_R,na
+400,C7,error,332,Chuyền bóng đi không chính xác,passing.py,accuracy,UNKNOWN_B,yes,na,Tier B: Độ chính xác đường chuyền cần quỹ đạo bóng tới đồng đội,B,UNKNOWN_B,na
+401,C7,error,332,Chuyền bóng dễ bị đối phương đoán được ý định chuyền,passing.py,concealment,UNKNOWN_R,yes,na,Tier R: Bị đối phương đoán ý định cần nhận diện người phòng thủ,R,UNKNOWN_R,na
+402,C8,criterion,339,"Hai chân đứng rộng gần bằng vai, chân trước chân sau",passing_more.py,stance_width,PROXY,yes,yes,Đo khoảng cách 2 chân chuẩn bị chuyền 1 tay bật đất,P,PROXY,yes
+403,C8,criterion,339,"chân trước chân sau, trọng tâm thấp",passing_more.py,stance_depth,PROXY,yes,yes,Đo chân trước chân sau theo độ lệch hai cổ chân,R,UNKNOWN_R,na
+404,C8,criterion,339,"trọng tâm thấp, hai tay cầm bóng trước ngực",passing_more.py,low_weight,PROXY,yes,yes,Đo hạ thấp trọng tâm hông,R,UNKNOWN_R,na
+405,C8,criterion,339,hai tay cầm bóng trước ngực,passing_more.py,preparation_ball,UNKNOWN_B,yes,na,Tier B: Bóng trước ngực cần bám vết bóng,B,UNKNOWN_B,na
+406,C8,criterion,340,"đưa bóng sang tay chuyền bóng, đưa tay có bóng sang ngang",passing_more.py,lateral_transfer,PROXY,yes,yes,Đo chuyển bóng sang tay chuyền và đưa sang ngang,B,UNKNOWN_B,na
+407,C8,criterion,340,dùng cổ tay vẩy bóng bật xuống đất,passing_more.py,wrist_snap,UNKNOWN_H,yes,na,Tier H: Vẩy cổ tay bật bóng xuống đất cần khớp bàn tay,H,UNKNOWN_H,na
+408,C8,criterion,340,động tác giả bước sang bên trái rồi chuyền bóng sang bên phải,passing_more.py,concealment_fake,UNKNOWN_R,yes,na,Tier R: Động tác giả bước trái chuyền phải cần phân tích bước chân,R,UNKNOWN_R,na
+409,C8,error,342,Phối hợp động tác không nhịp nhàng,passing_more.py,coordination,UNKNOWN_R,yes,na,Tier R: Phối hợp không nhịp nhàng cần chuỗi lực toàn thân,R,UNKNOWN_R,na
+410,C8,error,343,Thứ tự dùng lực không chuẩn xác,passing_more.py,coordination,UNKNOWN_R,yes,na,Tier R: Thứ tự truyền lực cần cảm biến lực,R,UNKNOWN_R,na
+411,C8,error,344,Tập dùng lực vẩy của cổ tay và miết các ngón tay,passing_more.py,wrist_snap,UNKNOWN_H,yes,na,Tier H: Lực vẩy cổ tay và miết ngón tay cần khớp bàn tay,H,UNKNOWN_H,na
+412,C8,error,344,Chuyền bóng dễ bị đối phương đoán được ý định chuyền,passing_more.py,concealment_fake,UNKNOWN_R,yes,na,Tier R: Lộ ý định chuyền cần bối cảnh người phòng thủ,R,UNKNOWN_R,na
+413,C8,error,344,điểm chạm đất khoảng 2/3 quãng đường từ người chuyền,passing_more.py,bounce_location,UNKNOWN_B,yes,na,Tier B: Điểm bóng chạm đất 2/3 cự ly cần bám vết bóng,B,UNKNOWN_B,na
+414,C9,criterion,348,sử dụng nhóm kỹ thuật chuyền bóng kín để đảm bảo bí mật hướng chuyền bóng,passing_more.py,concealment,UNKNOWN_R,yes,na,Tier R: Giữ bí mật hướng chuyền kín cần ngữ cảnh đối thủ,R,UNKNOWN_R,na
+415,C9,criterion,349,vẩy tay biên độ ngắn và động tác kết thúc của bàn tay và các ngón tay rất mạnh,passing_more.py,short_strong_hand_finish,UNKNOWN_H,yes,na,Tier H: Vẩy tay biên độ ngắn và kết thúc mạnh của ngón tay cần khớp bàn tay,H,UNKNOWN_H,na
+416,C9,criterion,350,tay có bóng chuyển động chéo phía trước của tay không có bóng,passing_more.py,underhand_variant,PROXY,yes,yes,Đo tay chuyền chuyển động chéo phía trước tay kia (chuyền dưới tay),B,UNKNOWN_B,na
+417,C9,criterion,351,"vung tay hơi co ra phía sau lưng, tiếp đó vẩy bàn tay kết hợp với xoay thân",passing_more.py,behind_back_variant,PROXY,yes,yes,Đo tay vung ra sau lưng kết hợp xoay thân (chuyền sau lưng),R,UNKNOWN_R,na
+418,C9,criterion,352,gập mạnh cẳng tay và bàn tay về phía trên của vai cùng bên hoặc vai đối diện,passing_more.py,over_shoulder_variant,PROXY,yes,yes,Đo gập cẳng tay qua vai (chuyền qua vai),B,UNKNOWN_B,na
+419,C7,criterion,320,"Hai chân đứng rộng gần bằng vai, chân trước chân sau, trọng tâm thấp",passing.py,knees_flexed,PROXY,yes,yes,Đo hạ thấp trọng tâm và gối khuỵu ở tư thế chuẩn bị,P,PROXY,yes
+420,C8,criterion,339,"Hai chân đứng rộng gần bằng vai, chân trước chân sau, trọng tâm thấp",passing_more.py,knees_flexed,PROXY,yes,yes,Đo hạ thấp trọng tâm và gối khuỵu khi chuyền bật đất,R,UNKNOWN_R,na
+421,F1,criterion,602,Hai chân mở rộng bằng vai hoặc hơn vai một chút,layup.py,drive_preparation,UNKNOWN_R,yes,na,Tier R: Chuẩn bị đột phá cần nhận diện rổ và đối phương,R,UNKNOWN_R,na
+422,F1,criterion,602,"thân người hạ thấp, hai gối gấp, mặt hướng lên rổ",layup.py,drive_preparation,UNKNOWN_R,yes,na,Tier R: Hạ thấp trọng tâm mặt hướng rổ cần hướng rổ,R,UNKNOWN_R,na
+423,F1,criterion,602,Thường tay nào thuận thì chân đó để ở phía trước gần người phòng thủ,layup.py,drive_preparation,UNKNOWN_R,yes,na,Tier R: Chân thuận đặt trước gần đối thủ cần vị trí đối thủ,R,UNKNOWN_R,na
+424,F1,criterion,602,hai tay cầm bóng trước ngực,layup.py,drive_preparation,UNKNOWN_R,yes,na,Tier R: Cầm bóng trước ngực chuẩn bị đột phá,R,UNKNOWN_R,na
+425,F1,criterion,606,Khi qua người chân phải làm trụ (nếu tay phải thuận) dùng bàn chân trái đạp nhanh mạnh,layup.py,drive_step,PROXY,yes,yes,Đo bước đạp chân di chuyển qua người,R,UNKNOWN_R,na
+426,F1,criterion,606,nhanh chóng bước chéo lên trên chân trước,layup.py,toe_crossing,UNKNOWN_R,yes,na,Tier R: Bước chéo qua mũi chân trước cần mặt sàn và góc 3D,R,UNKNOWN_R,na
+427,F1,criterion,606,ngả người về phía trước và xoay vai nghiêng về hướng có bóng,layup.py,shoulder_shield,UNKNOWN_R,yes,na,Tier R: Tỳ vai che bóng cần nhận diện đối thủ,R,UNKNOWN_R,na
+428,F1,criterion,606,đưa bóng từ trước ngực sang thắt lưng phía chân trụ,layup.py,drive_preparation,UNKNOWN_R,yes,na,Tier R: Đưa bóng sang thắt lưng chân trụ,R,UNKNOWN_R,na
+429,F1,criterion,606,"Khi chân trái vừa chạm đất, bóng được đưa nhanh ra phía trước",layup.py,drive_step,PROXY,yes,yes,Đo thời điểm chân chạm đất phối hợp đưa bóng,R,UNKNOWN_R,na
+430,F1,criterion,606,"Trước khi chân trụ rời khỏi mặt đất, nhanh chóng đập bóng về phía trước",layup.py,pivot_release,PROXY,yes,yes,Đo thời điểm bóng rời tay trước khi chân trụ rời đất,R,UNKNOWN_R,na
+431,F1,criterion,606,bóng chạm đất ngang với mũi chân trái và tiếp tục dẫn bóng hoặc ném rổ,layup.py,toe_crossing,UNKNOWN_R,yes,na,Tier R: Điểm bóng chạm đất ngang mũi chân cần bám vết bóng,R,UNKNOWN_R,na
+432,F1,error,621,Đối phương biết được ý định qua người nên động tác bị thất bại,layup.py,deception,UNKNOWN_R,yes,na,Tier R: Bị đối phương đoán ý định đột phá cần bối cảnh phòng thủ,,UNKNOWN_R,na
+433,F1,error,621,"Chuẩn bị qua người phải thu hút đối phương lại gần, làm động tác giả",layup.py,deception,UNKNOWN_R,yes,na,Tier R: Động tác giả thu hút đối phương,,UNKNOWN_R,na
+434,F1,error,622,Khi thực hiện động tác hay phạm luật chạy bước,layup.py,pivot_release,PROXY,yes,yes,Đo lỗi nhấc chân trụ trước khi bóng rời tay (chạy bước),R,UNKNOWN_R,na
+435,F1,error,622,Phải rời bóng trước khi chân trụ rời khỏi mặt đất,layup.py,pivot_release,PROXY,yes,yes,Đo rời bóng trước khi chân trụ rời khỏi mặt đất,R,UNKNOWN_R,na
+436,F2,criterion,610,dùng bàn chân phải bước chếch sang ngang một bước nhỏ,layup.py,drive_step,PROXY,yes,yes,Đo bước chân chếch sang ngang của bước thuận,R,UNKNOWN_R,na
+437,F2,criterion,610,"đồng thời thân trên quay sang phải, tỳ vai trái vào người phòng thủ",layup.py,shoulder_shield,UNKNOWN_R,yes,na,Tier R: Tỳ vai vào người phòng thủ cần phát hiện đối thủ,R,UNKNOWN_R,na
+438,F2,criterion,610,bóng từ trước ngực đưa sang thắt lưng bên phải rồi nhanh chóng đưa bóng về trước,layup.py,drive_step,PROXY,yes,yes,Đo chuyển động đưa bóng về phía trước,R,UNKNOWN_R,na
+439,F2,criterion,610,chân trái đạp mạnh chếch sang phải,layup.py,toe_crossing,UNKNOWN_R,yes,na,Tier R: Đạp chân trụ chếch sang phải,R,UNKNOWN_R,na
+440,F2,criterion,611,Trước khi chân trái rời khỏi mặt đất thì bóng phải dời khỏi tay,layup.py,pivot_release,PROXY,yes,yes,Đo bóng rời tay trước khi chân trụ nhấc khỏi đất,R,UNKNOWN_R,na
+441,F2,criterion,611,bóng chạm đất ở trước hoặc ngang mũi chân phải,layup.py,toe_crossing,UNKNOWN_R,yes,na,Tier R: Điểm chạm đất trước mũi chân cần bám vết bóng,R,UNKNOWN_R,na
+442,F2,criterion,611,Khi mũi chân trái vừa rời khỏi mặt đất thì nhanh chóng bước chếch sang phải,layup.py,drive_step,PROXY,yes,yes,Đo bước chân tiếp theo chếch sang phải,R,UNKNOWN_R,na
+443,F2,criterion,611,đồng thời xoay vai ngả thân tiếp tục dẫn bóng hoặc ném rổ,layup.py,shoulder_shield,UNKNOWN_R,yes,na,Tier R: Xoay vai ngả thân che chắn bóng,R,UNKNOWN_R,na
+444,F2,error,621,Đối phương biết được ý định qua người nên động tác bị thất bại,layup.py,deception,UNKNOWN_R,yes,na,Tier R: Lộ ý định đột phá bước thuận cần bối cảnh đối thủ,,UNKNOWN_R,na
+445,F2,error,622,Khi thực hiện động tác hay phạm luật chạy bước,layup.py,pivot_release,PROXY,yes,yes,Đo lỗi chạy bước khi đột phá bước thuận,R,UNKNOWN_R,na
+446,F2,error,622,Phải rời bóng trước khi chân trụ rời khỏi mặt đất,layup.py,pivot_release,PROXY,yes,yes,Đo điều kiện nhấc chân trụ bước thuận,R,UNKNOWN_R,na
+447,F2,criterion,602,"Hai chân mở rộng bằng vai hoặc hơn vai một chút, bàn chân đứng song song",layup.py,drive_preparation,UNKNOWN_R,yes,na,Tier R: Tư thế chuẩn bị đột phá bước thuận,R,UNKNOWN_R,na
+448,H1,criterion,665,cướp được bóng của người tấn công một cách nhẹ nhàng mà không bị phạm lỗi,steal.py,no_collision,UNKNOWN_R,yes,na,Tier R: Không phạm lỗi va chạm cần phát hiện tiếp xúc cơ thể,R,UNKNOWN_R,na
+449,H1,criterion,667,"một tay trên, một tay dưới giữ lấy bóng",steal.py,grip,UNKNOWN_H,yes,na,Tier H: Một tay trên một tay dưới giữ bóng cần khớp bàn tay,H,UNKNOWN_H,na
+450,H1,criterion,667,các ngón tay nắm chắc bóng,steal.py,grip,UNKNOWN_H,yes,na,Tier H: Ngón tay nắm chắc bóng cần keypoints bàn tay,H,UNKNOWN_H,na
+451,H1,criterion,667,sau đó giật mạnh bóng về phía mình,steal.py,pull,UNKNOWN_B,yes,na,Tier B: Giật bóng về phía mình cần quỹ đạo bóng,B,UNKNOWN_B,na
+452,H1,criterion,667,dồng thời làm động tác quay thân người,steal.py,body_turn,PROXY,yes,yes,Đo góc quay thân người khi giật bóng,P,PROXY,yes
+453,H1,criterion,667,Bóng cần phải xoay theo trục nằm ngang,steal.py,turn_timing,UNKNOWN_R,yes,na,Tier R: Bóng xoay trục ngang và thời điểm phối hợp cần bám vết bóng,R,UNKNOWN_R,na
+454,H2,criterion,665,cướp được bóng của người tấn công một cách nhẹ nhàng mà không bị phạm lỗi,steal.py,no_collision,UNKNOWN_R,yes,na,Tier R: Không phạm lỗi khi cướp bóng,R,UNKNOWN_R,na
+455,H2,criterion,669,Thừa lúc người tấn công không chú ý,steal.py,approach,UNKNOWN_R,yes,na,Tier R: Tiếp cận bất ngờ phía sau/bên cạnh đối phương,R,UNKNOWN_R,na
+456,H2,criterion,669,bước bên cạnh người có bóng,steal.py,step,PROXY,yes,yes,Đo bước chân tiến bên cạnh đối phương,P,PROXY,yes
+457,H2,criterion,669,dùng sức hai tay cầm bóng đẩy ra phía trước,steal.py,reach,PROXY,yes,yes,Đo hai tay vươn đẩy ra phía trước,P,PROXY,yes
+458,H2,criterion,669,sử dụng sức lao của người để đẩy bóng ra,steal.py,lunge,PROXY,yes,yes,Đo độ lao người về phía trước,P,PROXY,yes
+459,H2,criterion,669,hai tay cầm bóng đẩy ra phía trước,steal.py,ball_push,UNKNOWN_B,yes,na,Tier B: Hai tay cầm bóng đẩy ra cần nhận diện bóng,B,UNKNOWN_B,na
+460,H3,criterion,674,không để phạm lỗi va chạm,steal.py,no_collision,UNKNOWN_R,yes,na,Tier R: Tránh va chạm phạm lỗi khi phá bóng,R,UNKNOWN_R,na
+461,H3,criterion,676,bước hơi khuỵu về trước,steal.py,step,PROXY,yes,yes,Đo bước chân tiến về trước,P,PROXY,yes
+462,H3,criterion,676,người phòng thủ bước hơi khuỵu về trước,steal.py,knee,PROXY,yes,yes,Đo góc gối khuỵu khi bước vào phá bóng,P,PROXY,yes
+463,H3,criterion,676,tay duỗi thẳng về phía bóng,steal.py,reach,PROXY,yes,yes,Đo tay duỗi thẳng vươn tới vị trí bóng,P,PROXY,yes
+464,H3,criterion,676,sau đó lùi về tư thế ban đầu,steal.py,return,PROXY,yes,yes,Đo bước lùi rút tay về tư thế ban đầu,P,PROXY,yes
+465,H3,criterion,676,chủ yếu là phá từ dưới lên,steal.py,strike,UNKNOWN_B,yes,na,Tier B: Động tác đánh phá bóng từ dưới lên cần bám vết bóng,B,UNKNOWN_B,na
+466,H3,criterion,676,các ngón tay ghì chặt vào bóng,steal.py,fingers,UNKNOWN_H,yes,na,Tier H: Ngón tay ghì chặt bóng cần khớp bàn tay,H,UNKNOWN_H,na
+467,H3,criterion,676,Nên phá bóng vào thời điểm bắt bóng,steal.py,catch_timing,UNKNOWN_R,yes,na,Tier R: Thời điểm phá đúng lúc đối phương bắt bóng cần nhận diện bắt bóng,R,UNKNOWN_R,na
+468,H4,criterion,674,không để phạm lỗi va chạm,steal.py,no_collision,UNKNOWN_R,yes,na,Tier R: Không phạm lỗi va chạm,R,UNKNOWN_R,na
+469,H4,criterion,681,phải dùng tay ở gần người dẫn bóng,steal.py,near_hand,UNKNOWN_R,yes,na,Tier R: Tay gần người dẫn bóng cần tọa độ đối thủ,R,UNKNOWN_R,na
+470,H4,criterion,681,thời điểm bóng vừa từ mặt đất bật lên,steal.py,bounce_timing,UNKNOWN_B,yes,na,Tier B: Thời điểm bóng vừa nảy lên khỏi mặt đất cần theo dõi bóng,B,UNKNOWN_B,na
+471,H4,criterion,684,Thời điểm phá bóng là khi đối phương mới bắt đầu đột phá,steal.py,drive_timing,UNKNOWN_R,yes,na,Tier R: Thời điểm phá khi đối thủ bắt đầu đột phá cần nhận diện pha tấn công,R,UNKNOWN_R,na
+472,H5,criterion,674,không để phạm lỗi va chạm,steal.py,no_collision,UNKNOWN_R,yes,na,Tier R: Không phạm lỗi va chạm khi chắn phá bóng,R,UNKNOWN_R,na
+473,H5,criterion,688,tay người phòng thủ cần trực tiếp chạm vào bóng,steal.py,contact,UNKNOWN_B,yes,na,Tier B: Tay chạm trực tiếp vào bóng cần phát hiện tiếp xúc bóng,B,UNKNOWN_B,na
+474,H5,criterion,688,"Khi bàn tay người phòng thủ gập, đặt lên bên cạnh phía trên của bóng",steal.py,hand_flexion,UNKNOWN_H,yes,na,Tier H: Bàn tay gập đặt phía trên bóng cần khớp bàn tay,H,UNKNOWN_H,na
+475,H5,criterion,688,Vào thời diểm ngăn cản ném rổ,steal.py,shot_timing,UNKNOWN_R,yes,na,Tier R: Thời điểm ngăn cản lúc đối thủ chuẩn bị ném rổ,R,UNKNOWN_R,na
+476,H6,criterion,695,phải tăng tốc độ một cách tối đa và vượt lên trước đối phương,steal.py,acceleration,UNKNOWN_R,yes,na,Tier R: Tăng tốc tối đa vượt trước đối thủ cần nhận diện đối thủ,R,UNKNOWN_R,na
+477,H6,criterion,695,dùng vai và hai tay ngăn cản đối phương,steal.py,shield,UNKNOWN_R,yes,na,Tier R: Dùng vai và 2 tay che chắn ngăn đối thủ tới bóng,R,UNKNOWN_R,na
+478,H6,criterion,695,"Sau khi khống chế bóng, người phòng thủ lập tức chuyển sang dẫn bóng",steal.py,possession,UNKNOWN_B,yes,na,Tier B: Khống chế bóng và chuyển sang dẫn bóng cần bám vết bóng,B,UNKNOWN_B,na
+479,H6,criterion,695,Để không chạm vào người tấn công,steal.py,no_collision,UNKNOWN_R,yes,na,Tier R: Tránh va chạm người tấn công khi cắt bóng,R,UNKNOWN_R,na
+480,B1,criterion,177,"hai chân đứng song song hoặc trước sau, khoảng cách rộng bằng vai",passing.py,stance_width,PROXY,yes,yes,Đo khoảng cách hai chân bằng vai tư thế chuẩn bị bắt bóng,P,PROXY,yes
+481,B1,criterion,177,"gối khuỵu, thân trên quay về hướng bóng đến",passing.py,knees_flexed,PROXY,yes,yes,Đo góc gối khuỵu tư thế chuẩn bị,P,PROXY,yes
+482,B1,criterion,177,hai chân đứng song song hoặc trước sau,passing.py,stance_depth,PROXY,yes,yes,Đo tư thế đứng song song hoặc trước sau,R,UNKNOWN_R,na
+483,B1,criterion,177,thân trên quay về hướng bóng đến,passing.py,face_ball,PROXY,yes,yes,Đo thân trên hướng về phía bóng đến,B,UNKNOWN_B,na
+484,B1,criterion,178,"hai tay mở thành hình túi, các ngón tay mở thả lỏng tự nhiên",passing.py,hand_shape,UNKNOWN_H,yes,na,Tier H: Hai tay mở hình túi/phễu các ngón thả lỏng cần khớp bàn tay,H,UNKNOWN_H,na
+485,B1,criterion,178,2 ngón cái tạo thành hình chữ A,passing.py,hand_shape,UNKNOWN_H,yes,na,Tier H: Hai ngón cái tạo hình chữ A cần khớp ngón tay,H,UNKNOWN_H,na
+486,B1,criterion,178,chủ động đưa ra đón bóng theo hướng bóng đến,passing.py,reach_toward_ball,PROXY,yes,yes,Đo vươn hai tay ra đón bóng,B,UNKNOWN_B,na
+487,B1,criterion,179,Bộ phận tiếp xúc đầu tiên với bóng là các ngón tay,passing.py,hand_shape,UNKNOWN_H,yes,na,Tier H: Ngón tay tiếp xúc đầu tiên với bóng cần cảm biến tiếp xúc,H,UNKNOWN_H,na
+488,B1,criterion,179,nhanh chóng hoãn xung đưa bóng nằm gọn vào 2 lòng bàn tay,passing.py,give_and_pull,PROXY,yes,yes,Đo chuyển động hoãn xung kéo tay lùi lại,B,UNKNOWN_B,na
+489,B1,criterion,179,2 tay hơi gập lại ở khớp khuỷu và kéo về ngực để bảo vệ bóng,passing.py,give_and_pull,PROXY,yes,yes,Đo gập khuỷu tay kéo bóng về ngực,B,UNKNOWN_B,na
+490,B1,error,184,Hình tay bắt bóng không đúng nên không bắt được bóng,passing.py,hand_shape,UNKNOWN_H,yes,na,Tier H: Lỗi sai hình tay bắt bóng cần khớp bàn tay,H,UNKNOWN_H,na
+491,B1,error,186,"Khi bắt bóng, bóng bị bật khỏi tay hoặc bóng bị lọt ra phía sau",passing.py,ball_retention,UNKNOWN_B,yes,na,Tier B: Bóng bật khỏi tay hoặc lọt ra sau cần bám vết bóng,B,UNKNOWN_B,na
+492,B1,error,189,Chủ động đưa tay đón bóng và hoãn xung,passing.py,reach_toward_ball,PROXY,yes,yes,Đo chủ động đưa tay đón bóng và hoãn xung,B,UNKNOWN_B,na
+493,B2,criterion,194,"TTCB đứng chân trước chân sau, khoảng cách rộng bằng vai",passing.py,stance_width,PROXY,yes,yes,Đo khoảng cách hai chân bằng vai tư thế chuẩn bị bắt 1 tay,P,PROXY,yes
+494,B2,criterion,194,"gối khuỵu, thân trên quay về hướng bóng đến",passing.py,knees_flexed,PROXY,yes,yes,Đo gối khuỵu tư thế chuẩn bị,P,PROXY,yes
+495,B2,criterion,194,TTCB đứng chân trước chân sau,passing.py,stance_depth,PROXY,yes,yes,Đo chân trước chân sau theo độ lệch hai cổ chân,R,UNKNOWN_R,na
+496,B2,criterion,194,thân trên quay về hướng bóng đến,passing.py,face_ball,PROXY,yes,yes,Đo thân trên quay về hướng bóng đến,B,UNKNOWN_B,na
+497,B2,criterion,195,chủ động đưa tay ra đón bóng,passing.py,reach_toward_ball,PROXY,yes,yes,Đo chủ động vươn tay ra đón bóng,B,UNKNOWN_B,na
+498,B2,criterion,195,"Bàn tay và ngón tay không giữ căng, hướng về phía bóng tới",passing.py,hand_relaxed,UNKNOWN_H,yes,na,Tier H: Bàn tay ngón tay thả lỏng hướng bóng cần khớp bàn tay,H,UNKNOWN_H,na
+499,B2,criterion,195,đưa tay ra sau xuống thấp dùng lực hoãn xung của cổ tay và các ngón tay giữ bóng lại,passing.py,give_and_pull,PROXY,yes,yes,Đo tay lùi ra sau xuống thấp hoãn xung,B,UNKNOWN_B,na
+500,B2,criterion,195,quay người một chút về phía tay bắt bóng để hỗ trợ cho động tác này,passing.py,support_rotation,PROXY,yes,yes,Đo xoay người nhẹ về bên tay bắt bóng,R,UNKNOWN_R,na
+501,B2,criterion,196,giữ chặt bóng bằng 2 tay để sẵn sàng thực hiện động tác tiếp theo,passing.py,two_hand_secure,UNKNOWN_B,yes,na,Tier B: Giữ bóng bằng 2 tay sau khi bắt 1 tay cần bám vết bóng,B,UNKNOWN_B,na
+502,B2,error,200,"Khi bắt, bóng bị rơi xuống đất hoặc bật khỏi tay",passing.py,ball_drop_on_catch,UNKNOWN_B,yes,na,Tier B: Bóng rơi xuống đất hoặc bật khỏi tay cần bám vết bóng,B,UNKNOWN_B,na
+503,B2,error,202,Khi kéo bóng về thường bị rơi mất bóng ảnh hưởng đến động tác tiếp theo,passing.py,ball_drop_on_pull,UNKNOWN_B,yes,na,Tier B: Rơi bóng khi kéo về cần bám vết bóng,B,UNKNOWN_B,na
+504,B2,error,202,Chủ động đưa tay đón bóng,passing.py,reach_toward_ball,PROXY,yes,yes,Đo vươn tay chủ động đón bóng,B,UNKNOWN_B,na
+505,B2,error,203,Dùng lực hoãn xung kéo bóng về nhanh và chủ động giữ lấy bóng,passing.py,give_and_pull,PROXY,yes,yes,Đo hoãn xung kéo bóng về,B,UNKNOWN_B,na
+506,B2,error,204,kéo bóng tới vị trí trước ngực,passing.py,give_and_pull,PROXY,yes,yes,Đo kéo bóng về vị trí trước ngực,B,UNKNOWN_B,na
+507,A0,criterion,102,trong bóng rổ đi gối hơi co,dribble_move.py,knee_flexion,PROXY,yes,yes,Đo góc gối hơi co khi đi bộ trong bóng rổ,P,PROXY,yes
+508,A0,criterion,102,giúp người tập luôn có khả năng tăng tốc bất ngờ,dribble_move.py,walking,PROXY,yes,yes,Đo nhịp bước đi bộ và khả năng chuyển đổi tốc độ,P,PROXY,yes
+509,A0,criterion,102,đi chỉ để sử dụng khi thay đổi vị trí trong thời gian ngắn,dribble_move.py,gait_contacts,UNKNOWN_R,yes,na,Tier R: Đi bộ thay đổi vị trí ngắn cần dữ liệu tiếp xúc mặt sàn,R,UNKNOWN_R,na
+510,A1,criterion,105,mắt luôn quan sát tình hình trên sân để điều khiển sự di chuyển của mình,dribble_move.py,head_pitch,PROXY,yes,yes,Đo góc ngẩng đầu mắt quan sát sân khi chạy,R,UNKNOWN_R,na
+511,A1,criterion,106,hai chân đặt trên mặt đất bằng nửa trên của bàn chân hoặc cả bàn chân,dribble_move.py,foot_surface,UNKNOWN_R,yes,na,Tier R: Tiếp xúc nửa bàn chân hoặc cả bàn chân cần cảm biến chân,R,UNKNOWN_R,na
+512,A1,criterion,106,người hơi ngả về phía trước,dribble_move.py,trunk_lean,PROXY,yes,yes,Đo góc nghiêng thân người về phía trước khi chạy,R,UNKNOWN_R,na
+513,A1,criterion,106,hai đầu gối khuỵu xuống tự nhiên,dribble_move.py,knee_flexion,PROXY,yes,yes,Đo góc gập gối tự nhiên khi chạy,P,PROXY,yes
+514,A1,criterion,106,hai tay gấp và đánh thả lỏng ở hai bên mình,dribble_move.py,arm_swing,PROXY,yes,yes,Đo biên độ đánh tay thả lỏng hai bên sườn,P,PROXY,yes
+515,A1,criterion,106,Khi chạy hai chân đặt trên mặt đất,dribble_move.py,running,PROXY,yes,yes,Đo chu kỳ bước chạy tự nhiên,P,PROXY,yes
+516,A1,criterion,106,hai đầu gối khuỵu xuống tự nhiên,dribble_move.py,running_knees,PROXY,yes,yes,Đo biên độ chuyển động khớp gối khi chạy,R,UNKNOWN_R,na
+517,A1,error,108,"Vai và tay bị gò bó, không thả lỏng nên chóng mệt mỏi",dribble_move.py,shoulders,PROXY,yes,yes,Đo độ nâng co vai (so vai) biểu hiện vai gò bó,P,PROXY,yes
+518,A1,error,108,"hai tay nắm hờ và thả lỏng cẳng tay, cổ tay",dribble_move.py,relaxed_arm_swing,PROXY,yes,yes,Đo thả lỏng cánh tay qua góc khuỷu và cổ tay,H,UNKNOWN_H,na
+519,A1,error,108,Khi di chuyển không quan sát tình hình trên sân chỉ tập trung vào một vị trí,dribble_move.py,head_pitch,PROXY,yes,yes,Đo góc cúi đầu nhìn xuống đất thay vì quan sát,R,UNKNOWN_R,na
+520,A2,criterion,110,đạp chân của nửa trên hai bàn chân về hướng sau,dribble_move.py,foot_push,UNKNOWN_R,yes,na,Tier R: Đạp chân nửa trên bàn chân cần cảm biến áp lực,,UNKNOWN_R,na
+521,A2,criterion,110,4 - 5 bước đầu tiên cần ngắn song thực hiện với tốc độ nhanh,dribble_move.py,initial_steps,PROXY,yes,yes,Đo độ dài và tần số 4-5 bước đầu tiên,R,UNKNOWN_R,na
+522,A2,criterion,110,"Muốn chạy chậm lại thì chân bước dài, người hơi ngả về phía sau",dribble_move.py,deceleration_lean,PROXY,yes,yes,Đo độ dài bước chân và độ ngả thân ra sau khi giảm tốc,P,PROXY,yes
+523,A2,criterion,110,hai tay khi chạy thả lỏng,dribble_move.py,speed_change,PROXY,yes,yes,Đo chuyển đổi tốc độ chạy,P,PROXY,yes
+524,A2,error,112,Trong di chuyển thay đổi tốc độ không tự nhiên,dribble_move.py,speed_change,PROXY,yes,yes,Đo thay đổi tốc độ đột ngột không nhịp nhàng,P,PROXY,yes
+525,A2,error,114,Độ ngả của thân người không phù hợp với tốc độ chạy,dribble_move.py,deceleration_lean,PROXY,yes,yes,Đo tương quan độ nghiêng thân người và gia tốc chạy,P,PROXY,yes
+526,A3,criterion,118,đầu gối hai chân luôn gấp,dribble_move.py,knee_flexion,PROXY,yes,yes,Đo góc gối luôn gập khi chạy lùi,P,PROXY,yes
+527,A3,criterion,118,thân trên hơi ngả về trước,dribble_move.py,trunk_lean,PROXY,yes,yes,Đo độ ngả thân trên về phía trước khi chạy lùi,R,UNKNOWN_R,na
+528,A3,criterion,118,lưng quay về hướng định di chuyển,dribble_move.py,backward_direction,PROXY,yes,yes,Đo hướng di chuyển lùi ngược với hướng thân,P,PROXY,yes
+529,A3,criterion,118,Khi chạy đầu gối hai chân luôn gấp,dribble_move.py,running,PROXY,yes,yes,Đo chu kỳ bước chạy lùi,P,PROXY,yes
+530,A3,error,120,Trong di chuyển thực hiện động tác này hay bị ngã,dribble_move.py,backward_direction,PROXY,yes,yes,Đo mất thăng bằng ngả sau quá mức dẫn đến ngã,P,PROXY,yes
+531,A3,error,120,Khi chạy không theo dõi được ở phía sau lưng,dribble_move.py,rear_awareness,UNKNOWN_R,yes,na,Tier R: Quan sát phía sau cần nhận diện quay đầu và hướng nhìn,,UNKNOWN_R,na
+532,A4,criterion,122,hai mũi chân luôn hướng về phía di chuyển,dribble_move.py,foot_direction,PROXY,yes,yes,Đo hướng mũi chân trùng với hướng di chuyển,P,PROXY,yes
+533,A4,criterion,122,thân trên và mặt vẫn quay về phía có bóng để quan sát,dribble_move.py,ball_facing,PROXY,yes,yes,Đo góc lệch giữa hướng thân/mặt và hướng di chuyển,,UNKNOWN_R,na
+534,A4,criterion,122,động tác chạy như chạy tự nhiên,dribble_move.py,running,PROXY,yes,yes,Đo chu kỳ bước chạy của chạy nghiêng,P,PROXY,yes
+535,A4,criterion,122,người học thường sử dụng động tác chạy nghiêng,dribble_move.py,side_direction,PROXY,yes,yes,Đo góc di chuyển chếch nghiêng trên sân,P,PROXY,yes
+536,A4,error,123,Khi chạy thường xuyên cả thân và chân về hướng bóng,dribble_move.py,foot_direction,PROXY,yes,yes,Đo lỗi xoay cả chân về hướng bóng thay vì hướng chạy,P,PROXY,yes
+537,A5,criterion,129,sử dụng chân nghịch với hướng muốn di chuyển đạp xuống đất,dribble_move.py,push_off_foot,UNKNOWN_R,yes,na,Tier R: Chân nghịch hướng đạp đất đổi hướng cần cảm biến lực sàn,R,UNKNOWN_R,na
+538,A5,criterion,129,thân người và các bước tiếp theo xoay về hướng đó để di chuyển,dribble_move.py,direction_change,PROXY,yes,yes,Đo góc xoay thân và đổi hướng véc-tơ vận tốc,P,PROXY,yes
+539,A5,error,135,Động tác chuyển hướng không nhịp nhàng,dribble_move.py,turn_rhythm,PROXY,yes,yes,Đo nhịp độ giảm tốc và tăng tốc khi đổi hướng,P,PROXY,yes
+540,A5,error,135,Trước khi đổi hướng phải dấu được ý định,dribble_move.py,concealment,UNKNOWN_R,yes,na,Tier R: Giấu ý định chuyển hướng cần bối cảnh người phòng thủ,,UNKNOWN_R,na
+541,A6,criterion,139,"2 chân khuỵu gối, hạ thấp trọng tâm",dribble_move.py,knee_flexion,PROXY,yes,yes,Đo góc gối khuỵu hạ thấp trọng tâm trước khi bật nhảy,P,PROXY,yes
+542,A6,criterion,139,dùng sức mạnh đạp 2 chân từ gót chuyển lên mũi bàn chân,dribble_move.py,foot_surface,UNKNOWN_R,yes,na,Tier R: Chuyển áp lực từ gót lên mũi bàn chân cần cảm biến chân,,UNKNOWN_R,na
+543,A6,criterion,139,2 tay vung từ dưới đưa ra trước - lên trên để thực hiện tranh bóng,dribble_move.py,arm_swing,PROXY,yes,yes,Đo biên độ vung hai tay từ dưới ra trước lên trên,P,PROXY,yes
+544,A6,criterion,139,"Trong khi nhảy, 2 chân khuỵu gối",dribble_move.py,jump_event,PROXY,yes,yes,Đo pha giậm nhảy bằng cả 2 chân,R,UNKNOWN_R,na
+545,A6,criterion,141,tiếp đất nhẹ nhàng bằng việc gập chân để giảm chấn động,dribble_move.py,landing_flexion,PROXY,yes,yes,Đo góc gập gối khi tiếp đất để hoãn xung,P,PROXY,yes
+546,A7,criterion,141,bước cuối cùng trước khi giậm nhảy cần dài hơn trước đó và đặt gót chân chạm đất,dribble_move.py,last_stride,PROXY,yes,yes,Đo độ dài bước đà cuối cùng dài hơn các bước trước,R,UNKNOWN_R,na
+547,A7,criterion,141,khuỵu gối để hạ thấp trọng tâm,dribble_move.py,knee_flexion,PROXY,yes,yes,Đo góc khuỵu gối chân giậm nhảy,P,PROXY,yes
+548,A7,criterion,141,đạp mạnh chân từ gót lên mũi,dribble_move.py,foot_surface,UNKNOWN_R,yes,na,Tier R: Đạp chân giậm từ gót lên mũi cần cảm biến tiếp xúc,,UNKNOWN_R,na
+549,A7,criterion,141,2 tay vung từ thấp lên cao,dribble_move.py,arm_swing,PROXY,yes,yes,Đo biên độ vung hai tay từ thấp lên cao,P,PROXY,yes
+550,A7,criterion,141,"chân lăng đánh mạnh từ sau ra trước, lên trên để góp phần đẩy cơ thể lên cao",dribble_move.py,swing_leg,PROXY,yes,yes,Đo biên độ đánh chân lăng từ sau ra trước lên trên,P,PROXY,yes
+551,A7,criterion,141,tiếp đất nhẹ nhàng bằng việc gập chân để giảm chấn động,dribble_move.py,landing_flexion,PROXY,yes,yes,Đo góc gập gối hoãn xung khi tiếp đất,P,PROXY,yes
+552,A7,criterion,141,Sau khi bật nhảy lên cao để thực hiện các động tác kỹ thuật,dribble_move.py,jump_event,PROXY,yes,yes,Đo pha bật nhảy 1 chân có đà,R,UNKNOWN_R,na
+553,A8,criterion,145,bước thứ nhất đặt gót chân và xoay ra phía ngoài so với hướng chạy,dribble_move.py,heel_outward,UNKNOWN_R,yes,na,Tier R: Đặt gót và góc xoay ngoài của bàn chân cần cảm biến tiếp xúc,R,UNKNOWN_R,na
+554,A8,criterion,145,trọng tâm hạ thấp,dribble_move.py,knee_flexion,PROXY,yes,yes,Đo góc khuỵu gối hạ thấp trọng tâm ở bước dừng,P,PROXY,yes
+555,A8,criterion,145,Bước thứ hai miết bàn chân xuống đất để giảm tốc độ,dribble_move.py,two_step_stop,PROXY,yes,yes,Đo chuỗi 2 bước giảm tốc để dừng lại,P,PROXY,yes
+556,A8,criterion,145,người xoay chếch theo mũi bàn chân của bước thứ nhất,dribble_move.py,oblique_torso,PROXY,yes,yes,Đo góc xoay thân theo hướng bước 1,R,UNKNOWN_R,na
+557,A8,error,156,Khi dừng hai chân thường di chuyển nên phạm luật chạy bước,dribble_move.py,travelling,UNKNOWN_R,yes,na,Tier R: Trượt chân di chuyển phạm luật chạy bước cần tiếp xúc sàn,,UNKNOWN_R,na
+558,A8,error,156,Không giữ được thăng bằng khi dừng,dribble_move.py,balance,PROXY,yes,yes,Đo dao động trọng tâm mất thăng bằng sau khi dừng,P,PROXY,yes
+559,A8,error,156,"Trọng tâm cơ thể phải hạ thấp, luôn ngả người về phía sau",dribble_move.py,post_stop_sway,PROXY,yes,yes,Đo độ ngả thân người ra sau để hãm quán tính,P,PROXY,yes
+560,A9,criterion,150,"dùng một chân đạp đất để nhảy lên không, thân trên hơi ngả ra sau",dribble_move.py,backward_lean,PROXY,yes,yes,Đo góc ngả thân ra sau khi nhảy dừng,R,UNKNOWN_R,na
+561,A9,criterion,150,Khi rơi xuống hai chân cùng một lúc hoặc lần lượt chạm đất,dribble_move.py,jump_stop,PROXY,yes,yes,Đo pha nhảy và tiếp đất của nhảy dừng,P,PROXY,yes
+562,A9,criterion,150,"Khi chạm đất người hơi ngả về phía sau, 2 chân khuỵu",dribble_move.py,knee_flexion,PROXY,yes,yes,Đo góc gối khuỵu hoãn xung khi rơi xuống,P,PROXY,yes
+563,A9,criterion,150,dùng mép bàn chân miết xuống đất,dribble_move.py,foot_edge_drag,UNKNOWN_R,yes,na,Tier R: Mép bàn chân miết xuống đất cần cảm biến bàn chân,R,UNKNOWN_R,na
+564,A9,error,156,Khi dừng hai chân thường di chuyển nên phạm luật chạy bước,dribble_move.py,travelling,UNKNOWN_R,yes,na,Tier R: Phạm luật chạy bước khi tiếp đất nhảy dừng,,UNKNOWN_R,na
+565,A9,error,156,Không giữ được thăng bằng khi dừng,dribble_move.py,balance,PROXY,yes,yes,Đo thăng bằng trọng tâm sau khi tiếp đất nhảy dừng,P,PROXY,yes
+566,A9,error,156,"Trọng tâm cơ thể phải hạ thấp, luôn ngả người về phía sau",dribble_move.py,post_stop_sway,PROXY,yes,yes,Đo duy trì hạ thấp trọng tâm và ngả sau hãm đà,P,PROXY,yes
+567,A10,criterion,158,Nếu chân di chuyển quay ra trước mũi chân trụ gọi là quay trước,dribble_move.py,pivot,PROXY,yes,yes,Đo góc quay trước mũi chân trụ,P,PROXY,yes
+568,A10,criterion,158,nếu chân di chuyển quay ra sau gót chân trụ thì gọi là quay sau,dribble_move.py,back_pivot,PROXY,yes,yes,Đo góc quay ra sau gót chân trụ,R,UNKNOWN_R,na
+569,A10,criterion,159,"hai gối trùng, trọng tâm thấp, hai chân rộng bằng vai",dribble_move.py,knee_flexion,PROXY,yes,yes,Đo gối trùng hạ thấp trọng tâm chân rộng bằng vai,P,PROXY,yes
+570,A10,criterion,159,Dùng nửa bàn chân trên của bàn chân trụ thực hiện động tác quay,dribble_move.py,forefoot_weight,UNKNOWN_R,yes,na,Tier R: Trọng tâm dồn nửa bàn chân trên trụ cần cảm biến áp lực,R,UNKNOWN_R,na
+571,A10,criterion,159,"đạp mạnh kết hợp với động tác xoay thân trên về trước hoặc sau,  trọng tâm giữ nguyên",dribble_move.py,balance,PROXY,yes,yes,Đo giữ thăng bằng chiều cao trọng tâm khi xoay thân,P,PROXY,yes
+572,A10,criterion,159,chân sau khi đạp đất phải chủ động bước về hướng quay,dribble_move.py,pivot_legality,UNKNOWN_R,yes,na,Tier R: Bước chủ động của chân quay và giữ chân trụ,,UNKNOWN_R,na
+573,A10,error,161,Khi quay thường phạm luật chạy bước do di chuyển bàn chân trụ,dribble_move.py,pivot_foot_drift,PROXY,yes,yes,Đo độ trôi/dịch chuyển của vị trí chân trụ khi quay,P,PROXY,yes
+574,A10,error,161,Quay người không hết và mất thăng bằng,dribble_move.py,balance,PROXY,yes,yes,Đo góc quay chưa hết và mất thăng bằng,P,PROXY,yes
+575,A10,error,161,Khi quay thân người không di chuyển nhấp nhô,dribble_move.py,bobbing,PROXY,yes,yes,Đo dao động nhấp nhô của hông khi quay người,P,PROXY,yes
+576,A10,error,161,Không biết thực hiện động tác quay sau,dribble_move.py,back_pivot,PROXY,yes,yes,Đo khả năng thực hiện kỹ thuật quay sau,R,UNKNOWN_R,na
+577,A1,criterion,106,Khi chạy hai chân đặt trên mặt đất bằng nửa trên của bàn chân hoặc cả bàn chân,dribble_move.py,flight_phase,UNKNOWN_R,yes,na,Tier R: Giai đoạn bay trên không khi chạy cần cảm biến lực bàn chân,,UNKNOWN_R,na
+578,A3,criterion,118,"Khi chạy đầu gối hai chân luôn gấp, thân trên hơi ngả về trước",dribble_move.py,flight_phase,UNKNOWN_R,yes,na,Tier R: Giai đoạn bay trên không khi chạy lùi,,UNKNOWN_R,na
+579,A4,criterion,122,"động tác chạy như chạy tự nhiên, hai mũi chân luôn hướng về phía di chuyển",dribble_move.py,flight_phase,UNKNOWN_R,yes,na,Tier R: Giai đoạn bay trên không của chạy nghiêng,,UNKNOWN_R,na

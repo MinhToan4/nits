@@ -1,0 +1,469 @@
+{
+  "configurations": 144,
+  "selected": {
+    "smooth_seconds": 0.23,
+    "search_seconds": 0.6,
+    "min_excursion": 0.12,
+    "cue_tolerance": 0.2,
+    "boundary_offset": 0.033,
+    "release_window": 0.1
+  },
+  "rows": [
+    {
+      "clip": "plos_s001",
+      "truth": {
+        "T": 63,
+        "L": 76,
+        "Rp": 64
+      },
+      "in_sample": {
+        "T": 63,
+        "L": 76,
+        "Rp": 68,
+        "foot_reason": null,
+        "proxy_reason": "Raised-wrist/body-apex timing proxy; ball and finger separation unobserved"
+      },
+      "loco": {
+        "T": 63,
+        "L": 76,
+        "Rp": 68,
+        "foot_reason": null,
+        "proxy_reason": "Raised-wrist/body-apex timing proxy; ball and finger separation unobserved"
+      },
+      "config": {
+        "smooth_seconds": 0.23,
+        "search_seconds": 0.6,
+        "min_excursion": 0.12,
+        "cue_tolerance": 0.2,
+        "boundary_offset": 0.033,
+        "release_window": 0.1
+      },
+      "training_clips": [
+        "plos_s002",
+        "plos_s003",
+        "plos_s004",
+        "plos_s005",
+        "plos_s006",
+        "plos_s007",
+        "plos_s008",
+        "plos_s009",
+        "clips_E2_bball_youth_shot_05"
+      ]
+    },
+    {
+      "clip": "plos_s002",
+      "truth": {
+        "T": 77,
+        "L": 92,
+        "Rp": 82
+      },
+      "in_sample": {
+        "T": 77,
+        "L": 90,
+        "Rp": 83,
+        "foot_reason": null,
+        "proxy_reason": "Raised-wrist/body-apex timing proxy; ball and finger separation unobserved"
+      },
+      "loco": {
+        "T": 77,
+        "L": 90,
+        "Rp": 83,
+        "foot_reason": null,
+        "proxy_reason": "Raised-wrist/body-apex timing proxy; ball and finger separation unobserved"
+      },
+      "config": {
+        "smooth_seconds": 0.23,
+        "search_seconds": 0.6,
+        "min_excursion": 0.12,
+        "cue_tolerance": 0.2,
+        "boundary_offset": 0.033,
+        "release_window": 0.1
+      },
+      "training_clips": [
+        "plos_s001",
+        "plos_s003",
+        "plos_s004",
+        "plos_s005",
+        "plos_s006",
+        "plos_s007",
+        "plos_s008",
+        "plos_s009",
+        "clips_E2_bball_youth_shot_05"
+      ]
+    },
+    {
+      "clip": "plos_s003",
+      "truth": {
+        "T": 79,
+        "L": 95,
+        "Rp": 87
+      },
+      "in_sample": {
+        "T": 78,
+        "L": 94,
+        "Rp": 84,
+        "foot_reason": null,
+        "proxy_reason": "Raised-wrist/body-apex timing proxy; ball and finger separation unobserved"
+      },
+      "loco": {
+        "T": 78,
+        "L": 94,
+        "Rp": 84,
+        "foot_reason": null,
+        "proxy_reason": "Raised-wrist/body-apex timing proxy; ball and finger separation unobserved"
+      },
+      "config": {
+        "smooth_seconds": 0.23,
+        "search_seconds": 0.6,
+        "min_excursion": 0.12,
+        "cue_tolerance": 0.2,
+        "boundary_offset": 0.033,
+        "release_window": 0.1
+      },
+      "training_clips": [
+        "plos_s001",
+        "plos_s002",
+        "plos_s004",
+        "plos_s005",
+        "plos_s006",
+        "plos_s007",
+        "plos_s008",
+        "plos_s009",
+        "clips_E2_bball_youth_shot_05"
+      ]
+    },
+    {
+      "clip": "plos_s004",
+      "truth": {
+        "T": 44,
+        "L": 61,
+        "Rp": 54
+      },
+      "in_sample": {
+        "T": 43,
+        "L": 57,
+        "Rp": 52,
+        "foot_reason": null,
+        "proxy_reason": "Raised-wrist/body-apex timing proxy; ball and finger separation unobserved"
+      },
+      "loco": {
+        "T": 43,
+        "L": 57,
+        "Rp": 52,
+        "foot_reason": null,
+        "proxy_reason": "Raised-wrist/body-apex timing proxy; ball and finger separation unobserved"
+      },
+      "config": {
+        "smooth_seconds": 0.23,
+        "search_seconds": 0.6,
+        "min_excursion": 0.12,
+        "cue_tolerance": 0.2,
+        "boundary_offset": 0.033,
+        "release_window": 0.1
+      },
+      "training_clips": [
+        "plos_s001",
+        "plos_s002",
+        "plos_s003",
+        "plos_s005",
+        "plos_s006",
+        "plos_s007",
+        "plos_s008",
+        "plos_s009",
+        "clips_E2_bball_youth_shot_05"
+      ]
+    },
+    {
+      "clip": "plos_s005",
+      "truth": {
+        "T": 45,
+        "L": 64,
+        "Rp": 54
+      },
+      "in_sample": {
+        "T": 43,
+        "L": 64,
+        "Rp": 52,
+        "foot_reason": null,
+        "proxy_reason": "Raised-wrist/body-apex timing proxy; ball and finger separation unobserved"
+      },
+      "loco": {
+        "T": 43,
+        "L": 64,
+        "Rp": 52,
+        "foot_reason": null,
+        "proxy_reason": "Raised-wrist/body-apex timing proxy; ball and finger separation unobserved"
+      },
+      "config": {
+        "smooth_seconds": 0.23,
+        "search_seconds": 0.6,
+        "min_excursion": 0.12,
+        "cue_tolerance": 0.2,
+        "boundary_offset": 0.033,
+        "release_window": 0.1
+      },
+      "training_clips": [
+        "plos_s001",
+        "plos_s002",
+        "plos_s003",
+        "plos_s004",
+        "plos_s006",
+        "plos_s007",
+        "plos_s008",
+        "plos_s009",
+        "clips_E2_bball_youth_shot_05"
+      ]
+    },
+    {
+      "clip": "plos_s006",
+      "truth": {
+        "T": 63,
+        "L": 77,
+        "Rp": 68
+      },
+      "in_sample": {
+        "T": 63,
+        "L": 75,
+        "Rp": 68,
+        "foot_reason": null,
+        "proxy_reason": "Raised-wrist/body-apex timing proxy; ball and finger separation unobserved"
+      },
+      "loco": {
+        "T": 63,
+        "L": 75,
+        "Rp": 68,
+        "foot_reason": null,
+        "proxy_reason": "Raised-wrist/body-apex timing proxy; ball and finger separation unobserved"
+      },
+      "config": {
+        "smooth_seconds": 0.23,
+        "search_seconds": 0.6,
+        "min_excursion": 0.12,
+        "cue_tolerance": 0.2,
+        "boundary_offset": 0.033,
+        "release_window": 0.1
+      },
+      "training_clips": [
+        "plos_s001",
+        "plos_s002",
+        "plos_s003",
+        "plos_s004",
+        "plos_s005",
+        "plos_s007",
+        "plos_s008",
+        "plos_s009",
+        "clips_E2_bball_youth_shot_05"
+      ]
+    },
+    {
+      "clip": "plos_s007",
+      "truth": {
+        "T": 66,
+        "L": 82,
+        "Rp": 72
+      },
+      "in_sample": {
+        "T": 65,
+        "L": 79,
+        "Rp": 71,
+        "foot_reason": null,
+        "proxy_reason": "Raised-wrist/body-apex timing proxy; ball and finger separation unobserved"
+      },
+      "loco": {
+        "T": 65,
+        "L": 79,
+        "Rp": 71,
+        "foot_reason": null,
+        "proxy_reason": "Raised-wrist/body-apex timing proxy; ball and finger separation unobserved"
+      },
+      "config": {
+        "smooth_seconds": 0.23,
+        "search_seconds": 0.6,
+        "min_excursion": 0.12,
+        "cue_tolerance": 0.2,
+        "boundary_offset": 0.033,
+        "release_window": 0.1
+      },
+      "training_clips": [
+        "plos_s001",
+        "plos_s002",
+        "plos_s003",
+        "plos_s004",
+        "plos_s005",
+        "plos_s006",
+        "plos_s008",
+        "plos_s009",
+        "clips_E2_bball_youth_shot_05"
+      ]
+    },
+    {
+      "clip": "plos_s008",
+      "truth": {
+        "T": 73,
+        "L": 90,
+        "Rp": 80
+      },
+      "in_sample": {
+        "T": null,
+        "L": null,
+        "Rp": 80,
+        "foot_reason": "Hip/sole velocity boundary disagreement exceeds temporal tolerance",
+        "proxy_reason": "Raised-wrist/body-apex timing proxy; ball and finger separation unobserved"
+      },
+      "loco": {
+        "T": null,
+        "L": null,
+        "Rp": 80,
+        "foot_reason": "Hip/sole velocity boundary disagreement exceeds temporal tolerance",
+        "proxy_reason": "Raised-wrist/body-apex timing proxy; ball and finger separation unobserved"
+      },
+      "config": {
+        "smooth_seconds": 0.23,
+        "search_seconds": 0.6,
+        "min_excursion": 0.12,
+        "cue_tolerance": 0.2,
+        "boundary_offset": 0.033,
+        "release_window": 0.1
+      },
+      "training_clips": [
+        "plos_s001",
+        "plos_s002",
+        "plos_s003",
+        "plos_s004",
+        "plos_s005",
+        "plos_s006",
+        "plos_s007",
+        "plos_s009",
+        "clips_E2_bball_youth_shot_05"
+      ]
+    },
+    {
+      "clip": "plos_s009",
+      "truth": {
+        "T": 88,
+        "L": 103,
+        "Rp": 94
+      },
+      "in_sample": {
+        "T": 88,
+        "L": 101,
+        "Rp": 94,
+        "foot_reason": null,
+        "proxy_reason": "Raised-wrist/body-apex timing proxy; ball and finger separation unobserved"
+      },
+      "loco": {
+        "T": 88,
+        "L": 101,
+        "Rp": 94,
+        "foot_reason": null,
+        "proxy_reason": "Raised-wrist/body-apex timing proxy; ball and finger separation unobserved"
+      },
+      "config": {
+        "smooth_seconds": 0.23,
+        "search_seconds": 0.6,
+        "min_excursion": 0.12,
+        "cue_tolerance": 0.2,
+        "boundary_offset": 0.033,
+        "release_window": 0.1
+      },
+      "training_clips": [
+        "plos_s001",
+        "plos_s002",
+        "plos_s003",
+        "plos_s004",
+        "plos_s005",
+        "plos_s006",
+        "plos_s007",
+        "plos_s008",
+        "clips_E2_bball_youth_shot_05"
+      ]
+    },
+    {
+      "clip": "clips_E2_bball_youth_shot_05",
+      "truth": {
+        "T": 94,
+        "L": 113,
+        "Rp": 110
+      },
+      "in_sample": {
+        "T": null,
+        "L": null,
+        "Rp": null,
+        "foot_reason": "Insufficient confident torso for pixel-to-torso normalization",
+        "proxy_reason": "Insufficient confident torso for pose release proxy"
+      },
+      "loco": {
+        "T": null,
+        "L": null,
+        "Rp": null,
+        "foot_reason": "Insufficient confident torso for pixel-to-torso normalization",
+        "proxy_reason": "Insufficient confident torso for pose release proxy"
+      },
+      "config": {
+        "smooth_seconds": 0.23,
+        "search_seconds": 0.6,
+        "min_excursion": 0.12,
+        "cue_tolerance": 0.2,
+        "boundary_offset": 0.033,
+        "release_window": 0.1
+      },
+      "training_clips": [
+        "plos_s001",
+        "plos_s002",
+        "plos_s003",
+        "plos_s004",
+        "plos_s005",
+        "plos_s006",
+        "plos_s007",
+        "plos_s008",
+        "plos_s009"
+      ]
+    }
+  ],
+  "in_sample": {
+    "T": {
+      "answers": 8,
+      "denominator": 10,
+      "median_abs": 0.5,
+      "max_abs": 2,
+      "gross": 0
+    },
+    "L": {
+      "answers": 8,
+      "denominator": 10,
+      "median_abs": 2.0,
+      "max_abs": 4,
+      "gross": 0
+    },
+    "Rp": {
+      "answers": 9,
+      "denominator": 10,
+      "median_abs": 1.0,
+      "max_abs": 4,
+      "gross": 0
+    }
+  },
+  "loco": {
+    "T": {
+      "answers": 8,
+      "denominator": 10,
+      "median_abs": 0.5,
+      "max_abs": 2,
+      "gross": 0
+    },
+    "L": {
+      "answers": 8,
+      "denominator": 10,
+      "median_abs": 2.0,
+      "max_abs": 4,
+      "gross": 0
+    },
+    "Rp": {
+      "answers": 9,
+      "denominator": 10,
+      "median_abs": 1.0,
+      "max_abs": 4,
+      "gross": 0
+    }
+  }
+}

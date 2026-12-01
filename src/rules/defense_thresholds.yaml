@@ -1,0 +1,33 @@
+# Legacy coverage/coverage_threshold entries are retained for readers only.
+# Active verdict policy: verdict_thresholds.yaml (coverage now means coverage_P).
+confidence: {value: 0.6, unit: score, source: heuristic - needs calibration}
+coverage: {value: 0.6, unit: fraction, source: heuristic - needs calibration}
+valid_fraction: {value: 0.8, unit: fraction, source: heuristic - needs calibration}
+min_duration: {value: 0.6, unit: s, source: heuristic - needs calibration}
+smooth_window: {value: 0.17, unit: s, source: heuristic - needs calibration}
+smooth_order: {value: 2, unit: polynomial_degree, source: heuristic - needs calibration}
+min_torso: {value: 1.0, unit: pixel, source: heuristic - needs calibration}
+min_segment: {value: 0.2, unit: torso, source: heuristic - needs calibration}
+frontal_width: {value: 0.5, unit: torso, source: heuristic - needs calibration}
+profile_width: {value: 0.3, unit: torso, source: heuristic - needs calibration}
+profile_face_offset: {value: 0.15, unit: torso, source: heuristic - needs calibration}
+orientation_consistency: {value: 0.9, unit: fraction, source: heuristic - needs calibration}
+scale_variation: {value: 0.15, unit: fraction_of_median_torso, source: heuristic - needs calibration}
+knee_high: {value: 175.0, unit: degree, source: heuristic - needs calibration}
+knee_medium: {value: 160.0, unit: degree, source: heuristic - needs calibration}
+knee_low: {value: 145.0, unit: degree, source: heuristic - needs calibration}
+balance_margin: {value: 0.4, unit: torso, source: heuristic - needs calibration}
+hand_up: {value: 0.05, unit: torso_above_shoulder, source: heuristic - needs calibration}
+hand_spread: {value: 0.3, unit: torso_lateral_to_shoulder, source: heuristic - needs calibration}
+hand_down: {value: 0.1, unit: torso_below_shoulder, source: heuristic - needs calibration}
+hand_side_height: {value: 0.5, unit: torso_vertical_from_shoulder, source: heuristic - needs calibration}
+bob: {value: 0.25, unit: torso, source: heuristic - needs calibration}
+failure_duration: {value: 0.12, unit: s, source: heuristic - needs calibration}
+motion_speed: {value: 0.15, unit: torso_per_s, source: heuristic - needs calibration}
+step_prominence: {value: 0.12, unit: torso, source: heuristic - needs calibration}
+step_distance: {value: 0.25, unit: s, source: heuristic - needs calibration}
+quantile_low: {value: 0.1, unit: fraction, source: heuristic - needs calibration}
+quantile_high: {value: 0.9, unit: fraction, source: heuristic - needs calibration}
+width_equal_min: {value: 0.85, unit: shoulder_width, source: heuristic - needs calibration}
+width_equal_max: {value: 1.15, unit: shoulder_width, source: heuristic - needs calibration}
+width_wider_min: {value: 1.2, unit: shoulder_width, source: heuristic - needs calibration}

@@ -1,0 +1,5 @@
+﻿# Predeclared experimental grid; only split=train labels are scored.
+subject_radius: {value: [1.0, 1.5, 2.0], unit: torso lengths, source: heuristic - needs calibration}
+far_conf: {value: [0.5, 0.65, 0.8], unit: detector score, source: heuristic - needs calibration}
+support_frames: {value: [2, 3, 4], unit: consecutive frames, source: heuristic - needs calibration}
+runtime_samples: {value: 10, unit: equally spaced cached-present frames per clip, source: heuristic - needs calibration}

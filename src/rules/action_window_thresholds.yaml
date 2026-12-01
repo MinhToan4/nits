@@ -1,0 +1,11 @@
+# Segmentation parameters only; none are textbook technique limits.
+confidence: {value: 0.6, unit: score, source: "heuristic - needs calibration"}
+min_torso: {value: 1.0, unit: pixel, source: "heuristic - needs calibration"}
+min_duration: {value: 0.6, unit: s, source: "heuristic - needs calibration"}
+smooth_window: {value: 0.17, unit: s, source: "heuristic - needs calibration"}
+smooth_order: {value: 2, unit: polynomial_degree, source: "heuristic - needs calibration"}
+search_radius: {value: 0.8, unit: s_each_side, source: "heuristic - needs calibration"}
+min_excursion: {value: 0.18, unit: torso, source: "heuristic - needs calibration"}
+ambiguity_margin: {value: 0.12, unit: torso, source: "heuristic - needs calibration"}
+pre_window: {value: 0.8, unit: s, source: "heuristic - needs calibration"}
+post_window: {value: 0.8, unit: s, source: "heuristic - needs calibration"}

@@ -1,0 +1,29 @@
+# Training choices, not textbook facts. Bundle this file with the Colab script.
+imgsz: {value: 960, unit: px, source: heuristic - needs calibration}
+baseline_imgsz: {value: 1280, unit: px (existing COCO cache protocol), source: heuristic - needs calibration}
+epochs: {value: 100, unit: epochs, source: heuristic - needs calibration}
+batch: {value: 8, unit: images per batch, source: heuristic - needs calibration}
+patience: {value: 25, unit: epochs, source: heuristic - needs calibration}
+workers: {value: 2, unit: workers, source: heuristic - needs calibration}
+seed: {value: 17, unit: RNG seed, source: heuristic - needs calibration}
+mosaic: {value: 1.0, unit: probability, source: heuristic - needs calibration}
+close_mosaic: {value: 10, unit: final epochs, source: heuristic - needs calibration}
+scale: {value: 0.5, unit: scale augmentation magnitude, source: heuristic - needs calibration}
+hsv_h: {value: 0.015, unit: hue augmentation magnitude, source: heuristic - needs calibration}
+hsv_s: {value: 0.5, unit: saturation augmentation magnitude, source: heuristic - needs calibration}
+hsv_v: {value: 0.4, unit: brightness augmentation magnitude, source: heuristic - needs calibration}
+translate: {value: 0.1, unit: image fraction, source: heuristic - needs calibration}
+fliplr: {value: 0.5, unit: probability, source: heuristic - needs calibration}
+degrees: {value: 5.0, unit: degrees augmentation, source: heuristic - needs calibration}
+mixup: {value: 0.0, unit: probability (small ball dilution avoided), source: heuristic - needs calibration}
+eval_conf: {value: 0.10, unit: score (same raw-coverage cutoff as ball tracker), source: heuristic - needs calibration}
+map_conf: {value: 0.001, unit: score for mAP PR sweep, source: heuristic - needs calibration}
+iou: {value: 0.70, unit: NMS IoU, source: heuristic - needs calibration}
+onnx_opset: {value: 17, unit: ONNX opset, source: heuristic - needs calibration}
+base64_max_bytes: {value: 2000000, unit: bytes, source: heuristic - needs calibration}
+base64_line: {value: 4000, unit: characters, source: heuristic - needs calibration}
+pseudo_conf: {value: 0.50, unit: minimum score for EACH detector, source: heuristic - needs calibration}
+pseudo_iou: {value: 0.50, unit: detector box agreement IoU, source: heuristic - needs calibration}
+pseudo_wrist: {value: 0.65, unit: torso lengths, source: heuristic - needs calibration}
+pseudo_stride: {value: 5, unit: frames between saved samples, source: heuristic - needs calibration}
+pseudo_quality: {value: 95, unit: JPEG quality, source: heuristic - needs calibration}

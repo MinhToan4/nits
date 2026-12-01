@@ -1,0 +1,39 @@
+# --- môi trường, bộ nhớ đệm ---
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+passing_pytest_*/
+label_test_run_01/
+# --- bí mật / tài khoản (KHÔNG BAO GIỜ đẩy) ---
+COLAB_KHOA_BI_MAT.md
+tools/acct_ultra/
+tools/colabenv/
+tools/make_secret_md.py
+tools/colab_restore_token.py
+*token*.json
+# --- dữ liệu, mô hình nặng, giấy phép riêng ---
+data/*
+!data/ball_labels.json
+!data/ball_labels2.json
+!data/event_labels.json
+external/
+models/ball/*.onnx
+*.onnx
+*.pt
+*.task
+*.zip
+*.npz
+*.log
+*.mp4
+*.ogv
+*.webm
+# giáo trình bản quyền
+*.doc
+*.docx
+docs/source_text/
+# kết quả chạy tạm của tác tử
+agent_prompts/*_out.txt
+agent_prompts/*.json
+tools/events2_artifacts/
+tools/_c_chk*.py

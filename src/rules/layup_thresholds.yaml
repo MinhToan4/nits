@@ -1,0 +1,46 @@
+# Legacy coverage/coverage_threshold entries are retained for readers only.
+# Active verdict policy: verdict_thresholds.yaml (coverage now means coverage_P).
+# Numeric tolerances are operational choices, not textbook measurements.
+confidence: {value: 0.6, unit: score, source: "heuristic - needs calibration"}
+coverage_threshold: {value: 0.6, unit: fraction, source: "heuristic - needs calibration"}
+min_duration: {value: 0.6, unit: s, source: "heuristic - needs calibration"}
+min_torso: {value: 1.0, unit: pixel, source: "heuristic - needs calibration"}
+arm_margin: {value: 0.12, unit: torso, source: "heuristic - needs calibration"}
+valid_fraction: {value: 0.8, unit: fraction, source: "heuristic - needs calibration"}
+event_window: {value: 0.8, unit: s, source: "heuristic - needs calibration"}
+hook_window: {value: 0.5, unit: s, source: "heuristic - needs calibration"}
+jump_height: {value: 0.18, unit: torso, source: "heuristic - needs calibration"}
+apex_lag: {value: 0.17, unit: s, source: "heuristic - needs calibration"}
+min_flight: {value: 0.2, unit: s, source: "heuristic - needs calibration"}
+max_lean: {value: 35.0, unit: degree, source: "heuristic - needs calibration"}
+knee_parallel: {value: 0.25, unit: torso, source: "heuristic - needs calibration"}
+step_ratio: {value: 1.1, unit: ratio, source: "heuristic - needs calibration"}
+low_margin: {value: 0.12, unit: torso, source: "heuristic - needs calibration"}
+landing_lag: {value: 0.1, unit: s, source: "heuristic - needs calibration"}
+release_angle: {value: 145.0, unit: degree, source: "heuristic - needs calibration"}
+ear_distance: {value: 0.65, unit: torso, source: "heuristic - needs calibration"}
+support_distance: {value: 0.6, unit: torso, source: "heuristic - needs calibration"}
+max_steps: {value: 2, unit: contacts, source: "heuristic - needs calibration"}
+airborne_contacts: {value: 0, unit: contacts, source: "textbook: 'bật lên trên không hai tay bắt bóng' (line 510)"}
+opposite_foot: {value: 1, unit: boolean, source: "textbook: 'chân khác bên với tay ném rổ bước lên một bước' (line 586)"}
+pivot_lag: {value: 0, unit: s, source: "textbook: 'Phải rời bóng trước khi chân trụ rời khỏi mặt đất' (line 622)"}
+
+smooth_window: {value: 0.17, unit: s, source: "heuristic - needs calibration"}
+smooth_order: {value: 2, unit: polynomial_degree, source: "heuristic - needs calibration"}
+
+min_thigh: {value: 0.35, unit: torso, source: "heuristic - needs calibration"}
+profile_width: {value: 0.5, unit: torso, source: "heuristic - needs calibration"}
+hook_knee: {value: 160.0, unit: degree, source: "heuristic - needs calibration"}
+lower_window: {value: 0.3, unit: s, source: "heuristic - needs calibration"}
+lower_displacement: {value: 0.04, unit: torso, source: "heuristic - needs calibration"}
+lower_lag: {value: 0.17, unit: s, source: "heuristic - needs calibration"}
+
+elbow_height: {value: 0.2, unit: torso_below_shoulder, source: "heuristic - needs calibration"}
+
+# Pose-only observations: operational tolerances, not textbook numbers.
+thigh_visible_fraction: {value: 0.65, unit: projected_length_ratio, source: "heuristic - needs calibration"}
+landing_height: {value: 0.12, unit: torso, source: "heuristic - needs calibration"}
+landing_pose_window: {value: 0.17, unit: s, source: "heuristic - needs calibration"}
+ankle_plateau_window: {value: 0.17, unit: s, source: "heuristic - needs calibration"}
+ankle_plateau_min: {value: 0.1, unit: s, source: "heuristic - needs calibration"}
+ankle_order_margin: {value: 0.1, unit: s, source: "heuristic - needs calibration"}

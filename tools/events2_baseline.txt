@@ -1,0 +1,19 @@
+﻿clip                               | label R,T,L        | takeoff err | landing err | release: nearest ball cand | unique | pose proxy
+plos_s001                          | 64,63,76               |         -27 |         +20 |                         +1 |    -   |   -  
+plos_s002                          | 82,77,92               |          -3 |          +0 |                         +1 |    -   |   -  
+plos_s003                          | 87,79,95               |         -   |         -   |                        -   |    -   |   -  
+plos_s004                          | 54,44,61               |         -   |         -   |                        -   |    -   |   -  
+plos_s005                          | 54,45,64               |          -2 |          +0 |                        -   |    -   |   -  
+plos_s006                          | 68,63,77               |         -   |         -   |                        -   |    -   |   -  
+plos_s007                          | 72,66,82               |         -   |         -   |                         +0 |     +0 |   -  
+plos_s008                          | 80,73,90               |         -   |         -   |                        -   |    -   |   -  
+plos_s009                          | 94,88,103              |         -   |         -   |                        -   |    -   |   -  
+clips_E2_bball_youth_shot_05       | 110,94,113             |         -   |         -   |                        -   |    -   |   -  
+clips_E2_marianna_tolo_freethrow   | 52,None,None           |         -   |         -   |                        -   |    -   |   -  
+
+SUMMARY (errors in frames, pred - label; 30 fps so 3 frames = 0.1 s)
+  takeoff (jump clips only)            answers  3/10  median |err|  3.0  within +-2:  1  within +-5:  2  bias -3.0
+  landing (jump clips only)            answers  3/10  median |err|  0.0  within +-2:  2  within +-5:  2  bias +0.0
+  release: nearest ball candidate      answers  3/11  median |err|  1.0  within +-2:  3  within +-5:  3  bias +1.0
+  release: unique ball-based answer    answers  1/11  median |err|  0.0  within +-2:  1  within +-5:  1  bias +0.0
+  release: pose-only proxy             answers  0/11

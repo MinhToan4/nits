@@ -1,0 +1,3163 @@
+﻿{
+  "clips_D1_bball_youth_dribble_01.ogv.npz": {
+    "action": "D1",
+    "verdict": "KHONG_DU_DU_LIEU",
+    "errors": [],
+    "checks": {
+      "torso": {
+        "status": "unknown",
+        "reason": "Insufficient shoulders/hips",
+        "textbook_lines": [],
+        "tier": "P",
+        "core": false
+      },
+      "dribble_path": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          375,
+          376,
+          377,
+          383,
+          386,
+          389,
+          390,
+          391
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "knee_flexion": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          375,
+          376,
+          377,
+          383,
+          386,
+          389,
+          390,
+          391
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "head_pitch": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          390
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "free_arm": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          391
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "elbow_pivot": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          376
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "trunk_lean": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          375
+        ],
+        "tier": "P",
+        "core": true
+      }
+    },
+    "coverage": 0.0
+  },
+  "clips_D1_mart570_dribble_crossover.mp4.npz": {
+    "action": "D1",
+    "verdict": "KHONG_DU_DU_LIEU",
+    "errors": [],
+    "checks": {
+      "ball_position": {
+        "status": "unknown",
+        "reason": "No ball track: D1d front/central ball position and true bounce height unknown",
+        "textbook_lines": [
+          377,
+          389
+        ],
+        "tier": "B",
+        "core": false
+      },
+      "wrist_stiffness": {
+        "status": "unknown",
+        "reason": "COCO-17 lacks hand orientation/fingers: D1a stiff wrist is unobservable",
+        "textbook_lines": [
+          375,
+          376,
+          383
+        ],
+        "tier": "H",
+        "core": false
+      },
+      "ball_control": {
+        "status": "unknown",
+        "reason": "No ball track: D1b loss of control and actual hand transfer unknown",
+        "textbook_lines": [
+          386
+        ],
+        "tier": "B",
+        "core": false
+      },
+      "dribble_path": {
+        "status": "unknown",
+        "reason": "No supported up/down wrist cycle; not proof of absent dribbling",
+        "textbook_lines": [
+          375,
+          376,
+          377,
+          383,
+          386,
+          389,
+          390,
+          391
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "knee_flexion": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          375,
+          376,
+          377,
+          383,
+          386,
+          389,
+          390,
+          391
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "head_pitch": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          390
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "free_arm": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          391
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "elbow_pivot": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          376
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "trunk_lean": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          375
+        ],
+        "tier": "P",
+        "core": true
+      }
+    },
+    "coverage": 0.0
+  },
+  "clips_D1_mart570_dribble_high.mp4.npz": {
+    "action": "D1",
+    "verdict": "KHONG_DU_DU_LIEU",
+    "errors": [],
+    "checks": {
+      "torso": {
+        "status": "unknown",
+        "reason": "Insufficient shoulders/hips",
+        "textbook_lines": [],
+        "tier": "P",
+        "core": false
+      },
+      "dribble_path": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          375,
+          376,
+          377,
+          383,
+          386,
+          389,
+          390,
+          391
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "knee_flexion": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          375,
+          376,
+          377,
+          383,
+          386,
+          389,
+          390,
+          391
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "head_pitch": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          390
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "free_arm": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          391
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "elbow_pivot": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          376
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "trunk_lean": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          375
+        ],
+        "tier": "P",
+        "core": true
+      }
+    },
+    "coverage": 0.0
+  },
+  "clips_D1_mart570_dribble_low_left.mp4.npz": {
+    "action": "D1",
+    "verdict": "KHONG_DU_DU_LIEU",
+    "errors": [],
+    "checks": {
+      "torso": {
+        "status": "unknown",
+        "reason": "Insufficient shoulders/hips",
+        "textbook_lines": [],
+        "tier": "P",
+        "core": false
+      },
+      "dribble_path": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          375,
+          376,
+          377,
+          383,
+          386,
+          389,
+          390,
+          391
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "knee_flexion": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          375,
+          376,
+          377,
+          383,
+          386,
+          389,
+          390,
+          391
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "head_pitch": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          390
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "free_arm": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          391
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "elbow_pivot": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          376
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "trunk_lean": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          375
+        ],
+        "tier": "P",
+        "core": true
+      }
+    },
+    "coverage": 0.0
+  },
+  "clips_D1_mart570_dribble_low_right.mp4.npz": {
+    "action": "D1",
+    "verdict": "KHONG_DU_DU_LIEU",
+    "errors": [],
+    "checks": {
+      "torso": {
+        "status": "unknown",
+        "reason": "Insufficient shoulders/hips",
+        "textbook_lines": [],
+        "tier": "P",
+        "core": false
+      },
+      "dribble_path": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          375,
+          376,
+          377,
+          383,
+          386,
+          389,
+          390,
+          391
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "knee_flexion": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          375,
+          376,
+          377,
+          383,
+          386,
+          389,
+          390,
+          391
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "head_pitch": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          390
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "free_arm": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          391
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "elbow_pivot": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          376
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "trunk_lean": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          375
+        ],
+        "tier": "P",
+        "core": true
+      }
+    },
+    "coverage": 0.0
+  },
+  "clips_D1_mart570_dribble_protect.mp4.npz": {
+    "action": "D1",
+    "verdict": "KHONG_DU_DU_LIEU",
+    "errors": [],
+    "checks": {
+      "torso": {
+        "status": "unknown",
+        "reason": "Insufficient shoulders/hips",
+        "textbook_lines": [],
+        "tier": "P",
+        "core": false
+      },
+      "dribble_path": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          375,
+          376,
+          377,
+          383,
+          386,
+          389,
+          390,
+          391
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "knee_flexion": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          375,
+          376,
+          377,
+          383,
+          386,
+          389,
+          390,
+          391
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "head_pitch": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          390
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "free_arm": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          391
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "elbow_pivot": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          376
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "trunk_lean": {
+        "status": "unknown",
+        "reason": "Required supported pose or independent action event unavailable",
+        "textbook_lines": [
+          375
+        ],
+        "tier": "P",
+        "core": true
+      }
+    },
+    "coverage": 0.0
+  },
+  "clips_E2_bball_youth_shot_05.ogv.npz": {
+    "action": "E2",
+    "verdict": "KHONG_DU_DU_LIEU",
+    "errors": [],
+    "checks": {
+      "elbow_height": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+        "textbook_lines": [
+          454,
+          465
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "prep_elbows": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+        "textbook_lines": [
+          453
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "stance_width": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+        "textbook_lines": [
+          453
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "release_extension": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+        "textbook_lines": [
+          455
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "stance": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+        "textbook_lines": [
+          453,
+          462
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "kinetic_chain": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+        "textbook_lines": [
+          455,
+          476,
+          477
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "early_forearm": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+        "textbook_lines": [
+          467
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "ball_set": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+        "textbook_lines": [
+          453,
+          454
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "wrist_flexion_ball": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+        "textbook_lines": [
+          455,
+          471
+        ],
+        "tier": "H",
+        "core": true
+      },
+      "ball_release": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+        "textbook_lines": [
+          455,
+          465,
+          468
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "weight_transfer": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+        "textbook_lines": [
+          453,
+          455
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "gaze": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+        "textbook_lines": [
+          453
+        ],
+        "tier": "H",
+        "core": true
+      },
+      "ball_lift": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+        "textbook_lines": [
+          453,
+          454
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "torso": {
+        "status": "unknown",
+        "reason": "Insufficient shoulder/hip support",
+        "textbook_lines": [],
+        "tier": "P",
+        "core": false
+      }
+    },
+    "coverage": 0.0
+  },
+  "clips_E2_marianna_tolo_freethrow.ogv.npz": {
+    "action": "E2",
+    "verdict": "KHONG_DU_DU_LIEU",
+    "errors": [],
+    "checks": {
+      "elbow_height": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+        "textbook_lines": [
+          454,
+          465
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "prep_elbows": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+        "textbook_lines": [
+          453
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "stance_width": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+        "textbook_lines": [
+          453
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "release_extension": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+        "textbook_lines": [
+          455
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "stance": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+        "textbook_lines": [
+          453,
+          462
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "kinetic_chain": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+        "textbook_lines": [
+          455,
+          476,
+          477
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "early_forearm": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+        "textbook_lines": [
+          467
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "ball_set": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+        "textbook_lines": [
+          453,
+          454
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "wrist_flexion_ball": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+        "textbook_lines": [
+          455,
+          471
+        ],
+        "tier": "H",
+        "core": true
+      },
+      "ball_release": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+        "textbook_lines": [
+          455,
+          465,
+          468
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "weight_transfer": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+        "textbook_lines": [
+          453,
+          455
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "gaze": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+        "textbook_lines": [
+          453
+        ],
+        "tier": "H",
+        "core": true
+      },
+      "ball_lift": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Insufficient shoulder/hip support",
+        "textbook_lines": [
+          453,
+          454
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "torso": {
+        "status": "unknown",
+        "reason": "Insufficient shoulder/hip support",
+        "textbook_lines": [],
+        "tier": "P",
+        "core": false
+      }
+    },
+    "coverage": 0.0
+  },
+  "clips_E2_plos_pone_s001_set_shot.ogv.npz": {
+    "action": "E2",
+    "verdict": "KHONG_DU_DU_LIEU",
+    "errors": [],
+    "checks": {
+      "elbow_height": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+        "textbook_lines": [
+          454,
+          465
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "prep_elbows": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+        "textbook_lines": [
+          453
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "stance_width": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+        "textbook_lines": [
+          453
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "release_extension": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+        "textbook_lines": [
+          455
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "stance": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+        "textbook_lines": [
+          453,
+          462
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "kinetic_chain": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+        "textbook_lines": [
+          455,
+          476,
+          477
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "early_forearm": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+        "textbook_lines": [
+          467
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "ball_set": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+        "textbook_lines": [
+          453,
+          454
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "wrist_flexion_ball": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+        "textbook_lines": [
+          455,
+          471
+        ],
+        "tier": "H",
+        "core": true
+      },
+      "ball_release": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+        "textbook_lines": [
+          455,
+          465,
+          468
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "weight_transfer": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+        "textbook_lines": [
+          453,
+          455
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "gaze": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+        "textbook_lines": [
+          453
+        ],
+        "tier": "H",
+        "core": true
+      },
+      "ball_lift": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+        "textbook_lines": [
+          453,
+          454
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "shooting_arm": {
+        "status": "unknown",
+        "reason": "Highest wrists are ambiguous or not observed",
+        "textbook_lines": [],
+        "tier": "P",
+        "core": false
+      }
+    },
+    "coverage": 0.0
+  },
+  "clips_E3_plos_pone_s009_jump_shot.ogv.npz": {
+    "action": "E3",
+    "verdict": "DUNG",
+    "errors": [],
+    "checks": {
+      "prep_knees": {
+        "status": "unknown",
+        "reason": "Knee flexion in depth unobservable in frontal/oblique view or missing legs",
+        "textbook_lines": [
+          487
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "stance_width": {
+        "status": "pass",
+        "value": 0.0556358685720697,
+        "textbook_lines": [
+          487
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "arm_raise": {
+        "status": "pass",
+        "value": 1.2055569369851904,
+        "textbook_lines": [
+          488
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "kinetic_chain": {
+        "status": "unknown",
+        "reason": "Textbook E3 specifies simultaneous jump/arm motion, not rigid knee-hip-elbow peak ordering; force/ball timing unavailable",
+        "textbook_lines": [
+          488,
+          499
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "apex_timing": {
+        "status": "unknown",
+        "reason": "No ball track: true release relative to apex unknown; E3a is late only (496), never early",
+        "textbook_lines": [
+          488,
+          493,
+          496
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "drift": {
+        "status": "unknown",
+        "reason": "No calibrated facing/basket axis: image-x drift cannot distinguish forward lunge, lateral travel or permitted fadeaway (503)",
+        "textbook_lines": [
+          494,
+          503
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "ball_set": {
+        "status": "unknown",
+        "reason": "Ball centre/hand contact absent: chest/waist-to-head path, grip and 5cm forehead distance cannot be measured",
+        "textbook_lines": [
+          487,
+          488
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "wrist_flexion_ball": {
+        "status": "unknown",
+        "reason": "COCO-17 has no hand/finger orientation: wrist flexion and finger roll unobserved",
+        "textbook_lines": [
+          488
+        ],
+        "tier": "H",
+        "core": true
+      },
+      "ball_release": {
+        "status": "unknown",
+        "reason": "No ball track: true release, trajectory, spin and secure hold unobserved",
+        "textbook_lines": [
+          488,
+          496
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "foot_push": {
+        "status": "unknown",
+        "reason": "No foot-contact/force events: simultaneous two-foot takeoff and force unknown",
+        "textbook_lines": [
+          488
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "guide_hand": {
+        "status": "unknown",
+        "reason": "No ball-hand contact: guide-hand departure relative to extension unknown",
+        "textbook_lines": [
+          488
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "preparation_speed": {
+        "status": "unknown",
+        "reason": "No defender, fake or readiness context: cannot assign a preparation time limit",
+        "textbook_lines": [
+          492,
+          504
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "balance": {
+        "status": "unknown",
+        "reason": "2D pose cannot establish dynamic balance in flight without depth/force context",
+        "textbook_lines": [
+          493
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "takeoff_both": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          488
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "ball_lift": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: No identifiable supported preparation/event for this check",
+        "textbook_lines": [
+          487,
+          488
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "jump_apex": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          488,
+          493
+        ],
+        "tier": "P",
+        "core": false
+      }
+    },
+    "coverage": 0.5
+  },
+  "clips_E4_plos_pone_s003_layup_1leg.ogv.npz": {
+    "action": "E4",
+    "verdict": "KHONG_DU_DU_LIEU",
+    "errors": [],
+    "checks": {
+      "shooting_hand": {
+        "status": "unknown",
+        "reason": "Shooting hand ambiguous or both wrists not observed near candidate peak",
+        "tier": "P",
+        "textbook_lines": [],
+        "core": false
+      },
+      "last_dribble": {
+        "status": "unknown",
+        "reason": "Ball speed/force unavailable; pose cannot establish strong last dribble",
+        "tier": "B",
+        "textbook_lines": [
+          510
+        ],
+        "core": false
+      },
+      "ball_path": {
+        "status": "unknown",
+        "reason": "Waist-to-shoulder ball path needs ball tracking; wrist path is not the ball",
+        "tier": "B",
+        "textbook_lines": [
+          511
+        ],
+        "core": true
+      },
+      "catch_security": {
+        "status": "unknown",
+        "reason": "Ball retention after gather requires ball observations",
+        "tier": "B",
+        "textbook_lines": [
+          527
+        ],
+        "core": false
+      },
+      "finger_roll": {
+        "status": "unknown",
+        "reason": "COCO-17 lacks palm/finger rotation, spin and release fingers",
+        "tier": "H",
+        "textbook_lines": [
+          513
+        ],
+        "core": false
+      },
+      "step_count": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          510,
+          515
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "catch_support": {
+        "status": "unknown",
+        "reason": "Ball-hand contact and secure support require ball tracking; wrist separation is insufficient",
+        "tier": "B",
+        "textbook_lines": [
+          529
+        ],
+        "core": true
+      },
+      "hang_time": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          522
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "landing": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          513
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "gather_airborne": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          510
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "step_length": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          510
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "step_low": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          510
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "takeoff_foot": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          511
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "knee_drive": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          511
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "apex_timing": {
+        "status": "unknown",
+        "reason": "Supported rise/fall around hip apex and distinct release proxy required",
+        "tier": "R",
+        "textbook_lines": [
+          512,
+          524
+        ],
+        "core": true
+      },
+      "lean": {
+        "status": "unknown",
+        "reason": "True release, supported profile torso and calibrated approach_direction required",
+        "tier": "R",
+        "textbook_lines": [
+          522,
+          524
+        ],
+        "core": true
+      },
+      "thigh_lowering": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          513
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "elbow_raise": {
+        "status": "unknown",
+        "reason": "True release, known shooting hand and visible elbow/shoulder required",
+        "tier": "R",
+        "textbook_lines": [
+          512
+        ],
+        "core": true
+      },
+      "arm_raise": {
+        "status": "unknown",
+        "reason": "Supported rise/fall hip apex and visible arm required",
+        "tier": "P",
+        "textbook_lines": [
+          512
+        ],
+        "core": true
+      },
+      "foot_surface": {
+        "status": "unknown",
+        "reason": "COCO-17 lacks heel/toe contact and pressure",
+        "tier": "R",
+        "textbook_lines": [
+          510,
+          513
+        ],
+        "core": false
+      }
+    },
+    "coverage": 0.0
+  },
+  "clips_E4_plos_pone_s006_layup_2leg.ogv.npz": {
+    "action": "E4",
+    "verdict": "KHONG_DU_DU_LIEU",
+    "errors": [],
+    "checks": {
+      "last_dribble": {
+        "status": "unknown",
+        "reason": "Ball speed/force unavailable; pose cannot establish strong last dribble",
+        "tier": "B",
+        "textbook_lines": [
+          510
+        ],
+        "core": false
+      },
+      "ball_path": {
+        "status": "unknown",
+        "reason": "Waist-to-shoulder ball path needs ball tracking; wrist path is not the ball",
+        "tier": "B",
+        "textbook_lines": [
+          511
+        ],
+        "core": true
+      },
+      "catch_security": {
+        "status": "unknown",
+        "reason": "Ball retention after gather requires ball observations",
+        "tier": "B",
+        "textbook_lines": [
+          527
+        ],
+        "core": false
+      },
+      "finger_roll": {
+        "status": "unknown",
+        "reason": "COCO-17 lacks palm/finger rotation, spin and release fingers",
+        "tier": "H",
+        "textbook_lines": [
+          513
+        ],
+        "core": false
+      },
+      "step_count": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          510,
+          515
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "catch_support": {
+        "status": "unknown",
+        "reason": "Ball-hand contact and secure support require ball tracking; wrist separation is insufficient",
+        "tier": "B",
+        "textbook_lines": [
+          529
+        ],
+        "core": true
+      },
+      "hang_time": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          522
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "knee_drive": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          511
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "arm_raise": {
+        "status": "pass",
+        "value": -0.4272965623484235,
+        "tier": "P",
+        "textbook_lines": [
+          512
+        ],
+        "core": true
+      },
+      "landing": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          513
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "takeoff_foot": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          511
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "gather_airborne": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          510
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "step_length": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          510
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "step_low": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          510
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "apex_timing": {
+        "status": "unknown",
+        "reason": "Supported rise/fall around hip apex and distinct release proxy required",
+        "tier": "R",
+        "textbook_lines": [
+          512,
+          524
+        ],
+        "core": true
+      },
+      "lean": {
+        "status": "unknown",
+        "reason": "True release, supported profile torso and calibrated approach_direction required",
+        "tier": "R",
+        "textbook_lines": [
+          522,
+          524
+        ],
+        "core": true
+      },
+      "thigh_lowering": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          513
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "elbow_raise": {
+        "status": "unknown",
+        "reason": "True release, known shooting hand and visible elbow/shoulder required",
+        "tier": "R",
+        "textbook_lines": [
+          512
+        ],
+        "core": true
+      },
+      "foot_surface": {
+        "status": "unknown",
+        "reason": "COCO-17 lacks heel/toe contact and pressure",
+        "tier": "R",
+        "textbook_lines": [
+          510,
+          513
+        ],
+        "core": false
+      }
+    },
+    "coverage": 0.16666666666666666
+  },
+  "clips_E4_plos_pone_s008_layup_run.ogv.npz": {
+    "action": "E4",
+    "verdict": "KHONG_DU_DU_LIEU",
+    "errors": [],
+    "checks": {
+      "last_dribble": {
+        "status": "unknown",
+        "reason": "Ball speed/force unavailable; pose cannot establish strong last dribble",
+        "tier": "B",
+        "textbook_lines": [
+          510
+        ],
+        "core": false
+      },
+      "ball_path": {
+        "status": "unknown",
+        "reason": "Waist-to-shoulder ball path needs ball tracking; wrist path is not the ball",
+        "tier": "B",
+        "textbook_lines": [
+          511
+        ],
+        "core": true
+      },
+      "catch_security": {
+        "status": "unknown",
+        "reason": "Ball retention after gather requires ball observations",
+        "tier": "B",
+        "textbook_lines": [
+          527
+        ],
+        "core": false
+      },
+      "finger_roll": {
+        "status": "unknown",
+        "reason": "COCO-17 lacks palm/finger rotation, spin and release fingers",
+        "tier": "H",
+        "textbook_lines": [
+          513
+        ],
+        "core": false
+      },
+      "step_count": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          510,
+          515
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "catch_support": {
+        "status": "unknown",
+        "reason": "Ball-hand contact and secure support require ball tracking; wrist separation is insufficient",
+        "tier": "B",
+        "textbook_lines": [
+          529
+        ],
+        "core": true
+      },
+      "hang_time": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          522
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "knee_drive": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          511
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "arm_raise": {
+        "status": "pass",
+        "value": -0.6413825304716207,
+        "tier": "P",
+        "textbook_lines": [
+          512
+        ],
+        "core": true
+      },
+      "takeoff_foot": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          511
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "landing": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          513
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "gather_airborne": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          510
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "step_length": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          510
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "step_low": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          510
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "apex_timing": {
+        "status": "unknown",
+        "reason": "Supported rise/fall around hip apex and distinct release proxy required",
+        "tier": "R",
+        "textbook_lines": [
+          512,
+          524
+        ],
+        "core": true
+      },
+      "lean": {
+        "status": "unknown",
+        "reason": "True release, supported profile torso and calibrated approach_direction required",
+        "tier": "R",
+        "textbook_lines": [
+          522,
+          524
+        ],
+        "core": true
+      },
+      "thigh_lowering": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          513
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "elbow_raise": {
+        "status": "unknown",
+        "reason": "True release, known shooting hand and visible elbow/shoulder required",
+        "tier": "R",
+        "textbook_lines": [
+          512
+        ],
+        "core": true
+      },
+      "foot_surface": {
+        "status": "unknown",
+        "reason": "COCO-17 lacks heel/toe contact and pressure",
+        "tier": "R",
+        "textbook_lines": [
+          510,
+          513
+        ],
+        "core": false
+      }
+    },
+    "coverage": 0.16666666666666666
+  },
+  "clips_G3_bball_youth_defense_footwork_06.ogv.npz": {
+    "action": "G3",
+    "verdict": "KHONG_DU_DU_LIEU",
+    "errors": [],
+    "checks": {
+      "step_sequence": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          647,
+          654,
+          656
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "feet_crossing": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          646,
+          647
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "foot_lift": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          658
+        ],
+        "tier": "P",
+        "core": false
+      },
+      "knee": {
+        "status": "unknown",
+        "reason": "Insufficient confident shoulders/hips or degenerate torso",
+        "tier": "P",
+        "core": true,
+        "textbook_lines": [
+          644,
+          646
+        ]
+      },
+      "width": {
+        "status": "unknown",
+        "reason": "Insufficient confident shoulders/hips or degenerate torso",
+        "tier": "P",
+        "core": true,
+        "textbook_lines": [
+          639,
+          646
+        ]
+      },
+      "balance": {
+        "status": "unknown",
+        "reason": "Insufficient confident shoulders/hips or degenerate torso",
+        "tier": "P",
+        "core": true,
+        "textbook_lines": [
+          643,
+          658
+        ]
+      },
+      "hands": {
+        "status": "unknown",
+        "reason": "Insufficient confident shoulders/hips or degenerate torso",
+        "tier": "P",
+        "core": true,
+        "textbook_lines": [
+          661
+        ]
+      },
+      "foot_alignment": {
+        "status": "unknown",
+        "reason": "Insufficient confident shoulders/hips or degenerate torso",
+        "tier": "P",
+        "core": true,
+        "textbook_lines": [
+          646
+        ]
+      },
+      "bob": {
+        "status": "unknown",
+        "reason": "Insufficient confident shoulders/hips or degenerate torso",
+        "tier": "P",
+        "core": true,
+        "textbook_lines": [
+          658
+        ]
+      }
+    },
+    "coverage": 0.0
+  },
+  "plos_s001.ogv.npz": {
+    "action": "E2",
+    "verdict": "KHONG_DU_DU_LIEU",
+    "errors": [],
+    "checks": {
+      "elbow_height": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+        "textbook_lines": [
+          454,
+          465
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "prep_elbows": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+        "textbook_lines": [
+          453
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "stance_width": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+        "textbook_lines": [
+          453
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "release_extension": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+        "textbook_lines": [
+          455
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "stance": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+        "textbook_lines": [
+          453,
+          462
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "kinetic_chain": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+        "textbook_lines": [
+          455,
+          476,
+          477
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "early_forearm": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+        "textbook_lines": [
+          467
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "ball_set": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+        "textbook_lines": [
+          453,
+          454
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "wrist_flexion_ball": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+        "textbook_lines": [
+          455,
+          471
+        ],
+        "tier": "H",
+        "core": true
+      },
+      "ball_release": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+        "textbook_lines": [
+          455,
+          465,
+          468
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "weight_transfer": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+        "textbook_lines": [
+          453,
+          455
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "gaze": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+        "textbook_lines": [
+          453
+        ],
+        "tier": "H",
+        "core": true
+      },
+      "ball_lift": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Highest wrists are ambiguous or not observed",
+        "textbook_lines": [
+          453,
+          454
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "shooting_arm": {
+        "status": "unknown",
+        "reason": "Highest wrists are ambiguous or not observed",
+        "textbook_lines": [],
+        "tier": "P",
+        "core": false
+      }
+    },
+    "coverage": 0.0
+  },
+  "plos_s002.ogv.npz": {
+    "action": "E9",
+    "verdict": "SAI",
+    "errors": [
+      {
+        "code": "E9a",
+        "name_vi": "Last support foot must oppose shooting hand (E6: supplied approach side)",
+        "frame": 77,
+        "value": 1.0,
+        "threshold": {
+          "value": 0,
+          "unit": "boolean mismatch",
+          "source": "heuristic - needs calibration"
+        },
+        "evidence": {
+          "rule": "takeoff_foot",
+          "detail": "Last support foot must oppose shooting hand (E6: supplied approach side)",
+          "event_proxy": true,
+          "textbook_lines": [
+            586
+          ],
+          "tier": "P"
+        },
+        "textbook_lines": [
+          586
+        ]
+      }
+    ],
+    "checks": {
+      "defender": {
+        "status": "unknown",
+        "reason": "E9b requires defender and basket positions",
+        "tier": "R",
+        "textbook_lines": [
+          590
+        ],
+        "core": false
+      },
+      "palm_wrist": {
+        "status": "unknown",
+        "reason": "Palm toward basket is not observable",
+        "tier": "H",
+        "textbook_lines": [
+          586
+        ],
+        "core": false
+      },
+      "takeoff_foot": {
+        "status": "fail",
+        "value": 1.0,
+        "frame": 77,
+        "threshold": {
+          "value": 0,
+          "unit": "boolean mismatch",
+          "source": "heuristic - needs calibration"
+        },
+        "detail": "Last support foot must oppose shooting hand (E6: supplied approach side)",
+        "textbook_lines": [
+          586
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "knee_drive": {
+        "status": "unknown",
+        "reason": "Reliable contact-defined takeoff, release, shooting hand and supported hip/knee required",
+        "tier": "R",
+        "textbook_lines": [
+          586
+        ],
+        "core": true
+      },
+      "hook_arm": {
+        "status": "unknown",
+        "reason": "Distinct shooting hand/release and supported wrist/ear path required",
+        "tier": "R",
+        "textbook_lines": [
+          586,
+          591
+        ],
+        "core": true
+      },
+      "apex_timing": {
+        "status": "unknown",
+        "reason": "Supported rise/fall around hip apex and distinct release proxy required",
+        "tier": "R",
+        "textbook_lines": [
+          586
+        ],
+        "core": true
+      },
+      "thigh_lowering": {
+        "status": "unknown",
+        "reason": "Supported contact/phase/context required",
+        "textbook_lines": [
+          590
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "basket_orientation": {
+        "status": "unknown",
+        "reason": "Basket position and gaze unavailable",
+        "tier": "R",
+        "textbook_lines": [
+          586
+        ],
+        "core": false
+      }
+    },
+    "coverage": 0.5
+  },
+  "plos_s003.ogv.npz": {
+    "action": "E4",
+    "verdict": "KHONG_DU_DU_LIEU",
+    "errors": [],
+    "checks": {
+      "shooting_hand": {
+        "status": "unknown",
+        "reason": "Shooting hand ambiguous or both wrists not observed near candidate peak",
+        "tier": "P",
+        "textbook_lines": [],
+        "core": false
+      },
+      "last_dribble": {
+        "status": "unknown",
+        "reason": "Ball speed/force unavailable; pose cannot establish strong last dribble",
+        "tier": "B",
+        "textbook_lines": [
+          510
+        ],
+        "core": false
+      },
+      "ball_path": {
+        "status": "unknown",
+        "reason": "Waist-to-shoulder ball path needs ball tracking; wrist path is not the ball",
+        "tier": "B",
+        "textbook_lines": [
+          511
+        ],
+        "core": true
+      },
+      "catch_security": {
+        "status": "unknown",
+        "reason": "Ball retention after gather requires ball observations",
+        "tier": "B",
+        "textbook_lines": [
+          527
+        ],
+        "core": false
+      },
+      "finger_roll": {
+        "status": "unknown",
+        "reason": "COCO-17 lacks palm/finger rotation, spin and release fingers",
+        "tier": "H",
+        "textbook_lines": [
+          513
+        ],
+        "core": false
+      },
+      "step_count": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          510,
+          515
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "catch_support": {
+        "status": "unknown",
+        "reason": "Ball-hand contact and secure support require ball tracking; wrist separation is insufficient",
+        "tier": "B",
+        "textbook_lines": [
+          529
+        ],
+        "core": true
+      },
+      "hang_time": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          522
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "landing": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          513
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "gather_airborne": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          510
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "step_length": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          510
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "step_low": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          510
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "takeoff_foot": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          511
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "knee_drive": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          511
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "apex_timing": {
+        "status": "unknown",
+        "reason": "Supported rise/fall around hip apex and distinct release proxy required",
+        "tier": "R",
+        "textbook_lines": [
+          512,
+          524
+        ],
+        "core": true
+      },
+      "lean": {
+        "status": "unknown",
+        "reason": "True release, supported profile torso and calibrated approach_direction required",
+        "tier": "R",
+        "textbook_lines": [
+          522,
+          524
+        ],
+        "core": true
+      },
+      "thigh_lowering": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          513
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "elbow_raise": {
+        "status": "unknown",
+        "reason": "True release, known shooting hand and visible elbow/shoulder required",
+        "tier": "R",
+        "textbook_lines": [
+          512
+        ],
+        "core": true
+      },
+      "arm_raise": {
+        "status": "unknown",
+        "reason": "Supported rise/fall hip apex and visible arm required",
+        "tier": "P",
+        "textbook_lines": [
+          512
+        ],
+        "core": true
+      },
+      "foot_surface": {
+        "status": "unknown",
+        "reason": "COCO-17 lacks heel/toe contact and pressure",
+        "tier": "R",
+        "textbook_lines": [
+          510,
+          513
+        ],
+        "core": false
+      }
+    },
+    "coverage": 0.0
+  },
+  "plos_s004.ogv.npz": {
+    "action": "E3",
+    "verdict": "KHONG_DU_DU_LIEU",
+    "errors": [],
+    "checks": {
+      "prep_knees": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Missing joints or long occlusion around candidate release",
+        "textbook_lines": [
+          487
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "stance_width": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Missing joints or long occlusion around candidate release",
+        "textbook_lines": [
+          487
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "arm_raise": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Missing joints or long occlusion around candidate release",
+        "textbook_lines": [
+          488
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "kinetic_chain": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Missing joints or long occlusion around candidate release",
+        "textbook_lines": [
+          488,
+          499
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "apex_timing": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Missing joints or long occlusion around candidate release",
+        "textbook_lines": [
+          488,
+          493,
+          496
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "drift": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Missing joints or long occlusion around candidate release",
+        "textbook_lines": [
+          494,
+          503
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "ball_set": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Missing joints or long occlusion around candidate release",
+        "textbook_lines": [
+          487,
+          488
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "wrist_flexion_ball": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Missing joints or long occlusion around candidate release",
+        "textbook_lines": [
+          488
+        ],
+        "tier": "H",
+        "core": true
+      },
+      "ball_release": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Missing joints or long occlusion around candidate release",
+        "textbook_lines": [
+          488,
+          496
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "foot_push": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Missing joints or long occlusion around candidate release",
+        "textbook_lines": [
+          488
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "guide_hand": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Missing joints or long occlusion around candidate release",
+        "textbook_lines": [
+          488
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "preparation_speed": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Missing joints or long occlusion around candidate release",
+        "textbook_lines": [
+          492,
+          504
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "balance": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Missing joints or long occlusion around candidate release",
+        "textbook_lines": [
+          493
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "takeoff_both": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          488
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "ball_lift": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Missing joints or long occlusion around candidate release",
+        "textbook_lines": [
+          487,
+          488
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "shot_window": {
+        "status": "unknown",
+        "reason": "Missing joints or long occlusion around candidate release",
+        "textbook_lines": [],
+        "tier": "P",
+        "core": false
+      },
+      "jump_apex": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          488,
+          493
+        ],
+        "tier": "P",
+        "core": false
+      }
+    },
+    "coverage": 0.0
+  },
+  "plos_s005.ogv.npz": {
+    "action": "E3",
+    "verdict": "KHONG_DU_DU_LIEU",
+    "errors": [],
+    "checks": {
+      "prep_knees": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Missing joints or long occlusion around candidate release",
+        "textbook_lines": [
+          487
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "stance_width": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Missing joints or long occlusion around candidate release",
+        "textbook_lines": [
+          487
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "arm_raise": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Missing joints or long occlusion around candidate release",
+        "textbook_lines": [
+          488
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "kinetic_chain": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Missing joints or long occlusion around candidate release",
+        "textbook_lines": [
+          488,
+          499
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "apex_timing": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Missing joints or long occlusion around candidate release",
+        "textbook_lines": [
+          488,
+          493,
+          496
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "drift": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Missing joints or long occlusion around candidate release",
+        "textbook_lines": [
+          494,
+          503
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "ball_set": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Missing joints or long occlusion around candidate release",
+        "textbook_lines": [
+          487,
+          488
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "wrist_flexion_ball": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Missing joints or long occlusion around candidate release",
+        "textbook_lines": [
+          488
+        ],
+        "tier": "H",
+        "core": true
+      },
+      "ball_release": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Missing joints or long occlusion around candidate release",
+        "textbook_lines": [
+          488,
+          496
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "foot_push": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Missing joints or long occlusion around candidate release",
+        "textbook_lines": [
+          488
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "guide_hand": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Missing joints or long occlusion around candidate release",
+        "textbook_lines": [
+          488
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "preparation_speed": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Missing joints or long occlusion around candidate release",
+        "textbook_lines": [
+          492,
+          504
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "balance": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Missing joints or long occlusion around candidate release",
+        "textbook_lines": [
+          493
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "takeoff_both": {
+        "status": "pass",
+        "value": 0.0,
+        "frame": 46,
+        "threshold": {
+          "value": 0.08,
+          "unit": "s",
+          "source": "heuristic - needs calibration"
+        },
+        "detail": "Two-foot takeoff departure-time gap (not ground force)",
+        "textbook_lines": [
+          488
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "ball_lift": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: Missing joints or long occlusion around candidate release",
+        "textbook_lines": [
+          487,
+          488
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "shot_window": {
+        "status": "unknown",
+        "reason": "Missing joints or long occlusion around candidate release",
+        "textbook_lines": [],
+        "tier": "P",
+        "core": false
+      },
+      "jump_apex": {
+        "status": "pass",
+        "value": 0.5338666666666667,
+        "frame": 53,
+        "threshold": {
+          "value": 0.08,
+          "unit": "s",
+          "source": "heuristic - needs calibration"
+        },
+        "detail": "Observed bilateral flight with supported interior hip apex; ball release unknown",
+        "textbook_lines": [
+          488,
+          493
+        ],
+        "tier": "P",
+        "core": false
+      }
+    },
+    "coverage": 0.25
+  },
+  "plos_s006.ogv.npz": {
+    "action": "E4",
+    "verdict": "KHONG_DU_DU_LIEU",
+    "errors": [],
+    "checks": {
+      "last_dribble": {
+        "status": "unknown",
+        "reason": "Ball speed/force unavailable; pose cannot establish strong last dribble",
+        "tier": "B",
+        "textbook_lines": [
+          510
+        ],
+        "core": false
+      },
+      "ball_path": {
+        "status": "unknown",
+        "reason": "Waist-to-shoulder ball path needs ball tracking; wrist path is not the ball",
+        "tier": "B",
+        "textbook_lines": [
+          511
+        ],
+        "core": true
+      },
+      "catch_security": {
+        "status": "unknown",
+        "reason": "Ball retention after gather requires ball observations",
+        "tier": "B",
+        "textbook_lines": [
+          527
+        ],
+        "core": false
+      },
+      "finger_roll": {
+        "status": "unknown",
+        "reason": "COCO-17 lacks palm/finger rotation, spin and release fingers",
+        "tier": "H",
+        "textbook_lines": [
+          513
+        ],
+        "core": false
+      },
+      "step_count": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          510,
+          515
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "catch_support": {
+        "status": "unknown",
+        "reason": "Ball-hand contact and secure support require ball tracking; wrist separation is insufficient",
+        "tier": "B",
+        "textbook_lines": [
+          529
+        ],
+        "core": true
+      },
+      "hang_time": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          522
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "knee_drive": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          511
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "arm_raise": {
+        "status": "pass",
+        "value": -0.4272965623484235,
+        "tier": "P",
+        "textbook_lines": [
+          512
+        ],
+        "core": true
+      },
+      "landing": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          513
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "takeoff_foot": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          511
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "gather_airborne": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          510
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "step_length": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          510
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "step_low": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          510
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "apex_timing": {
+        "status": "unknown",
+        "reason": "Supported rise/fall around hip apex and distinct release proxy required",
+        "tier": "R",
+        "textbook_lines": [
+          512,
+          524
+        ],
+        "core": true
+      },
+      "lean": {
+        "status": "unknown",
+        "reason": "True release, supported profile torso and calibrated approach_direction required",
+        "tier": "R",
+        "textbook_lines": [
+          522,
+          524
+        ],
+        "core": true
+      },
+      "thigh_lowering": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          513
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "elbow_raise": {
+        "status": "unknown",
+        "reason": "True release, known shooting hand and visible elbow/shoulder required",
+        "tier": "R",
+        "textbook_lines": [
+          512
+        ],
+        "core": true
+      },
+      "foot_surface": {
+        "status": "unknown",
+        "reason": "COCO-17 lacks heel/toe contact and pressure",
+        "tier": "R",
+        "textbook_lines": [
+          510,
+          513
+        ],
+        "core": false
+      }
+    },
+    "coverage": 0.16666666666666666
+  },
+  "plos_s007.ogv.npz": {
+    "action": "E9",
+    "verdict": "KHONG_DU_DU_LIEU",
+    "errors": [],
+    "checks": {
+      "defender": {
+        "status": "unknown",
+        "reason": "E9b requires defender and basket positions",
+        "tier": "R",
+        "textbook_lines": [
+          590
+        ],
+        "core": false
+      },
+      "palm_wrist": {
+        "status": "unknown",
+        "reason": "Palm toward basket is not observable",
+        "tier": "H",
+        "textbook_lines": [
+          586
+        ],
+        "core": false
+      },
+      "takeoff_foot": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          586
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "knee_drive": {
+        "status": "unknown",
+        "reason": "Reliable contact-defined takeoff, release, shooting hand and supported hip/knee required",
+        "tier": "R",
+        "textbook_lines": [
+          586
+        ],
+        "core": true
+      },
+      "hook_arm": {
+        "status": "unknown",
+        "reason": "Distinct shooting hand/release and supported wrist/ear path required",
+        "tier": "R",
+        "textbook_lines": [
+          586,
+          591
+        ],
+        "core": true
+      },
+      "apex_timing": {
+        "status": "unknown",
+        "reason": "Supported rise/fall around hip apex and distinct release proxy required",
+        "tier": "R",
+        "textbook_lines": [
+          586
+        ],
+        "core": true
+      },
+      "thigh_lowering": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          590
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "basket_orientation": {
+        "status": "unknown",
+        "reason": "Basket position and gaze unavailable",
+        "tier": "R",
+        "textbook_lines": [
+          586
+        ],
+        "core": false
+      }
+    },
+    "coverage": 0.0
+  },
+  "plos_s008.ogv.npz": {
+    "action": "E4",
+    "verdict": "KHONG_DU_DU_LIEU",
+    "errors": [],
+    "checks": {
+      "last_dribble": {
+        "status": "unknown",
+        "reason": "Ball speed/force unavailable; pose cannot establish strong last dribble",
+        "tier": "B",
+        "textbook_lines": [
+          510
+        ],
+        "core": false
+      },
+      "ball_path": {
+        "status": "unknown",
+        "reason": "Waist-to-shoulder ball path needs ball tracking; wrist path is not the ball",
+        "tier": "B",
+        "textbook_lines": [
+          511
+        ],
+        "core": true
+      },
+      "catch_security": {
+        "status": "unknown",
+        "reason": "Ball retention after gather requires ball observations",
+        "tier": "B",
+        "textbook_lines": [
+          527
+        ],
+        "core": false
+      },
+      "finger_roll": {
+        "status": "unknown",
+        "reason": "COCO-17 lacks palm/finger rotation, spin and release fingers",
+        "tier": "H",
+        "textbook_lines": [
+          513
+        ],
+        "core": false
+      },
+      "step_count": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          510,
+          515
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "catch_support": {
+        "status": "unknown",
+        "reason": "Ball-hand contact and secure support require ball tracking; wrist separation is insufficient",
+        "tier": "B",
+        "textbook_lines": [
+          529
+        ],
+        "core": true
+      },
+      "hang_time": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          522
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "knee_drive": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          511
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "arm_raise": {
+        "status": "pass",
+        "value": -0.6413825304716207,
+        "tier": "P",
+        "textbook_lines": [
+          512
+        ],
+        "core": true
+      },
+      "takeoff_foot": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          511
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "landing": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          513
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "gather_airborne": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          510
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "step_length": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          510
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "step_low": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          510
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "apex_timing": {
+        "status": "unknown",
+        "reason": "Supported rise/fall around hip apex and distinct release proxy required",
+        "tier": "R",
+        "textbook_lines": [
+          512,
+          524
+        ],
+        "core": true
+      },
+      "lean": {
+        "status": "unknown",
+        "reason": "True release, supported profile torso and calibrated approach_direction required",
+        "tier": "R",
+        "textbook_lines": [
+          522,
+          524
+        ],
+        "core": true
+      },
+      "thigh_lowering": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          513
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "elbow_raise": {
+        "status": "unknown",
+        "reason": "True release, known shooting hand and visible elbow/shoulder required",
+        "tier": "R",
+        "textbook_lines": [
+          512
+        ],
+        "core": true
+      },
+      "foot_surface": {
+        "status": "unknown",
+        "reason": "COCO-17 lacks heel/toe contact and pressure",
+        "tier": "R",
+        "textbook_lines": [
+          510,
+          513
+        ],
+        "core": false
+      }
+    },
+    "coverage": 0.16666666666666666
+  },
+  "plos_s009.ogv.npz": {
+    "action": "E3",
+    "verdict": "DUNG",
+    "errors": [],
+    "checks": {
+      "prep_knees": {
+        "status": "unknown",
+        "reason": "Knee flexion in depth unobservable in frontal/oblique view or missing legs",
+        "textbook_lines": [
+          487
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "stance_width": {
+        "status": "pass",
+        "value": 0.0556358685720697,
+        "textbook_lines": [
+          487
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "arm_raise": {
+        "status": "pass",
+        "value": 1.2055569369851904,
+        "textbook_lines": [
+          488
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "kinetic_chain": {
+        "status": "unknown",
+        "reason": "Textbook E3 specifies simultaneous jump/arm motion, not rigid knee-hip-elbow peak ordering; force/ball timing unavailable",
+        "textbook_lines": [
+          488,
+          499
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "apex_timing": {
+        "status": "unknown",
+        "reason": "No ball track: true release relative to apex unknown; E3a is late only (496), never early",
+        "textbook_lines": [
+          488,
+          493,
+          496
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "drift": {
+        "status": "unknown",
+        "reason": "No calibrated facing/basket axis: image-x drift cannot distinguish forward lunge, lateral travel or permitted fadeaway (503)",
+        "textbook_lines": [
+          494,
+          503
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "ball_set": {
+        "status": "unknown",
+        "reason": "Ball centre/hand contact absent: chest/waist-to-head path, grip and 5cm forehead distance cannot be measured",
+        "textbook_lines": [
+          487,
+          488
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "wrist_flexion_ball": {
+        "status": "unknown",
+        "reason": "COCO-17 has no hand/finger orientation: wrist flexion and finger roll unobserved",
+        "textbook_lines": [
+          488
+        ],
+        "tier": "H",
+        "core": true
+      },
+      "ball_release": {
+        "status": "unknown",
+        "reason": "No ball track: true release, trajectory, spin and secure hold unobserved",
+        "textbook_lines": [
+          488,
+          496
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "foot_push": {
+        "status": "unknown",
+        "reason": "No foot-contact/force events: simultaneous two-foot takeoff and force unknown",
+        "textbook_lines": [
+          488
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "guide_hand": {
+        "status": "unknown",
+        "reason": "No ball-hand contact: guide-hand departure relative to extension unknown",
+        "textbook_lines": [
+          488
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "preparation_speed": {
+        "status": "unknown",
+        "reason": "No defender, fake or readiness context: cannot assign a preparation time limit",
+        "textbook_lines": [
+          492,
+          504
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "balance": {
+        "status": "unknown",
+        "reason": "2D pose cannot establish dynamic balance in flight without depth/force context",
+        "textbook_lines": [
+          493
+        ],
+        "tier": "R",
+        "core": true
+      },
+      "takeoff_both": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          488
+        ],
+        "tier": "P",
+        "core": true
+      },
+      "ball_lift": {
+        "status": "unknown",
+        "reason": "Prerequisite unavailable: No identifiable supported preparation/event for this check",
+        "textbook_lines": [
+          487,
+          488
+        ],
+        "tier": "B",
+        "core": true
+      },
+      "jump_apex": {
+        "status": "unknown",
+        "reason": "Floor-line lower envelope unstable: camera motion, depth motion or poor feet fit",
+        "textbook_lines": [
+          488,
+          493
+        ],
+        "tier": "P",
+        "core": false
+      }
+    },
+    "coverage": 0.5
+  }
+}

@@ -1,0 +1,3 @@
+gross_error: {value: 8, unit: frames at approximately 30 fps (user evaluation contract), source: heuristic - needs calibration}
+target_median: {value: 3, unit: frames (user evaluation contract), source: heuristic - needs calibration}
+target_answers: {value: 8, unit: unique labelled jump clips (user evaluation contract), source: heuristic - needs calibration}

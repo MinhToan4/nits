@@ -1,0 +1,88 @@
+confidence:
+  value: 0.6
+  unit: score
+  source: heuristic - needs calibration
+valid_fraction:
+  value: 0.8
+  unit: fraction
+  source: heuristic - needs calibration
+min_duration:
+  value: 0.6
+  unit: s
+  source: heuristic - needs calibration
+max_gap:
+  value: 0.1
+  unit: s
+  source: heuristic - needs calibration
+smooth_window:
+  value: 0.17
+  unit: s
+  source: heuristic - needs calibration
+smooth_order:
+  value: 2
+  unit: polynomial_degree
+  source: heuristic - needs calibration
+min_torso:
+  value: 1.0
+  unit: pixel
+  source: heuristic - needs calibration
+min_segment:
+  value: 0.18
+  unit: torso
+  source: heuristic - needs calibration
+event_window:
+  value: 0.8
+  unit: s
+  source: heuristic - needs calibration
+follow_window:
+  value: 0.13
+  unit: s
+  source: heuristic - needs calibration
+chest_offset:
+  value: 0.3
+  unit: torso_below_shoulders
+  source: heuristic - needs calibration
+prep_distance:
+  value: 0.55
+  unit: torso
+  source: heuristic - needs calibration
+prep_elbow_offset:
+  value: 0.4
+  unit: torso
+  source: heuristic - needs calibration
+frontal_width:
+  value: 0.45
+  unit: torso
+  source: heuristic - needs calibration
+profile_width:
+  value: 0.4
+  unit: torso
+  source: heuristic - needs calibration
+release_angle:
+  value: 145.0
+  unit: degree
+  source: heuristic - needs calibration
+stance_equal_ratio:
+  value: 1.0
+  unit: ankle_to_shoulder_width_ratio
+  source: heuristic - needs calibration
+stance_width_tolerance:
+  value: 0.65
+  unit: ratio_deviation
+  source: heuristic - needs calibration
+prep_knee_max:
+  value: 170.0
+  unit: degree
+  source: heuristic - needs calibration
+arm_ascent_min:
+  value: 0.15
+  unit: torso
+  source: heuristic - needs calibration
+body_angle_min:
+  value: 150.0
+  unit: degree
+  source: heuristic - needs calibration
+event_excursion_min:
+  value: 0.3
+  unit: torso
+  source: heuristic - needs calibration

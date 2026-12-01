@@ -1,0 +1,80 @@
+confidence:
+  value: 0.6
+  unit: score
+  source: heuristic - needs calibration
+min_frames:
+  value: 5
+  unit: frames
+  source: heuristic - needs calibration
+min_duration:
+  value: 0.8
+  unit: s
+  source: heuristic - needs calibration
+min_torso:
+  value: 1.0
+  unit: pixel
+  source: heuristic - needs calibration
+min_segment:
+  value: 0.3
+  unit: torso
+  source: heuristic - needs calibration
+segment_ratio:
+  value: 1.5
+  unit: ratio
+  source: heuristic - needs calibration
+smooth_min_frames:
+  value: 3
+  unit: frames
+  source: heuristic - needs calibration
+smooth_polyorder:
+  value: 2
+  unit: polynomial_degree
+  source: heuristic - needs calibration
+smooth_window:
+  value: 0.13
+  unit: s
+  source: heuristic - needs calibration
+hold_window:
+  value: 0.15
+  unit: s
+  source: heuristic - needs calibration
+motion:
+  value: 0.15
+  unit: torso
+  source: heuristic - needs calibration
+arm_margin:
+  value: 0.12
+  unit: torso
+  source: heuristic - needs calibration
+extension:
+  value: 145.0
+  unit: degree
+  source: heuristic - needs calibration
+frontal_width:
+  value: 0.45
+  unit: torso
+  source: heuristic - needs calibration
+stance_min:
+  value: 0.75
+  unit: shoulder_width
+  source: heuristic - needs calibration
+stance_max:
+  value: 1.25
+  unit: shoulder_width
+  source: heuristic - needs calibration
+wide_stance_min:
+  value: 1.3
+  unit: shoulder_width
+  source: heuristic - needs calibration
+knee_max:
+  value: 165.0
+  unit: degree
+  source: heuristic - needs calibration
+elbow_tuck_max:
+  value: 0.35
+  unit: torso
+  source: heuristic - needs calibration
+profile_width:
+  value: 0.4
+  unit: torso
+  source: heuristic - needs calibration

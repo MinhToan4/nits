@@ -1,0 +1,5 @@
+# Shared decision policy; these are not textbook or accuracy estimates.
+min_evaluable_P: {value: 2, unit: checks, source: "heuristic - needs calibration"}
+coverage_P_threshold: {value: 0.5, unit: fraction, source: "heuristic - needs calibration"}
+evidence_medium: {value: 0.6, unit: fraction, source: "heuristic - needs calibration"}
+evidence_high: {value: 0.85, unit: fraction, source: "heuristic - needs calibration"}

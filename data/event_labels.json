@@ -1,0 +1,99 @@
+[
+ {
+  "clip": "plos_s001",
+  "src": "data/open/plos/s001.ogv",
+  "fps": 29.97002997002997,
+  "n_frames": 116,
+  "release": 64,
+  "takeoff": 63,
+  "landing": 76
+ },
+ {
+  "clip": "plos_s002",
+  "src": "data/open/plos/s002.ogv",
+  "fps": 29.97002997002997,
+  "n_frames": 120,
+  "release": 82,
+  "takeoff": 77,
+  "landing": 92
+ },
+ {
+  "clip": "plos_s003",
+  "src": "data/open/plos/s003.ogv",
+  "fps": 29.97002997002997,
+  "n_frames": 116,
+  "release": 87,
+  "takeoff": 79,
+  "landing": 95
+ },
+ {
+  "clip": "plos_s004",
+  "src": "data/open/plos/s004.ogv",
+  "fps": 29.97002997002997,
+  "n_frames": 80,
+  "release": 54,
+  "takeoff": 44,
+  "landing": 61
+ },
+ {
+  "clip": "plos_s005",
+  "src": "data/open/plos/s005.ogv",
+  "fps": 29.97002997002997,
+  "n_frames": 76,
+  "release": 54,
+  "takeoff": 45,
+  "landing": 64
+ },
+ {
+  "clip": "plos_s006",
+  "src": "data/open/plos/s006.ogv",
+  "fps": 29.97002997002997,
+  "n_frames": 100,
+  "release": 68,
+  "takeoff": 63,
+  "landing": 77
+ },
+ {
+  "clip": "plos_s007",
+  "src": "data/open/plos/s007.ogv",
+  "fps": 29.97002997002997,
+  "n_frames": 101,
+  "release": 72,
+  "takeoff": 66,
+  "landing": 82
+ },
+ {
+  "clip": "plos_s008",
+  "src": "data/open/plos/s008.ogv",
+  "fps": 29.97002997002997,
+  "n_frames": 106,
+  "release": 80,
+  "takeoff": 73,
+  "landing": 90
+ },
+ {
+  "clip": "plos_s009",
+  "src": "data/open/plos/s009.ogv",
+  "fps": 29.97002997002997,
+  "n_frames": 133,
+  "release": 94,
+  "takeoff": 88,
+  "landing": 103
+ },
+ {
+  "clip": "clips_E2_bball_youth_shot_05",
+  "src": "data/open/clips/E2/bball_youth_shot_05.ogv",
+  "fps": 30.106,
+  "n_frames": 210,
+  "release": 110,
+  "takeoff": 94,
+  "landing": 113
+ },
+ {
+  "clip": "clips_E2_marianna_tolo_freethrow",
+  "src": "data/open/clips/E2/marianna_tolo_freethrow.ogv",
+  "fps": 29.97002997002997,
+  "n_frames": 134,
+  "release": 52
+ }
+]

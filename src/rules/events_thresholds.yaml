@@ -1,0 +1,43 @@
+confidence: {value: 0.3, unit: score, source: heuristic - needs calibration}
+valid_fraction: {value: 0.6, unit: fraction, source: heuristic - needs calibration}
+min_torso: {value: 1.0, unit: px, source: heuristic - needs calibration}
+smooth_seconds: {value: 0.1, unit: s, source: heuristic - needs calibration}
+smooth_order: {value: 2, unit: polynomial degree, source: heuristic - needs calibration}
+min_duration: {value: 0.3, unit: s, source: heuristic - needs calibration}
+floor_quantile: {value: 0.9, unit: fraction, source: heuristic - needs calibration}
+floor_bins: {value: 8, unit: bins, source: heuristic - needs calibration}
+floor_slope: {value: 0.5, unit: px/px, source: heuristic - needs calibration}
+floor_noise: {value: 0.15, unit: torso, source: heuristic - needs calibration}
+contact_height: {value: 0.12, unit: torso, source: heuristic - needs calibration}
+contact_speed: {value: 1.2, unit: torso/s, source: heuristic - needs calibration}
+air_height: {value: 0.18, unit: torso, source: heuristic - needs calibration}
+contact_duration: {value: 0.06, unit: s, source: heuristic - needs calibration}
+flight_duration: {value: 0.08, unit: s, source: heuristic - needs calibration}
+boundary_window: {value: 0.3, unit: s, source: heuristic - needs calibration}
+simultaneous: {value: 0.08, unit: s, source: heuristic - needs calibration}
+shake_acceleration: {value: 0.08, unit: torso/frame squared, source: heuristic - needs calibration}
+shake_agreement: {value: 0.8, unit: fraction, source: heuristic - needs calibration}
+shake_fraction: {value: 0.1, unit: fraction of transitions, source: heuristic - needs calibration}
+apex_excursion: {value: 0.12, unit: torso, source: heuristic - needs calibration}
+release_window: {value: 0.25, unit: s, source: heuristic - needs calibration}
+arm_separation: {value: 0.15, unit: torso, source: heuristic - needs calibration}
+release_prominence: {value: 0.08, unit: torso, source: heuristic - needs calibration}
+profile_width: {value: 0.55, unit: torso, source: heuristic - needs calibration}
+frontal_width: {value: 0.55, unit: torso, source: heuristic - needs calibration}
+min_foot_length: {value: 0.12, unit: torso, source: heuristic - needs calibration}
+direction_speed: {value: 0.25, unit: torso/s, source: heuristic - needs calibration}
+direction_cosine: {value: 0.5, unit: cosine, source: heuristic - needs calibration}
+cross_margin: {value: 0.12, unit: torso, source: heuristic - needs calibration}
+foot_parallel: {value: 25, unit: degrees, source: heuristic - needs calibration}
+heel_raise: {value: 0.02, unit: torso, source: heuristic - needs calibration}
+foot_clearance: {value: 0.25, unit: torso, source: heuristic - needs calibration}
+pivot_drift: {value: 0.12, unit: torso, source: heuristic - needs calibration}
+thigh_lowering: {value: 0.08, unit: torso, source: heuristic - needs calibration}
+thigh_lag: {value: 0.15, unit: s, source: heuristic - needs calibration}
+knee_parallel: {value: 0.2, unit: torso, source: heuristic - needs calibration}
+hang_time: {value: 0.2, unit: s, source: heuristic - needs calibration}
+step_ratio: {value: 1.05, unit: first/second step, source: heuristic - needs calibration}
+step_low: {value: 0.08, unit: torso, source: heuristic - needs calibration}
+layup_steps: {value: 2, unit: steps, source: 'textbook: "rơi xuống bằng chân phải"; "chân trái bước lên một bước ngắn hơn" (line 510)'}
+airborne_contacts: {value: 0, unit: contacts, source: 'textbook: "bật lên trên không hai tay bắt bóng" (line 510)'}
+takeoff_mismatch: {value: 0, unit: boolean mismatch, source: heuristic - needs calibration}

@@ -1,0 +1,8 @@
+FIDELITY PROGRAM (user bar: technique must be correct and >=90% faithful to the textbook). docs\10_traceability.md (independent audit, 289 textbook items) is your worklist: find your actions' rows, fix every CONTRADICTION and implement every MISSING row you own. Rules:
+- Every check/error you emit carries `textbook_lines` (list of line numbers in docs\source_text\giao_trinh_bong_ro.txt that justify it). A check with no textbook line is forbidden (NOT-IN-TEXTBOOK) - delete it or move it to unchecked with the reason. Read the cited textbook line yourself before coding it; do not trust the audit blindly - if you disagree with an audit item, say so with line quotes.
+- Direction of every threshold must follow the textbook meaning (e.g. textbook says knees flexed -> flag too straight). Ranges that the textbook states as different (e.g. "bang vai" vs "rong hon vai") must be different in code. Textbook-allowed variants (e.g. fadeaway lean back, line 503) must not be penalised.
+- Things only a ball, hand keypoints or foot-contact events can show: keep them as `unchecked` with tier B/H/R and the reason (a later sensor phase will fill them). Do not fake them with unrelated proxies.
+- Textbook numbers (cm, degrees, steps, distances) become thresholds ONLY with source "textbook: <quote> (line N)"; convert units honestly (torso-normalised) and say what assumption you used.
+- Keep the verdict policy from src\rules\verdict.py (apply_verdict). Do not edit verdict.py.
+- Update your tests and docs; run your tests; also run the whole suite once at the end: D:\NITS\.venv\Scripts\python -m pytest -q -p no:cacheprovider
+- Final report: list of audit items fixed/implemented/disagreed, remaining UNKNOWN items by tier, thresholds that are still guesses.

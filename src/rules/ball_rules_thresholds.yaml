@@ -1,0 +1,23 @@
+# Engineering tolerances; the textbook has no numerical values for these.
+late_release: {value: 0.17, unit: seconds AFTER body apex only, source: heuristic - needs calibration}
+body_apex_uncertainty: {value: 0.05, unit: seconds each side of hip apex, source: heuristic - needs calibration}
+preparation_seconds: {value: 0.10, unit: seconds of measured preparation, source: heuristic - needs calibration}
+chest_low: {value: 0.0, unit: shoulder-to-hip torso fraction, source: heuristic - needs calibration}
+chest_high: {value: 0.55, unit: shoulder-to-hip torso fraction, source: heuristic - needs calibration}
+abdomen_low: {value: 0.45, unit: shoulder-to-hip torso fraction, source: heuristic - needs calibration}
+abdomen_high: {value: 0.90, unit: shoulder-to-hip torso fraction, source: heuristic - needs calibration}
+waist_low: {value: 0.75, unit: shoulder-to-hip torso fraction, source: heuristic - needs calibration}
+waist_high: {value: 1.25, unit: shoulder-to-hip torso fraction, source: heuristic - needs calibration}
+front_margin: {value: 0.10, unit: torso lengths behind torso tolerated in known profile, source: heuristic - needs calibration}
+profile_width: {value: 0.45, unit: projected shoulder width per torso, source: heuristic - needs calibration}
+max_torso_ratio: {value: 1.50, unit: max/min projected torso length over measurement, source: heuristic - needs calibration}
+path_seconds: {value: 0.30, unit: seconds of independently segmented ball path, source: heuristic - needs calibration}
+path_endpoint_tolerance: {value: 0.35, unit: torso lengths from waist/shoulder, source: heuristic - needs calibration}
+path_min_rise: {value: 0.40, unit: torso lengths, source: heuristic - needs calibration}
+head_margin: {value: 0.15, unit: torso lengths below visible nose tolerated, source: heuristic - needs calibration}
+chest_shot_ascent: {value: 0.10, unit: torso lengths of ball ascent relative to shoulders, source: heuristic - needs calibration}
+c2_bounce_fraction: {value: 0.6666666666666666, unit: fraction of passer-to-receiver court distance, source: 'textbook: "điểm chạm nền 2/3 khoảng cách tới người chuyền, 1/3 khoảng cách tới người bắt" (line 245)'}
+c8_bounce_fraction: {value: 0.6666666666666666, unit: fraction of passer-to-receiver court distance, source: 'textbook: "điểm chạm đất khoảng 2/3 quãng đường từ người chuyền" (line 344)'}
+bounce_fraction_tolerance: {value: 0.10, unit: absolute court distance fraction error, source: heuristic - needs calibration}
+defender_bounce_radius: {value: 0.08, unit: fraction of passer-to-receiver court distance from defender foot, source: heuristic - needs calibration}
+court_collinearity: {value: 0.10, unit: perpendicular court distance per passer-receiver distance, source: heuristic - needs calibration}

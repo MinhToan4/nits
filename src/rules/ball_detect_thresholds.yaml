@@ -1,0 +1,11 @@
+﻿# Export/preprocessing contract, not textbook technique thresholds.
+imgsz: {value: 960, unit: px square ONNX input, source: heuristic - needs calibration}
+letterbox_value: {value: 114, unit: uint8 channel value, source: heuristic - needs calibration}
+round_offset: {value: 0.1, unit: px rounding offset for symmetric padding, source: heuristic - needs calibration}
+conf: {value: 0.05, unit: detector score (cache producer cutoff), source: heuristic - needs calibration}
+iou: {value: 0.7, unit: NMS intersection over union (cache producer default), source: heuristic - needs calibration}
+max_det: {value: 10, unit: candidates per frame, source: heuristic - needs calibration}
+threads: {value: 4, unit: CPU intra-op threads, source: heuristic - needs calibration}
+pixel_max: {value: 255.0, unit: uint8 normalisation divisor, source: heuristic - needs calibration}
+equivalence_iou: {value: 0.9, unit: IoU acceptance (requested verification criterion), source: heuristic - needs calibration}
+equivalence_fraction: {value: 0.9, unit: fraction of checked frames (requested verification criterion), source: heuristic - needs calibration}
