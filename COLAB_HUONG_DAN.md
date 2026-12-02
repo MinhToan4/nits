@@ -1,6 +1,4 @@
-# Hướng dẫn kết nối Google Colab (đọc file này TRƯỚC khi chạm vào Colab)
-
-> Dành cho người dùng và cho bất kỳ phiên Claude / codex / agy mới nào. Mục tiêu: kết nối Colab **ngay**, không phải hỏi lại, không đăng nhập lại.
+# Hướng dẫn kết nối Google Colab
 
 ## 0. Tóm tắt 30 giây
 1. Chạy **một lệnh kiểm tra**:
@@ -33,7 +31,7 @@
 | **Chính** (mặc định) | `C:\Users\toanm\.config\colab-cli\token.json` | `...\sessions.json` cùng thư mục |
 | **Thứ hai (Ultra)** | `D:\NITS\tools\acct_ultra\.config\colab-cli\token.json` | `...\sessions.json` cùng thư mục |
 
-- (Bản sao khóa để khôi phục nằm ở `COLAB_KHOA_BI_MAT.md`, theo yêu cầu của người dùng.) Hai file này chứa **thông tin đăng nhập vào Google của bạn**. Tôi cố tình **không dán nội dung** vào file md này: bản sao thứ hai chỉ làm tăng nguy cơ lộ (file md dễ bị gửi đi, nén vào gói tải lên, hoặc đưa cho agent khác), mà không giúp kết nối thêm gì, vì CLI đọc thẳng từ hai đường dẫn trên.
+- CLI đọc token trực tiếp từ hai đường dẫn trên. Bản sao khôi phục cục bộ nằm ở `COLAB_KHOA_BI_MAT.md`.
 - **Đừng** gửi, đăng, nén hay chia sẻ hai file/thư mục đó (các gói tải lên Colab đã loại chúng ra).
 - Để dùng tài khoản thứ hai: đặt biến môi trường `COLAB_PROFILE_DIR=D:\NITS\tools\acct_ultra` trước lệnh (file bọc tự chuyển tài khoản).
   - PowerShell: `$env:COLAB_PROFILE_DIR="D:\NITS\tools\acct_ultra"`; quay về tài khoản chính: `Remove-Item Env:COLAB_PROFILE_DIR`
@@ -54,7 +52,7 @@ PY W usage                                  # xem đơn vị tính toán
 Loại GPU hợp lệ: `T4, L4, G4, H100, A100` (tùy gói; gói miễn phí thường chỉ có T4).
 
 ## 4. Nếu token hết hạn hoặc `colab_check.py` báo "CHUA DANG NHAP"
-Cách đăng nhập không cần dán mã vào cửa sổ terminal (agent nào cũng hoàn tất được):
+Cách đăng nhập qua file mã xác thực:
 1. Chạy nền (chọn `default` hoặc `ultra`):
    `D:\NITS\tools\colabenv\Scripts\python.exe D:\NITS\tools\colab_login_bg.py ultra`
 2. Mở file `D:\NITS\tools\acct_ultra_login_url.txt` (hoặc `acct_default_login_url.txt`), copy đường link, mở bằng **cửa sổ ẩn danh**, đăng nhập đúng tài khoản, bấm đồng ý.
@@ -68,4 +66,4 @@ Cách đăng nhập không cần dán mã vào cửa sổ terminal (agent nào c
 ## 6. An toàn
 - Không chép token, mã xác thực, hay đường link đăng nhập vào tài liệu, tin nhắn công khai, hay gói tải lên.
 - `tools\acct_ultra` và `C:\Users\toanm\.config\colab-cli` là nơi giữ khóa: coi như mật khẩu.
-- Luôn `stop` phiên khi xong. Các phiên "[?]" không tên trong danh sách là notebook bạn mở bằng trình duyệt, không phải của agent, đừng tắt.
+- Luôn `stop` phiên do script tạo khi xong. Giữ các notebook đang mở riêng bằng trình duyệt.

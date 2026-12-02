@@ -1,10 +1,6 @@
 ﻿import numpy as np
 import pytest
 
-# Empty scratch directory from the ball-cache test; Windows managed sandbox
-# denied both access and cleanup. No test source exists in this directory.
-collect_ignore = ["ball_track_4gsrsz2g"]
-
 
 def make_skeleton(T=150, fps=30.0, reps=5, squat=0.1, lean=0.0, seed=0):
     """Fake standing figure (T,33,2), image coords (y down), torso length 1.0.

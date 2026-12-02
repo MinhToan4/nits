@@ -1,6 +1,0 @@
-Workdir D:\NITS. Context: src/pose_extract.py uses MediaPipe, but Windows App Control blocks mediapipe's libmediapipe.dll, so it cannot run. onnxruntime 1.31 loads fine (system python and should in .venv). Do NOT try to unblock or bypass App Control.
-Task: add an ONNX pose backend and make it the default.
-1. Pick a CPU-friendly pose ONNX model that outputs COCO-17 (e.g. MoveNet lightning/thunder ONNX, or RTMPose-m via ONNX with a YOLOX/person-box step, or rtmlib if it installs without blocked DLLs). Prefer the simplest that works on a single-person sports clip. Put models in src/models/, note source URL + license in src/models/README.md. If the sandbox blocks downloads, say so exactly and stop that part.
-2. Refactor src/pose_extract.py: backend="onnx"|"mediapipe", same .npz output schema (kp2d, conf, valid, fps; kp3d may be NaN for onnx). Keep interpolation + Savitzky-Golay smoothing. Map COCO-17 so src/features.py works (adapt features to accept COCO-17 index map, keep tests green).
-3. Test on a synthetic/blank video (cv2.VideoWriter) and a video of a drawn moving figure; add tests; run `D:\NITS\.venv\Scripts\python -m pytest`.
-4. Report honestly: what works, speed (fps on CPU), any blocked step. Only touch src/, tests/, requirements.txt.

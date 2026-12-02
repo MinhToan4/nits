@@ -1,4 +1,7 @@
-# Pose models
+# Pose models for `src.pose_extract`
+
+The main `src.judge_video` pipeline uses RTMPose through `src.pose_track`.
+The models below belong to the standalone `src.pose_extract` tool.
 
 ## Default: MoveNet SinglePose Lightning (ONNX, COCO-17)
 
@@ -15,15 +18,8 @@ occupies a substantial part of the image; small/distant people may need cropping
 - License text: https://www.apache.org/licenses/LICENSE-2.0
 - Model authors: Francois Belletti, Yu-Hui Chen, Ard Oerlemans, Ronny Votel (Google).
 
-**Provisioning status (2026-11-09):** the sandbox blocked the download with
-`URLError: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>`.
-The weights are **not included**, and real-model inference/CPU throughput have
-not been validated here. Download attempts stopped after this failure. The
-backend does not download models automatically. ONNX Runtime 1.31 is available
-in system Python but was absent from `.venv` during implementation.
-
-After provisioning the model and requirements in an environment with network
-access, run:
+Place the weights at the expected path; the backend does not download them
+automatically. Then run:
 
 ```powershell
 D:\NITS\.venv\Scripts\python -m src.pose_extract input.mp4 output.npz
@@ -43,11 +39,10 @@ legacy MediaPipe integer constants refer only to MediaPipe arrays.
 
 ## Optional: MediaPipe PoseLandmarker Full
 
-Existing file: `pose_landmarker_full.task` (33 MediaPipe landmarks).
+Expected local file: `src/models/pose_landmarker_full.task` (33 MediaPipe landmarks).
 Source: https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_full/float16/latest/pose_landmarker_full.task
 
 License: Apache-2.0; upstream documentation:
 https://ai.google.dev/edge/mediapipe/solutions/vision/pose_landmarker
 
-Select with `--backend mediapipe`. This backend remains subject to local App
-Control policy. No policy changes or DLL unblocking are performed.
+Select with `--backend mediapipe`.

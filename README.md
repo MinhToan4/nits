@@ -5,14 +5,6 @@
 
 Tiêu chí lấy từ giáo trình *BG Bóng rổ BAS 1107*, chương 2 (kỹ thuật): mục "phân tích kỹ thuật" là tiêu chí đúng, mục "những sai lầm thường mắc" là nhãn lỗi.
 
-![status](https://img.shields.io/badge/trạng_thái-nguyên_mẫu_nghiên_cứu-orange)
-![tests](https://img.shields.io/badge/test-818_đạt-brightgreen)
-![python](https://img.shields.io/badge/python-3.12-blue)
-![actions](https://img.shields.io/badge/động_tác-54-informational)
-![accuracy](https://img.shields.io/badge/độ_chính_xác_ĐÚNG%2FSAI-chưa_đo-lightgrey)
-
-> **Đọc trước:** đây là nguyên mẫu nghiên cứu. **Chưa có độ chính xác ĐÚNG/SAI đo được**, vì chưa có clip quay thật được huấn luyện viên gán nhãn. Xem [Giới hạn và điều chưa biết](#9-giới-hạn-và-điều-chưa-biết).
-
 ## Mục lục
 
 1. [Tổng quan](#1-tổng-quan)
@@ -27,7 +19,7 @@ Tiêu chí lấy từ giáo trình *BG Bóng rổ BAS 1107*, chương 2 (kỹ th
 10. [Cấu trúc repo](#10-cấu-trúc-repo)
 11. [Chạy nặng trên Colab](#11-chạy-nặng-trên-colab)
 12. [Lộ trình](#12-lộ-trình)
-13. [Giấy phép và nguồn dữ liệu](#13-giấy-phép-và-nguồn-dữ-liệu)
+13. [Nguồn thành phần và dữ liệu](#13-nguồn-thành-phần-và-dữ-liệu)
 
 ---
 
@@ -76,10 +68,9 @@ Yêu cầu: Python 3.12. Mới chỉ kiểm trên Windows 11.
 ```bash
 python -m venv .venv
 .venv\Scripts\pip install -r requirements.txt      # Windows
-.venv\Scripts\pip install rtmlib==0.0.16           # khung xương (RTMPose qua onnxruntime)
 ```
 
-Repo **không chứa** trọng số mô hình, video hay giáo trình (xem [mục 13](#13-giấy-phép-và-nguồn-dữ-liệu)). Cần tự chuẩn bị:
+Trọng số mô hình, video và giáo trình được lưu cục bộ, không được Git theo dõi. Cần chuẩn bị:
 
 | Thành phần | Đặt ở đâu | Ghi chú |
 |---|---|---|
@@ -179,7 +170,7 @@ Mỗi tiêu chí được truy vết về dòng giáo trình; bài test `tests/t
 
 ## 7. Đánh giá và kết quả đo được
 
-Có các "trọng tài" riêng, **không sửa chúng để làm đẹp số**:
+Các công cụ đánh giá:
 
 | Công cụ | Đo gì |
 |---|---|
@@ -214,7 +205,7 @@ Lưu ý: dòng "14 clip mẫu công khai" chỉ cho biết hệ thống không b
 
 ## 9. Giới hạn và điều chưa biết
 
-- **Chưa đo được độ chính xác ĐÚNG/SAI.** Cần khoảng 10–20 clip quay thật, mỗi clip có nhận xét của người biết nghề (kịch bản quay: [`QUAY_VIDEO_NHANH.md`](QUAY_VIDEO_NHANH.md)). Phỏng đoán thận trọng, không phải số đo: khi hệ thống chịu kết luận thì đúng khoảng 55–65 %, và với clip điện thoại thông thường nó sẽ từ chối ở phần lớn clip.
+- **Chưa đo được độ chính xác ĐÚNG/SAI.** Cần clip quay thật có nhãn của huấn luyện viên để đánh giá (kịch bản quay: [`QUAY_VIDEO_NHANH.md`](QUAY_VIDEO_NHANH.md)).
 - **Ngưỡng chưa hiệu chỉnh.** Phần lớn là ước lượng và đo trên khung xương bản cân bằng; chưa chỉnh lại cho bản nặng.
 - **Chỉ khoảng một phần ba tiêu chí giáo trình quan sát được** từ khung xương 2D. Lỗi cần thấy bàn tay hoặc bóng gần như bị bỏ sót, nên `ĐÚNG` là kết luận kém tin cậy nhất.
 - **Điều kiện đầu vào:** clip một người, camera cố định và thẳng. Clip dài nhiều động tác, nhiều người, người quá nhỏ trong khung (thân dưới khoảng 30 px) hoặc camera nghiêng sẽ bị từ chối.
@@ -226,19 +217,17 @@ Lưu ý: dòng "14 clip mẫu công khai" chỉ cho biết hệ thống không b
 |---|---|
 | `src/` | pipeline: `judge_video.py`, `pose_track.py`, `ball_detect.py`, `ball_track.py`, `events.py`, `shot_events.py`, `action_window.py`, `user_context.py` |
 | `src/rules/` | quy tắc theo nhóm động tác, ngưỡng YAML, `registry.py`, `verdict.py`, kiểm tra bóng/sự kiện |
-| `tests/` | 818 test: đơn vị, hồi quy, kiểm tra trích dẫn giáo trình |
+| `tests/` | test đơn vị, hồi quy, kiểm tra trích dẫn giáo trình |
 | `tools/` | bộ chấm `eval_*`, công cụ gán nhãn trên trình duyệt, script huấn luyện và chạy trên Colab |
 | `docs/` | phân nhóm động tác, nghiên cứu, truy vết giáo trình, bóng và sự kiện, lộ trình di động |
 | `data/*.json` | nhãn do người dùng gán (vị trí bóng, sự kiện) cho các bộ chấm |
-| `agent_prompts/` | prompt giao việc và báo cáo của các tác tử |
-| `TIEP_TUC_NGAY_MAI.md` | ghi chú bàn giao, tình trạng mới nhất |
 | `COLAB_HUONG_DAN.md` | hướng dẫn dùng Google Colab |
 
 Tài liệu đáng đọc: `docs/01_taxonomy_dong_tac.md` (động tác), `docs/16_ball_tracking.md` (bóng), `docs/14_events.md` (sự kiện), `docs/10_traceability.md` (truy vết giáo trình), `docs/18_mobile_roadmap.md` (lộ trình di động).
 
 ## 11. Chạy nặng trên Colab
 
-Huấn luyện và dò khung xương/bóng trên video chạy trên Google Colab, không chạy trên máy cá nhân. Mỗi script `tools/colab_pipeline_*.sh` làm trọn một lượt: tạo phiên, tải lên, cài thư viện, chạy, tải kết quả về, tắt phiên (phiên miễn phí hay bị thu hồi nên không tách bước). Xem `COLAB_HUONG_DAN.md`.
+Các script `tools/colab_pipeline_*.sh` chạy huấn luyện và trích xuất trên Google Colab: tạo phiên, tải lên, cài thư viện, chạy, tải kết quả về và tắt phiên. Xem [`COLAB_HUONG_DAN.md`](COLAB_HUONG_DAN.md).
 
 ```bash
 bash tools/colab_pipeline_posex.sh        # khung xương nặng cho mọi clip
@@ -252,13 +241,12 @@ Cần Colab CLI đã đăng nhập tài khoản Google của bạn (không nằm
 1. **Đo độ chính xác thật:** quay 10–20 clip, nhờ người biết nghề nhận xét đúng/sai, lập bảng kết quả theo từng loại lỗi.
 2. **Hiệu chỉnh ngưỡng** trên dữ liệu có nhãn, đặc biệt sau khi chuyển sang khung xương nặng.
 3. **Mở khoá các kiểm tra cần bóng và bàn tay** (gắn bóng với tay ném, bàn tay độ phân giải cao).
-4. **Ứng dụng di động:** lớp hỏi ngữ cảnh đã có (`src/user_context.py`); tối ưu tốc độ và thay mô hình bóng bằng mô hình giấy phép Apache/MIT sau khi đạt độ chính xác.
+4. **Ứng dụng di động:** lớp hỏi ngữ cảnh đã có (`src/user_context.py`); tối ưu mô hình và tốc độ sau khi đo được độ chính xác.
 
-## 13. Giấy phép và nguồn dữ liệu
+## 13. Nguồn thành phần và dữ liệu
 
-- **Không có trong repo:** video, khung xương lưu sẵn, bộ dữ liệu (`data/`); trọng số mô hình (`*.onnx`, `*.pt`); giáo trình gốc (có bản quyền); khoá và token Colab.
 - RTMPose, rtmlib, YOLOX, MediaPipe: Apache-2.0.
-- **Ultralytics YOLO11: AGPL-3.0.** Ổn cho nguyên mẫu cá nhân. Nếu phát hành thương mại, huấn luyện lại bằng mô hình Apache/MIT (YOLOX, RTMDet) hoặc xin giấy phép.
+- Mô hình bóng YOLO11: AGPL-3.0; cấu hình và dữ liệu huấn luyện tại [`models/ball/README.md`](models/ball/README.md).
 - Bộ dữ liệu bóng/rổ Roboflow (CC BY 4.0), clip mẫu PLOS ONE (CC BY 4.0) và Wikimedia Commons (CC BY-SA): xem `docs/03_sources_open.md`.
-- Video YouTube chỉ dùng cho nghiên cứu cá nhân, không đưa vào sản phẩm.
+- Danh mục video hướng dẫn và giấy phép nguồn: [`docs/03_sources_tutorial.md`](docs/03_sources_tutorial.md).
 - Chưa chọn giấy phép cho mã nguồn của repo này.

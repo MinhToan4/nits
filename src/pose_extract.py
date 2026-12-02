@@ -78,7 +78,7 @@ class _MediaPipePose:
     count = 33
 
     def __init__(self, model, min_confidence):
-        # Optional: the default backend never imports the blocked MediaPipe DLLs.
+        # Import MediaPipe only when this optional backend is selected.
         from mediapipe import Image, ImageFormat
         from mediapipe.tasks.python import BaseOptions, vision
 

@@ -4,15 +4,18 @@ __pycache__/
 *.pyc
 .pytest_cache/
 passing_pytest_*/
-label_test_run_01/
+label_test_run_*/
+.test_tmp*/
 # --- bí mật / tài khoản (KHÔNG BAO GIỜ đẩy) ---
 COLAB_KHOA_BI_MAT.md
 tools/acct_ultra/
 tools/colabenv/
 tools/make_secret_md.py
 tools/colab_restore_token.py
+tools/acct_*_login_url.txt
+tools/acct_*_code.txt
 *token*.json
-# --- dữ liệu, mô hình nặng, giấy phép riêng ---
+# --- dữ liệu và mô hình ---
 data/*
 !data/ball_labels.json
 !data/ball_labels2.json
@@ -28,12 +31,9 @@ models/ball/*.onnx
 *.mp4
 *.ogv
 *.webm
-# giáo trình bản quyền
+# giáo trình gốc
 *.doc
 *.docx
 docs/source_text/
-# kết quả chạy tạm của tác tử
-agent_prompts/*_out.txt
-agent_prompts/*.json
 tools/events2_artifacts/
 tools/_c_chk*.py

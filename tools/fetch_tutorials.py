@@ -1,4 +1,4 @@
-"""Download the catalogued tutorial videos that have VERIFIED incorrect-form timestamps (personal research use, kept local)."""
+"""Download catalogued tutorial videos with verified incorrect-form timestamps."""
 import json, subprocess, sys
 from pathlib import Path
 cat = json.load(open(r"D:\NITS\data\tutorial_catalog.json", encoding="utf-8"))
