@@ -11,6 +11,9 @@ import numpy as np
 ROOT = Path(r"D:\NITS"); sys.path.insert(0, str(ROOT))
 from src import events, shot_events  # noqa: E402
 
+# Optional: evaluate another pose cache, e.g.  eval_events.py data/pose2x .pose2.npz  (default: balanced subjects)
+SUBJECT_DIR = ROOT / (sys.argv[1] if len(sys.argv) > 1 else "data/pose2/subjects")
+SUFFIX = sys.argv[2] if len(sys.argv) > 2 else ".npz"
 labels = {x["clip"]: x for x in json.loads((ROOT / "data/event_labels.json").read_text(encoding="utf-8"))}
 
 
@@ -21,7 +24,7 @@ def subject_name(clip):  # label clip id -> subject file stem
 rows = []
 for clip, lab in labels.items():
     stem = subject_name(clip)
-    sp = ROOT / "data/pose2/subjects" / f"{stem}.npz"
+    sp = SUBJECT_DIR / f"{stem}{SUFFIX}"
     if not sp.exists():
         print("missing subject", stem); continue
     with np.load(sp, allow_pickle=False) as d:

@@ -173,3 +173,22 @@ def test_real_crossover_cli_regression_is_model_free():
     assert out['verdict']!='SAI'
     assert out['metrics']['ball_events']['meta']['frame_origin']>0 or out['metrics']['segment_frames'][1]<145
     json.dumps(out,allow_nan=False)
+
+
+def test_ball_providers_follow_pose_device_setting():
+    from src.ball_detect import providers_for
+    assert providers_for('cuda')[0] == 'CUDAExecutionProvider'
+    assert providers_for(None) == providers_for('cpu') == ['CPUExecutionProvider']
+
+
+def test_cached_detector_loads_once_per_model_and_device(monkeypatch):
+    import src.ball_detect as bd
+    made = []
+    monkeypatch.setattr(bd, 'BallDetector', lambda path=None: made.append(path) or object())
+    bd._DETECTORS.clear()
+    monkeypatch.delenv('POSE_DEVICE', raising=False)
+    a, b = bd.cached_detector(), bd.cached_detector()
+    assert a is b and len(made) == 1
+    monkeypatch.setenv('POSE_DEVICE', 'cuda')
+    assert bd.cached_detector() is not a and len(made) == 2
+    bd._DETECTORS.clear()

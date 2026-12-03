@@ -4,6 +4,7 @@ The export is decoded [1,5,N]: cx,cy,w,h and class score (already sigmoid).
 Coordinates are in the centred square letterbox, not original-image pixels.
 No network or automatic model download. Candidate schema matches ball_track.
 """
+import os
 from pathlib import Path
 import numpy as np
 import yaml
@@ -79,13 +80,21 @@ def decode(output, ratio, padding, image_shape):
             for b,i in zip(boxes,keep) if (b[2:]>b[:2]).all()]
 
 
+def providers_for(device):
+    """ONNX Runtime providers for POSE_DEVICE ('cuda' -> GPU first, CPU fallback only listed for unsupported ops)."""
+    return ['CUDAExecutionProvider','CPUExecutionProvider'] if device=='cuda' else ['CPUExecutionProvider']
+
+
 class BallDetector:
     def __init__(self, model_path=None):
         path=Path(DEFAULT_MODEL if model_path is None else model_path)
         if not path.is_file(): raise FileNotFoundError(f'Local ball ONNX missing: {path}')
         import onnxruntime as ort
         opts=ort.SessionOptions();opts.intra_op_num_threads=int(L['threads'])
-        self.session=ort.InferenceSession(str(path),sess_options=opts,providers=['CPUExecutionProvider'])
+        device=os.environ.get('POSE_DEVICE')       # same switch as the pose models: one setting for the whole pipeline
+        self.session=ort.InferenceSession(str(path),sess_options=opts,providers=providers_for(device))
+        if device=='cuda' and 'CUDAExecutionProvider' not in self.session.get_providers():
+            raise RuntimeError(f'POSE_DEVICE=cuda but CUDAExecutionProvider is not active (providers: {self.session.get_providers()})')
         inputs=self.session.get_inputs();outputs=self.session.get_outputs()
         expected=[1,3,int(L['imgsz']),int(L['imgsz'])]
         if len(inputs)!=1 or inputs[0].shape!=expected or inputs[0].type!='tensor(float)':
@@ -100,6 +109,18 @@ class BallDetector:
         return decode(output,ratio,padding,frame.shape)
 
 
+_DETECTORS = {}
+
+
+def cached_detector(model_path=None):
+    """One loaded ball model per process, model file and device (reloading per clip wastes seconds on a server)."""
+    key = (str(DEFAULT_MODEL if model_path is None else model_path), os.environ.get('POSE_DEVICE'))
+    if key not in _DETECTORS:
+        _DETECTORS.clear()
+        _DETECTORS[key] = BallDetector(model_path)
+    return _DETECTORS[key]
+
+
 def detect_video(path, model_path=None):
     """Return list[T][candidate] and metadata; missing model yields a reason.
 
@@ -107,7 +128,7 @@ def detect_video(path, model_path=None):
     failures are explicit errors, never silently resampled to match pose length.
     """
     try:
-        detector=BallDetector(model_path)
+        detector=cached_detector(model_path)
     except (FileNotFoundError,ImportError) as exc:
         return None,dict(available=False,reason=str(exc),source='own')
     import cv2

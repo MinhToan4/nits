@@ -289,3 +289,39 @@ def test_live_offline_choose_same_actor(monkeypatch):
     saved=offline(seq)
     np.testing.assert_allclose(live['kp17'],saved['kp17'],equal_nan=True)
     assert live['meta']['selected_track_id'] == saved['meta']['selected_track_id']
+
+
+def test_initial_point_norm_is_converted_with_frame_size(monkeypatch):
+    install_video(monkeypatch, 4)
+    large, actor = person(300), person(700, size=70)
+    # install_video fakes a 1000x700 frame: (0.7, 215/700) is the pixel (700, 215)
+    out = pt.extract_subject('fake', body=sequence_body([[large, actor]]*4),
+                             refine=False, initial_point_norm=(0.7, 215/700))
+    np.testing.assert_allclose(out['kp17'][:, 11:13, 0].mean(1), 700)
+    np.testing.assert_allclose(out['meta']['initial_point'], [700, 215])
+
+
+@pytest.mark.parametrize('bad', [(1.2, .5), (-.1, .5), (.5,), (float('nan'), .5)])
+def test_initial_point_norm_is_validated(monkeypatch, bad):
+    install_video(monkeypatch, 1)
+    with pytest.raises(ValueError):
+        pt.extract_subject('fake', body=sequence_body([[person()]]), initial_point_norm=bad)
+
+
+def test_initial_point_and_norm_are_exclusive(monkeypatch):
+    install_video(monkeypatch, 1)
+    with pytest.raises(ValueError):
+        pt.extract_subject('fake', body=sequence_body([[person()]]), initial_point=(1, 1),
+                           initial_point_norm=(.5, .5))
+
+
+def test_cached_body_loads_once_per_configuration(monkeypatch):
+    calls = []
+    monkeypatch.setattr(pt, 'local_body', lambda: calls.append(1) or object())
+    pt._BODY_CACHE.clear()
+    monkeypatch.setenv('POSE_MODE', 'balanced')
+    a, b = pt.cached_body(), pt.cached_body()
+    assert a is b and len(calls) == 1
+    monkeypatch.setenv('POSE_MODE', 'performance')      # configuration change -> reload
+    assert pt.cached_body() is not a and len(calls) == 2
+    pt._BODY_CACHE.clear()

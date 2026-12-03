@@ -50,6 +50,25 @@ C = {k: v['value'] for k, v in SETTINGS.items()}
 TORSO = [5, 6, 11, 12]
 
 
+def _fp16_model(path):
+    """float16 copy of an ONNX model (needs onnx + onnxconverter-common).
+
+    Cached in POSE_FP16_CACHE (default ~/.cache/nits/fp16): the weights directory may be
+    read-only (Docker volume). Written to a temp file then renamed, so an interrupted
+    conversion never leaves a truncated file that later runs would trust.
+    """
+    cache = Path(os.environ.get('POSE_FP16_CACHE') or Path.home() / '.cache/nits/fp16')
+    out = cache / Path(path).name
+    if not out.is_file():
+        import onnx
+        from onnxconverter_common import float16
+        cache.mkdir(parents=True, exist_ok=True)
+        tmp = out.with_suffix('.tmp')
+        onnx.save(float16.convert_float_to_float16(onnx.load(str(path)), keep_io_types=True), str(tmp))
+        os.replace(tmp, out)
+    return out
+
+
 def local_body():
     """Explicit local files only: missing weights fail before rtmlib is imported."""
     # POSE_WEIGHTS_DIR / POSE_DEVICE=cuda let a GPU host (Colab) reuse this module; defaults unchanged.
@@ -68,14 +87,59 @@ def local_body():
         if not path.is_file():
             raise FileNotFoundError(f'Local weights required (downloads disabled): {path}')
     from rtmlib import BodyWithFeet
+    # Optional GPU speed-ups, both OFF by default (behaviour unchanged unless validated):
+    #   POSE_FP16=1          float16 weights (CUDA only; ~1.3-2x faster, drift measured on Colab)
+    #   POSE_DET_INTERVAL=N  run the person detector every N frames, propagate boxes in between
+    fp16 = os.environ.get('POSE_FP16') == '1' and os.environ.get('POSE_DEVICE') == 'cuda'  # fp16 only pays off on GPU
+    interval = max(1, int(os.environ.get('POSE_DET_INTERVAL', '1')))
 
     class DetectedBody(BodyWithFeet):
+        _boxes = None
+        _count = 0
+
         def __call__(self, image):
             boxes = self.det_model(image)
             # RTMPose otherwise fabricates a full-image ROI on zero detections.
             if not len(boxes):
                 return np.empty((0, 26, 2)), np.empty((0, 26))
             return self.pose_model(image, bboxes=boxes)
+
+        def reset(self):
+            self._boxes, self._count = None, 0
+
+        def sparse(self, image):
+            """Sequential-video variant of __call__: detector every `interval` frames.
+
+            Between detections the previous keypoint extent (+margin) is the ROI.
+            Any propagated person with too few confident joints forces a fresh
+            detection on the same frame. A NEW person entering mid-interval is only seen at the
+            next detection frame, so this mode is meant for single-subject clips.
+            """
+            reuse = interval > 1 and self._boxes is not None and self._count % interval != 0
+            self._count += 1
+            if reuse:
+                kp, sc = self.pose_model(image, bboxes=self._boxes)
+                good = ((np.asarray(sc) >= C['confidence']).sum(1) >= C['minimum_bbox_points']).all()
+                if not good:
+                    reuse = False
+            if not reuse:
+                kp, sc = self(image)
+            self._boxes = self._next_boxes(kp, sc, image.shape)
+            return kp, sc
+
+        def _next_boxes(self, kp, sc, shape):
+            if not len(kp):
+                return None
+            h, w = shape[:2]
+            out = []
+            for p, q in zip(np.asarray(kp, float), np.asarray(sc, float)):
+                ok = np.isfinite(p).all(1) & (q >= C['confidence'])
+                if ok.sum() < C['minimum_bbox_points']:
+                    return None
+                lo, hi = p[ok].min(0), p[ok].max(0)
+                pad = (hi - lo) * 0.12
+                out.append(np.r_[np.maximum(lo - pad, 0), np.minimum(hi + pad, [w, h])])
+            return np.asarray(out)
 
     body = DetectedBody(det=str(det), pose=str(pose), mode=mode,
                         pose_input_size=(288, 384) if mode == 'performance' else (192, 256),
@@ -90,9 +154,27 @@ def local_body():
     options.inter_op_num_threads = 1
     for model, path in ((body.det_model, det), (body.pose_model, pose)):
         del model.session
-        model.session = ort.InferenceSession(str(path), sess_options=options,
-                                             providers=providers)
+        model.session = ort.InferenceSession(str(_fp16_model(path) if fp16 else path),
+                                             sess_options=options, providers=providers)
+    if os.environ.get('POSE_DEVICE') == 'cuda':
+        for model in (body.det_model, body.pose_model):
+            if 'CUDAExecutionProvider' not in model.session.get_providers():
+                raise RuntimeError('POSE_DEVICE=cuda but CUDAExecutionProvider is not active '
+                                   f'(providers: {model.session.get_providers()})')
     return body
+
+
+_BODY_CACHE = {}
+
+
+def cached_body():
+    """One loaded model set per process and configuration (a server must not reload ~0.5 GB per job)."""
+    key = tuple(os.environ.get(k) for k in ('POSE_MODE', 'POSE_DEVICE', 'POSE_FP16', 'POSE_DET_INTERVAL',
+                                            'POSE_WEIGHTS_DIR', 'POSE_FP16_CACHE'))
+    if key not in _BODY_CACHE:
+        _BODY_CACHE.clear()                     # keep only the current configuration in memory
+        _BODY_CACHE[key] = local_body()
+    return _BODY_CACHE[key]
 
 
 def torso_size(k):
@@ -402,8 +484,12 @@ def select_subject(frame, kp, sc, box, fps, width, height, n_frames, *, initial_
 
 
 def extract_subject(video_path, *, body=None, refine=True, max_frames=None,
-                    initial_point=None):
+                    initial_point=None, initial_point_norm=None):
     """Detect all people, associate whole-clip tracks, then select by motion.
+
+    initial_point: full-frame pixel (x, y) of the intended person at the first detection.
+    initial_point_norm: the same as a fraction of the frame width/height in [0, 1] (what a phone
+    app sends after the user taps the person); converted here once the frame size is known.
 
     Refinement is a subsequent optional ROI pass on the selected track only.
     Full-clip buffering is deliberate; this API does not commit online to an ID.
@@ -417,10 +503,22 @@ def extract_subject(video_path, *, body=None, refine=True, max_frames=None,
     if not np.isfinite(fps) or fps <= 0:
         fps = C['fallback_fps']
     width, height = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH)), int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
+    if initial_point_norm is not None:
+        if initial_point is not None:
+            cap.release()
+            raise ValueError('give initial_point or initial_point_norm, not both')
+        norm = np.asarray(initial_point_norm, float)
+        if norm.shape != (2,) or not np.isfinite(norm).all() or ((norm < 0) | (norm > 1)).any():
+            cap.release()
+            raise ValueError('initial_point_norm must be two fractions in [0, 1]')
+        initial_point = norm * [width, height]
     all_k, all_s, all_b, all_t = [], [], [], []
     n = 0
     try:
-        body = local_body() if body is None else body
+        body = cached_body() if body is None else body
+        if hasattr(body, 'reset'):
+            body.reset()
+        main_pass = getattr(body, 'sparse', body)
         while max_frames is None or n < max_frames:
             ok, image = cap.read()
             if not ok:
@@ -428,7 +526,7 @@ def extract_subject(video_path, *, body=None, refine=True, max_frames=None,
             h, w = image.shape[:2]
             scale = min(1., C['max_width']/w)
             resized = cv2.resize(image, (round(w*scale), round(h*scale))) if scale < 1 else image
-            pk, ps = body(resized)
+            pk, ps = main_pass(resized)
             pk = np.asarray(pk, float).reshape(-1,26,2)/[resized.shape[1]/w, resized.shape[0]/h]
             ps = np.asarray(ps, float).reshape(-1,26)
             _mask_bounds(pk, ps, width, height)
