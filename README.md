@@ -11,6 +11,7 @@ Tiêu chí lấy từ giáo trình *BG Bóng rổ BAS 1107*, chương 2 (kỹ th
 2. [Kiến trúc](#2-kiến-trúc)
 3. [Cài đặt](#3-cài-đặt)
 4. [Cách dùng](#4-cách-dùng)
+   - [Máy chủ và ứng dụng](#41-máy-chủ-chạy-gpu-và-giao-diện-web)
 5. [Định dạng kết quả](#5-định-dạng-kết-quả)
 6. [Các động tác được hỗ trợ](#6-các-động-tác-được-hỗ-trợ)
 7. [Đánh giá và kết quả đo được](#7-đánh-giá-và-kết-quả-đo-được)
@@ -57,7 +58,10 @@ video ─► khung xương (RTMPose, Halpe26) ─► theo dõi một người (c
 | Đoạn động tác | Tự chọn đoạn quanh đỉnh nhảy / đỉnh cổ tay trước khi kiểm tra | `src/action_window.py` |
 | Ngữ cảnh người dùng | Bốn câu hỏi đơn giản thay cho điều mô hình không tự khẳng định được | `src/user_context.py` |
 | Bộ quy tắc | 54 động tác, ngưỡng YAML, chính sách phán quyết | `src/rules/` |
-| Điểm vào | Video → khung xương → bóng → sự kiện → quy tắc | `src/judge_video.py` |
+| Điểm vào | Video → khung xương → bóng → sự kiện → quy tắc → điểm → gợi ý | `src/judge_video.py` |
+| Chấm điểm | Điểm theo tiêu chí giáo trình, độ phủ, khoảng điểm; ngưỡng/trọng số trong `src/rules/score_weights.yaml` | `src/scoring.py` |
+| Phản hồi dạy | Lỗi chính/phụ, điểm tốt, hướng dẫn quay lại | `src/feedback.py` |
+| Máy chủ | FastAPI, hàng đợi một worker GPU, SQLite, giao diện web | `src/server/` |
 
 Bốn bậc bằng chứng cho mỗi tiêu chí: **P** (khung xương), **B** (cần bóng), **H** (cần bàn tay), **R** (cần sự kiện hoặc ngữ cảnh). Tiêu chí thuộc bậc nào mà chưa quan sát được thì ghi `unknown` kèm lý do, không đoán.
 
@@ -103,6 +107,7 @@ python -m src.judge_video clip.mp4 --action G3 --no-ball
 | `--mot-nguoi` | xác nhận chỉ một người cùng quả bóng của người đó trong khung |
 | `--goc-ben trai\|phai` | quay ngang: người hướng về phía nào của màn hình |
 | `--no-ball` | tắt dò bóng và mọi kiểm tra cần bóng |
+| `--chon-nguoi X Y` | khi có nhiều người: vị trí người cần chấm ở khung đầu, tỉ lệ 0–1 theo chiều rộng/cao |
 | `--ball-model`, `--ball-track`, `--hoop-box`, `--ball-context` | mô hình bóng, đường bóng tính sẵn, hộp rổ, ngữ cảnh JSON đầy đủ |
 
 Dùng từ Python:
@@ -117,6 +122,31 @@ print(result["verdict"], result["message_vi"])
 ```
 
 `judge_video` cũng nhận trực tiếp file khung xương lưu sẵn (`*.pose2.npz`), tiện cho việc đánh giá không chạy lại mô hình.
+
+### 4.1 Máy chủ chạy GPU và giao diện web
+
+Người dùng gửi clip lên máy chủ, máy chủ chấm bằng GPU rồi trả JSON (điểm, lỗi, gợi ý sửa). Không chạy mô hình nặng trên điện thoại.
+
+```bash
+pip install -r requirements.txt -r requirements-server.txt
+# GPU: chỉ giữ MỘT gói onnxruntime
+pip uninstall -y onnxruntime && pip install onnxruntime-gpu
+set POSE_DEVICE=cuda            # Windows; Linux: export POSE_DEVICE=cuda
+set NITS_API_KEYS=khoa1,khoa2   # để trống = không khoá (chỉ khi thử)
+uvicorn src.server.app:app --host 0.0.0.0 --port 8000
+```
+
+Mở `http://<máy chủ>:8000/` bằng điện thoại để dùng giao diện web (chọn động tác, tải clip, xem điểm và gợi ý). Hoặc dùng Docker (`Dockerfile`, `docker-compose.yml`; **chưa thử trên máy GPU thật**).
+
+| Đường dẫn | Việc |
+|---|---|
+| `POST /v1/jobs` | gửi clip (`file`, `action`, `tay_nem`, `camera_thang`, `mot_nguoi`, `goc_ben`, `subject_x`/`subject_y` = vị trí người cần chấm theo tỉ lệ 0–1 ở khung đầu, khi có nhiều người; tuỳ chọn header `Idempotency-Key`); trả `job_id` ngay |
+| `GET /v1/jobs/{id}` | hỏi trạng thái `queued/running/done/failed`; khi xong có `result` |
+| `GET /v1/meta` | danh sách động tác (mã + tên tiếng Việt), phiên bản lược đồ |
+| `GET /v1/reference/{action}` | tư thế mẫu (khung xương chuẩn hoá theo độ dài thân) cho E2, E3, E4, lấy từ video PLOS ONE 2015 (CC BY 4.0), kèm nguồn; 404 nếu động tác chưa có |
+| `GET /healthz` | kiểm tra, có CUDA hay không |
+
+Cấu hình bằng biến môi trường: `NITS_DATA_DIR`, `NITS_API_KEYS`, `NITS_MAX_MB`, `NITS_KEEP_HOURS`, `POSE_DEVICE`, `POSE_MODE`. Video tải lên bị xoá ngay sau khi xử lý; chỉ giữ kết quả theo thời hạn cấu hình. Tuỳ chọn tăng tốc `POSE_FP16=1` và `POSE_DET_INTERVAL=N` mặc định tắt vì làm đổi việc chọn người ở vài clip nhiều người (số đo: `docs/19_gpu_server_plan.md`).
 
 ## 5. Định dạng kết quả
 
@@ -145,6 +175,10 @@ Kết quả là một JSON (đã rút gọn):
 | `evidence_level` | mức bằng chứng, bị chặn bởi độ phủ thấp nhất |
 | `unchecked[]` | tiêu chí chưa kiểm tra được và lý do |
 | `message_vi` | câu giải thích cho người dùng, nói rõ phạm vi của kết luận |
+| `schema_version` | phiên bản lược đồ kết quả (hiện `1.1`) |
+| `score` | điểm `nits-weighted-v1`: `value_10`, `range_10`, `band_vi`, `display` (`value`, `band_only`, `coverage_low`, `withheld`), `summary_vi`. Tiêu chí không quan sát được **không** bị tính 0; độ phủ dưới 50 % thì không xếp loại. Điểm là bản thử nghiệm chưa hiệu chỉnh (`provisional_uncalibrated`) |
+| `criteria[]` | từng tiêu chí cốt lõi: `id`, `tier`, `weight`, `status` (`pass`, `fail`, `not_observable`), `value`, `textbook_lines` |
+| `feedback` | gợi ý dạy: một lỗi chính, tối đa một lỗi phụ, một điểm làm tốt có thật, hướng dẫn quay lại cho phần chưa đo được (dựng từ mẫu + số đo + trích giáo trình, không dùng mô hình ngôn ngữ). Mỗi lỗi có `fix_vi` = **phương pháp sửa chữa nguyên văn giáo trình** (nếu giáo trình có) và `visual` = khung xương của người tập ở khung hình đó (toạ độ theo tỉ lệ khung) để app vẽ chồng lên video |
 
 **Chính sách phán quyết** (`src/rules/verdict.py`): `SAI` nếu bất kỳ tiêu chí cốt lõi nào đã đánh giá mà không đạt. `DUNG` nếu không có tiêu chí nào không đạt **và** độ phủ khung xương đủ ngưỡng. Còn lại là `KHONG_DU_DU_LIEU`. `DUNG` nghĩa là "các tiêu chí đo được đều đạt", không phải đảm bảo toàn bộ kỹ thuật.
 
@@ -223,7 +257,7 @@ Lưu ý: dòng "14 clip mẫu công khai" chỉ cho biết hệ thống không b
 | `data/*.json` | nhãn do người dùng gán (vị trí bóng, sự kiện) cho các bộ chấm |
 | `COLAB_HUONG_DAN.md` | hướng dẫn dùng Google Colab |
 
-Tài liệu đáng đọc: `docs/01_taxonomy_dong_tac.md` (động tác), `docs/16_ball_tracking.md` (bóng), `docs/14_events.md` (sự kiện), `docs/10_traceability.md` (truy vết giáo trình), `docs/18_mobile_roadmap.md` (lộ trình di động).
+Tài liệu đáng đọc: `docs/19_gpu_server_plan.md` (GPU, server, số đo tốc độ), `docs/20_cham_diem_va_day_hoc.md` (chấm điểm và dạy), `docs/01_taxonomy_dong_tac.md` (động tác), `docs/16_ball_tracking.md` (bóng), `docs/14_events.md` (sự kiện), `docs/10_traceability.md` (truy vết giáo trình), `docs/18_mobile_roadmap.md` (lộ trình di động).
 
 ## 11. Chạy nặng trên Colab
 
@@ -238,10 +272,13 @@ Cần Colab CLI đã đăng nhập tài khoản Google của bạn (không nằm
 
 ## 12. Lộ trình
 
-1. **Đo độ chính xác thật:** quay 10–20 clip, nhờ người biết nghề nhận xét đúng/sai, lập bảng kết quả theo từng loại lỗi.
-2. **Hiệu chỉnh ngưỡng** trên dữ liệu có nhãn, đặc biệt sau khi chuyển sang khung xương nặng.
-3. **Mở khoá các kiểm tra cần bóng và bàn tay** (gắn bóng với tay ném, bàn tay độ phân giải cao).
-4. **Ứng dụng di động:** lớp hỏi ngữ cảnh đã có (`src/user_context.py`); tối ưu mô hình và tốc độ sau khi đo được độ chính xác.
+Đã có: chạy GPU (đo trên T4), lõi chấm điểm và phản hồi, máy chủ, giao diện web. Việc còn lại, theo thứ tự (chi tiết: `docs/19_gpu_server_plan.md`, `docs/20_cham_diem_va_day_hoc.md`):
+
+1. **Mô hình bóng:** thử mô hình có sẵn (RF-DETR, E-BARD) so với YOLO11s hiện có; chỉ đổi nếu hơn rõ.
+2. **Mở rộng phần đo được của giáo trình:** sự kiện/pha và logic bóng–tay–chân cho nhóm R và B; thử bàn tay có cổng chặn; giao thức quay chuẩn (60 khung/giây, chân máy, nhìn nghiêng).
+3. **Kiểm chứng điểm** (cần giáo viên TDTT): ổn định theo góc quay, đồng thuận giữa người chấm, rồi mới hiệu chỉnh ngưỡng và trọng số.
+4. **Triển khai:** thử Docker trên server GPU riêng, TensorRT, hàng đợi nhiều worker nếu cần.
+5. **App di động** dùng đúng các đường dẫn máy chủ ở mục 4.1.
 
 ## 13. Nguồn thành phần và dữ liệu
 

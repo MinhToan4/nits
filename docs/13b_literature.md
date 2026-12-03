@@ -1,5 +1,8 @@
 # 13b - Tổng quan Y văn Khoa học: Phương pháp Đánh giá Kỹ thuật Thể thao và Bóng rổ (Action Quality Assessment & Technique Critique 2019–2026)
 
+> **Cảnh báo (2026-12-02):** một lần rà soát lại không tái hiện được một số con số gắn nhãn [V] ở đây: tỷ lệ "78 % hồi quy / <12 % có phản hồi" của khảo sát Yin 2025 (arXiv 2502.02817), thông tin FineGrade, bài "T2CR", các con số 88 %/2,1x của IRIS (arXiv 2303.09097), con số Spearman/ECE của RICA2. Coi các mục đó là [U] cho tới khi mở được bài gốc; đừng trích dẫn.
+
+
 > **Mục tiêu dự án NITS:** Nhận định đúng/sai và phân loại lỗi kỹ thuật bóng rổ từ video quay bằng điện thoại theo tiêu chuẩn giáo trình thể dục (CORRECT / INCORRECT + mã lỗi cụ thể). Hệ thống đã có trích xuất pose 2D (MediaPipe / RTMPose) và bộ quy tắc luật, cần xác định **phương pháp khoa học tối ưu đã được chứng minh thực nghiệm (best proven method)** trên tập dữ liệu nhỏ (~vài trăm clip) chạy CPU.  
 > **Ký hiệu xác minh:** **[V]** = Đã mở và kiểm chứng trực tiếp trên trang bài báo / arXiv / GitHub / DOI trong phiên làm việc. **[U]** = Chưa kiểm chứng trực tiếp toàn văn (unverified). Tuyệt đối không trích dẫn bài báo giả mạo.
 
