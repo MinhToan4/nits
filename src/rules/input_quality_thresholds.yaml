@@ -1,0 +1,5 @@
+# Input-quality advisories. Source: Stage-0 stability test (2026-12-02, 14 clips, tools/analyze_stability.py):
+# 480p lost 5 evaluated criteria vs 2 at 720p; the one SAI verdict (release_extension) vanished at every degradation.
+min_height_px: {value: 720, unit: px (short side of the frame as recorded, landscape height), source: "Stage-0 stability test; 480p loses criteria"}
+min_fps: {value: 24, unit: frames per second, source: "design: timing events need >= 24 fps; 60 fps recommended (docs/20)"}
+recommended_fps: {value: 60, unit: frames per second, source: "docs/20 camera protocol"}

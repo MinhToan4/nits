@@ -1,0 +1,16 @@
+# Provisional scoring parameters (nits-weighted-v1). Not textbook values; none are calibrated.
+default_core_weight: {value: 2, unit: weight, source: "heuristic - needs calibration (ask 2-3 PE teachers to rank criteria)"}
+weights: {value: {}, unit: "check id -> weight 1..3", source: "empty: every core check uses default_core_weight"}
+sai_cap: {value: 6.9, unit: score_10, source: "design - a SAI verdict must not coexist with a good band"}
+min_coverage_for_value: {value: 0.5, unit: fraction of criterion weight, source: "design - below this the score is not graded, only the measured part is reported"}
+max_range_for_value: {value: 2.0, unit: score points, source: "design - wider range shows band only"}
+# Bands follow Thong tu 08/2021/TT-BGDDT (university scale); learner labels are a design choice.
+bands:
+  value:
+    - {min: 8.5, band: A, label_vi: "Tốt"}
+    - {min: 7.0, band: B, label_vi: "Khá"}
+    - {min: 5.5, band: C, label_vi: "Đạt"}
+    - {min: 4.0, band: D, label_vi: "Cần luyện thêm"}
+    - {min: 0.0, band: F, label_vi: "Cần luyện thêm"}
+  unit: score_10
+  source: "Thong tu 08/2021/TT-BGDDT (A 8.5-10, B 7.0-8.4, C 5.5-6.9, D 4.0-5.4, F <4.0); learner labels: design"

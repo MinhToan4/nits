@@ -1,0 +1,55 @@
+# Tên động tác (từ docs/01_taxonomy_dong_tac.md, giáo trình BAS 1107 chương 2)
+A0: Đi (không bóng)
+A1: Chạy tự nhiên
+A10: Quay người (trước/sau)
+A2: Chạy biến tốc
+A3: Chạy lùi
+A4: Chạy nghiêng
+A5: Chạy biến hướng
+A6: Nhảy 2 chân
+A7: Nhảy 1 chân (có đà)
+A8: Dừng 2 bước
+A9: Nhảy dừng
+B1: Bắt bóng 2 tay
+B2: Bắt bóng 1 tay
+C1: 2 tay trước ngực
+C2: 2 tay bật đất
+C3: 2 tay trên đầu
+C4: 2 tay dưới thấp
+C5: 1 tay trên vai
+C6: 1 tay dưới thấp
+C7: 1 tay bên mình
+C8: 1 tay bật đất
+C9: Chuyền kín (dưới tay / sau lưng / qua vai)
+D1: Dẫn tại chỗ / di chuyển (cao–thấp tay)
+D2: Đổi hướng / đổi tay (sau lưng, giữa 2 chân, trước người)
+D3: Dẫn thay đổi tốc độ
+E1: Tại chỗ 2 tay trước ngực
+E2: Tại chỗ 1 tay trên cao
+E3: Nhảy ném 1 tay
+E4: Di động 2 bước ném 1 tay trên cao (lên rổ)
+E5: 2 bước 1 tay dưới thấp
+E6: 2 bước 2 tay dưới thấp
+E7: 2 bước móc xuôi
+E8: 2 bước móc ngược
+E9: Ném móc câu
+F1: Bước chéo
+F2: Bước thuận
+G1: Tư thế chân trước-sau
+G2: Tư thế 2 chân song song
+G3: Trượt ngang
+G4: Trượt tiến
+G5: Trượt lùi
+H1: Cướp bóng – kéo về
+H2: Cướp bóng – đẩy ra
+H3: Phá bóng khỏi 2 tay
+H4: Phá bóng khi dẫn
+H5: Phá bóng khi ném rổ
+H6: Cắt bóng
+I1: Tư thế phòng thủ cao/trung bình/thấp
+I1_HIGH: Tư thế phòng thủ cao
+I1_LOW: Tư thế phòng thủ thấp
+I1_MEDIUM: Tư thế phòng thủ trung bình
+I2: Phòng thủ khi đối phương ném
+I3: Phòng thủ khi đối phương dẫn
+I4: Phòng thủ khi đột phá
