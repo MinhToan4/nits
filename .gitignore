@@ -37,3 +37,10 @@ models/ball/*.onnx
 docs/source_text/
 tools/events2_artifacts/
 tools/_c_chk*.py
+
+# khoá Roboflow (bí mật)
+tools/roboflow_key.txt
+
+# dữ liệu chạy của server
+server_data/
+*.sqlite3

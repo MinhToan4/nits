@@ -1,0 +1,21 @@
+# docker compose up -d   (needs NVIDIA Container Toolkit on the host)
+services:
+  nits:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      NITS_API_KEYS: "${NITS_API_KEYS:?set NITS_API_KEYS}"   # comma-separated per-device keys
+      POSE_MODE: performance
+      POSE_FP16: "0"          # set to 1 only after the Colab validation (docs/19) passes
+      POSE_DET_INTERVAL: "1"  # >1 only after validation
+    volumes:
+      - ./models:/app/models:ro
+      - ${POSE_WEIGHTS_DIR:-./pose_weights}:/models/pose:ro
+      - nits_data:/data
+    deploy:
+      resources:
+        reservations:
+          devices: [{driver: nvidia, count: 1, capabilities: [gpu]}]
+    restart: unless-stopped
+volumes:
+  nits_data:

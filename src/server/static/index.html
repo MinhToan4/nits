@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chấm kỹ thuật bóng rổ</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#14181f; --muted:#5b6472; --line:#dde1e7; --brand:#d9480f; --ok:#2b8a3e; --bad:#c92a2a; --warn:#b26a00; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#12151a; --card:#1b2028; --ink:#eef1f5; --muted:#9aa4b2; --line:#2c3440; --brand:#ff8a4c; --ok:#69db7c; --bad:#ff8787; --warn:#ffc078; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:640px; margin:0 auto; padding:16px; }
+  h1 { font-size:1.35rem; margin:8px 0 4px; }
+  .sub { color:var(--muted); margin:0 0 16px; font-size:.95rem; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; margin-bottom:14px; }
+  label { display:block; font-weight:600; margin:12px 0 6px; }
+  select, input[type=file], input[type=text] { width:100%; padding:10px; font-size:1rem; border:1px solid var(--line); border-radius:8px; background:var(--bg); color:var(--ink); }
+  .row { display:flex; gap:16px; flex-wrap:wrap; }
+  .row label.check { font-weight:400; display:flex; align-items:center; gap:8px; margin:8px 0; }
+  button { width:100%; margin-top:16px; padding:13px; font-size:1.05rem; font-weight:700; border:0; border-radius:10px; background:var(--brand); color:#fff; }
+  button:disabled { opacity:.55; }
+  details summary { cursor:pointer; font-weight:600; }
+  ul { padding-left:20px; margin:8px 0; }
+  .score { font-size:2.2rem; font-weight:800; line-height:1.1; }
+  .badge { display:inline-block; padding:2px 10px; border-radius:999px; font-weight:700; font-size:.9rem; border:1px solid var(--line); }
+  .DUNG { color:var(--ok); } .SAI { color:var(--bad); } .KHONG_DU_DU_LIEU { color:var(--warn); }
+  .quote { border-left:3px solid var(--line); padding-left:10px; color:var(--muted); font-size:.92rem; margin:6px 0; }
+  .muted { color:var(--muted); font-size:.9rem; }
+  .err { color:var(--bad); }
+  #stage { position:relative; line-height:0; margin-top:8px; }
+  #pv { width:100%; border-radius:8px; background:#000; touch-action:manipulation; }
+  #dot { position:absolute; width:26px; height:26px; margin:-13px 0 0 -13px; border:3px solid var(--brand); border-radius:50%; background:rgba(255,255,255,.35); pointer-events:none; }
+  .kf { width:100%; border-radius:8px; background:#000; margin-top:8px; }
+  .refbar { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin:6px 0; font-size:.92rem; }
+  .refbar select { width:auto; padding:6px; }
+  button.link { width:auto; margin-top:8px; padding:6px 12px; font-size:.9rem; background:transparent; color:var(--brand); border:1px solid var(--brand); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Chấm kỹ thuật bóng rổ</h1>
+  <p class="sub">Quay một đoạn ngắn (3–10 giây) làm một động tác, hệ thống đối chiếu với giáo trình BAS 1107.</p>
+
+  <details class="card" open>
+    <summary>Cách quay để kết quả đáng tin hơn</summary>
+    <ul>
+      <li>Đặt điện thoại cố định (chân máy), nằm ngang, không zoom.</li>
+      <li>Quay nghiêng khoảng 90° với hướng động tác, thấy toàn thân từ đầu đến bàn chân, có quả bóng.</li>
+      <li>Nếu được, chọn 1080p và 60 khung/giây; đủ sáng; chỉ một người trong khung.</li>
+      <li>Muốn kiểm tra bàn tay: quay thêm một đoạn cận cảnh tay.</li>
+    </ul>
+  </details>
+
+  <form id="f" class="card">
+    <label for="action">Động tác</label>
+    <select id="action" required></select>
+
+    <label for="file">Video</label>
+    <input id="file" type="file" accept="video/*" required>
+
+    <div id="pick" hidden>
+      <p class="muted">Trong khung có nhiều người? Chạm vào người cần chấm (bỏ qua nếu chỉ có một người).</p>
+      <div id="stage"><video id="pv" muted playsinline preload="auto"></video><span id="dot" hidden></span></div>
+      <button type="button" id="clear" class="link" hidden>Bỏ chọn</button>
+    </div>
+
+    <label for="hand">Bạn ném/dẫn bằng tay nào?</label>
+    <select id="hand"><option value="">Chưa chọn</option><option value="phai">Tay phải</option><option value="trai">Tay trái</option></select>
+
+    <div class="row">
+      <label class="check"><input id="straight" type="checkbox"> Điện thoại đặt thẳng, không nghiêng</label>
+      <label class="check"><input id="one" type="checkbox"> Trong khung chỉ có một người và bóng của người đó</label>
+    </div>
+
+    <label for="side">Quay ngang: người hướng về phía nào của màn hình? (bỏ qua nếu quay chính diện)</label>
+    <select id="side"><option value="">Không áp dụng</option><option value="trai">Bên trái</option><option value="phai">Bên phải</option></select>
+
+    <label for="key">Khoá truy cập (nếu máy chủ yêu cầu)</label>
+    <input id="key" type="text" autocomplete="off" placeholder="Để trống nếu không có">
+
+    <button id="go" type="submit">Gửi và chấm</button>
+    <p id="state" class="muted" role="status" aria-live="polite"></p>
+  </form>
+
+  <section id="out" hidden></section>
+  <p class="muted">Kết quả là ước lượng từ khung xương, bản thử nghiệm, chưa thay thế giáo viên. Video được xoá khỏi máy chủ ngay sau khi xử lý.</p>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const headers = () => (($("key").value || localStorage.getItem("nits_key")) ? { "X-API-Key": $("key").value || localStorage.getItem("nits_key") } : {});
+
+fetch("/v1/meta").then((r) => r.json()).then((m) => {
+  $("action").innerHTML = m.actions.map((a) => `<option value="${esc(a.code)}">${esc(a.code)} · ${esc(a.name_vi)}</option>`).join("");
+  const saved = localStorage.getItem("nits_action"); if (saved) $("action").value = saved;
+}).catch(() => { $("state").textContent = "Không kết nối được máy chủ."; });
+
+let subject = null;   // {x, y} as fractions of the video frame
+function setSubject(p) {
+  subject = p;
+  $("dot").hidden = $("clear").hidden = !p;
+  if (p) { $("dot").style.left = p.x * 100 + "%"; $("dot").style.top = p.y * 100 + "%"; }
+}
+$("file").addEventListener("change", () => {
+  setSubject(null);
+  const f = $("file").files[0];
+  if (!f) { $("pick").hidden = true; return; }
+  const pv = $("pv");
+  currentURL = URL.createObjectURL(f);
+  pv.src = currentURL;
+  pv.onloadeddata = () => { try { pv.currentTime = 0.05; } catch (e) { /* first frame is fine */ } $("pick").hidden = false; };
+});
+$("pv").addEventListener("click", (e) => {
+  const r = $("pv").getBoundingClientRect();
+  setSubject({ x: Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)), y: Math.min(1, Math.max(0, (e.clientY - r.top) / r.height)) });
+});
+$("clear").addEventListener("click", () => setSubject(null));
+
+// ---- key-frame overlay: the learner's frame with skeleton, optional expert example ghost ----
+const EDGES = [[0,1],[0,2],[1,3],[2,4],[5,6],[5,7],[7,9],[6,8],[8,10],[5,11],[6,12],[11,12],[11,13],[13,15],[12,14],[14,16]];
+let currentURL = "", frames = [], refData = null;
+const mid = (a, b) => (a && b ? [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2] : null);
+
+async function loadReference(action) {
+  try { const r = await fetch("/v1/reference/" + encodeURIComponent(action)); refData = r.ok ? await r.json() : null; }
+  catch (e) { refData = null; }
+}
+function drawSkeleton(ctx, pts, color, dashed) {
+  ctx.save(); ctx.strokeStyle = color; ctx.fillStyle = color; ctx.lineWidth = 3; ctx.setLineDash(dashed ? [7, 5] : []);
+  EDGES.forEach(([a, b]) => { if (pts[a] && pts[b]) { ctx.beginPath(); ctx.moveTo(...pts[a]); ctx.lineTo(...pts[b]); ctx.stroke(); } });
+  pts.forEach((p) => { if (p) { ctx.beginPath(); ctx.arc(p[0], p[1], 4, 0, 7); ctx.fill(); } });
+  ctx.restore();
+}
+function paintFrame(box) {
+  const visual = frames[+box.dataset.i], canvas = box.querySelector("canvas");
+  const v = document.createElement("video");
+  v.muted = true; v.playsInline = true; v.preload = "auto"; v.src = currentURL;
+  v.onloadeddata = () => { v.currentTime = Math.min(visual.t_seconds || 0, Math.max(0, (v.duration || 1) - 0.01)); };
+  v.onseeked = () => {
+    const W = Math.min(720, v.videoWidth), H = Math.round(W * v.videoHeight / v.videoWidth);
+    canvas.width = W; canvas.height = H;
+    const base = document.createElement("canvas"); base.width = W; base.height = H;
+    base.getContext("2d").drawImage(v, 0, 0, W, H);
+    const px = visual.skeleton.map((j) => (j ? [j[0] * W, j[1] * H] : null));
+    const bar = box.querySelector(".refbar"), on = box.querySelector(".refon"), sel = box.querySelector(".refphase"), flip = box.querySelector(".refflip");
+    const redraw = () => {
+      const ctx = canvas.getContext("2d"); ctx.drawImage(base, 0, 0);
+      if (on && on.checked && refData) {
+        const hip = mid(px[11], px[12]), sh = mid(px[5], px[6]);
+        const ph = refData.examples[0].phases[+sel.value];
+        if (hip && sh && ph) {
+          const torso = Math.hypot(sh[0] - hip[0], sh[1] - hip[1]), sign = flip.checked ? -1 : 1;
+          drawSkeleton(ctx, ph.skeleton.map((j) => (j ? [hip[0] + sign * j[0] * torso, hip[1] + j[1] * torso] : null)), "#22b8cf", true);
+        }
+      }
+      drawSkeleton(ctx, px, "#ff8a4c", false);
+    };
+    if (bar && refData) {
+      bar.hidden = false;
+      sel.innerHTML = refData.examples[0].phases.map((p, i) => `<option value="${i}">${esc(p.name_vi)}</option>`).join("");
+      [on, sel, flip].forEach((el) => el.addEventListener("change", redraw));
+    }
+    redraw();
+  };
+}
+function frameBlock(item) {
+  if (!item || !item.visual) return "";
+  frames.push(item.visual);
+  return `<div class="kfbox" data-i="${frames.length - 1}"><canvas class="kf"></canvas>
+    <div class="refbar" hidden><label><input type="checkbox" class="refon"> Chồng tư thế mẫu</label>
+      <select class="refphase" aria-label="Pha của động tác mẫu"></select>
+      <label><input type="checkbox" class="refflip"> Lật trái-phải</label></div></div>`;
+}
+
+function render(r) {
+  frames = [];
+  const s = r.score || {}, fb = r.feedback || {};
+  const verdict = { DUNG: "ĐÚNG theo các tiêu chí đã đo", SAI: "CÓ LỖI ở tiêu chí đã đo", KHONG_DU_DU_LIEU: "CHƯA ĐỦ DỮ LIỆU" }[r.verdict] || r.verdict;
+  let h = `<div class="card"><span class="badge ${esc(r.verdict)}">${esc(verdict)}</span>`;
+  if (s.display === "value") h += `<div class="score">${esc(s.value_10)}/10 <span class="muted">· ${esc(s.band_vi)}</span></div>`;
+  else if (s.display === "band_only") h += `<div class="score">${esc(s.band_vi)}</div>`;
+  h += `<p>${esc(s.summary_vi || "")}</p>`;
+  if (s.range_10) h += `<p class="muted">Khoảng điểm có thể: ${esc(s.range_10[0])}–${esc(s.range_10[1])} (phần chưa đo không được tính).${s.withheld_reason ? " " + esc(s.withheld_reason) + "." : ""}</p>`;
+  h += `<p class="muted">${esc(r.message_vi || "")}</p></div>`;
+  const corr = (c, title) => c ? `<div class="card"><strong>${title}</strong><p>${esc(c.cue_vi)}</p>${c.measured_vi ? `<p class="muted">${esc(c.measured_vi)}</p>` : ""}${(c.fix_vi || []).length ? `<p><strong>Cách sửa theo giáo trình:</strong></p><ul>${c.fix_vi.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}${frameBlock(c)}${c.textbook_quote_vi ? `<div class="quote">Giáo trình: ${esc(c.textbook_quote_vi)}</div>` : ""}</div>` : "";
+  h += corr(fb.primary, "Nên sửa trước");
+  (fb.secondary || []).forEach((c) => (h += corr(c, "Sau đó")));
+  if (fb.positive) h += `<div class="card"><strong>Làm tốt</strong><p>${esc(fb.positive.text_vi)}</p>${frameBlock(fb.positive)}</div>`;
+  if ((fb.recapture_tips || []).length) h += `<div class="card"><strong>Để kiểm tra được nhiều tiêu chí hơn</strong><ul>${fb.recapture_tips.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></div>`;
+  if (refData && frames.length) h += `<p class="muted">Tư thế mẫu (nét đứt): ${esc(refData.note_vi)} Nguồn: ${esc(refData.source)}.</p>`;
+  $("out").innerHTML = h; $("out").hidden = false; $("out").scrollIntoView({ behavior: "smooth" });
+  $("out").querySelectorAll(".kfbox").forEach(paintFrame);
+}
+
+$("f").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const file = $("file").files[0]; if (!file) return;
+  $("go").disabled = true; $("out").hidden = true; $("state").className = "muted";
+  $("state").textContent = "Đang tải video lên…";
+  localStorage.setItem("nits_action", $("action").value);
+  if ($("key").value) localStorage.setItem("nits_key", $("key").value);
+  const fd = new FormData();
+  fd.append("file", file); fd.append("action", $("action").value);
+  if ($("hand").value) fd.append("tay_nem", $("hand").value);
+  if ($("straight").checked) fd.append("camera_thang", "true");
+  if ($("one").checked) fd.append("mot_nguoi", "true");
+  if ($("side").value) fd.append("goc_ben", $("side").value);
+  if (subject) { fd.append("subject_x", subject.x); fd.append("subject_y", subject.y); }
+  try {
+    const key = (crypto.randomUUID && crypto.randomUUID()) || String(Date.now());
+    const sub = await fetch("/v1/jobs", { method: "POST", body: fd, headers: { ...headers(), "Idempotency-Key": key } });
+    if (!sub.ok) throw new Error((await sub.json().catch(() => ({}))).detail || "Gửi không thành công");
+    const { job_id } = await sub.json();
+    $("state").textContent = "Đang phân tích…";
+    for (let i = 0; i < 300; i++) {
+      await new Promise((r) => setTimeout(r, 1500));
+      const st = await (await fetch("/v1/jobs/" + job_id, { headers: headers() })).json();
+      if (st.status === "done") { $("state").textContent = "Xong."; await loadReference($("action").value); render(st.result); return; }
+      if (st.status === "failed") throw new Error(st.error || "Xử lý lỗi");
+    }
+    throw new Error("Quá thời gian chờ");
+  } catch (err) { $("state").className = "err"; $("state").textContent = "Lỗi: " + err.message; }
+  finally { $("go").disabled = false; }
+});
+</script>
+</body>
+</html>
