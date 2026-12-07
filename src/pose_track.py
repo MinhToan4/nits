@@ -44,6 +44,7 @@ selection_margin: {value: 0.25, unit: relative score margin, source: heuristic -
 minimum_track_seconds: {value: 0.5, unit: seconds, source: heuristic - needs calibration}
 excursion_percentile_low: {value: 10, unit: percentile, source: heuristic - needs calibration}
 excursion_percentile_high: {value: 90, unit: percentile, source: heuristic - needs calibration}
+tap_window_seconds: {value: 1.0, unit: seconds after first detection a tapped person may first appear, source: heuristic - needs calibration}
 """
 SETTINGS = yaml.safe_load(CONFIG_YAML)
 C = {k: v['value'] for k, v in SETTINGS.items()}
@@ -429,14 +430,19 @@ def select_subject(frame, kp, sc, box, fps, width, height, n_frames, *, initial_
     chosen = ranking[0] if ranking else None
     reasons = []
     if initial_point is not None:
-        # Seed only at the first detected frame; never retarget a later passerby.
+        # The tap refers to the opening frames. Tracks that begin within tap_window_seconds of the first
+        # detection are eligible (the tapped person may be detected a few frames after someone else);
+        # later arrivals (passers-by) never are. Distance is measured at each track's first observation.
         first = min((tr['frames'][0] for tr in tracks), default=None)
-        eligible = [(np.linalg.norm(tr['observations'][0]['k'][TORSO].mean(0)-initial_point)/tr['observations'][0]['size'], i)
-                    for i, tr in enumerate(tracks) if tr['frames'][0] == first and tr['observations'][0]['torso_measured']]
-        eligible = [(d,i) for d,i in eligible if d <= C['max_jump']]
-        chosen = min(eligible)[1] if eligible else None
+        window = round(C['tap_window_seconds']*fps)
+        eligible = [(np.linalg.norm(tr['observations'][0]['k'][TORSO].mean(0)-initial_point)/tr['observations'][0]['size'],
+                     tr['frames'][0], i)
+                    for i, tr in enumerate(tracks)
+                    if tr['frames'][0] - first <= window and tr['observations'][0]['torso_measured']]
+        eligible = [e for e in eligible if e[0] <= C['max_jump']]
+        chosen = min(eligible)[2] if eligible else None
         if chosen is None:
-            reasons.append('initial_point has no nearby observed torso at first detection')
+            reasons.append('initial_point has no nearby observed torso in the opening frames')
     elif chosen is not None:
         if metrics[chosen]['score'] <= 0:
             reasons.append('no motion above noise floor; intended actor unknown')

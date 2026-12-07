@@ -15,7 +15,7 @@ from pathlib import Path
 
 import yaml
 
-SCHEMA_VERSION = "1.1"
+SCHEMA_VERSION = "1.2"   # 1.2: criteria status "near_threshold" (+ near_threshold details)
 SCHEME = "nits-weighted-v1"
 _WEIGHTS = yaml.safe_load(Path(__file__).with_name("rules").joinpath(
     "score_weights.yaml").read_text(encoding="utf-8"))
@@ -44,9 +44,12 @@ def score_result(result, weights=None):
             continue                                     # diagnostics never enter the score
         status = item.get("status")
         s = 1.0 if status == "pass" else 0.0 if status == "fail" else None
+        near = item.get("near_threshold") if s is None else None
         criteria.append(dict(
             id=key, tier=item.get("tier", "P"), core=True, weight=_weight(key, weights),
-            status=("pass" if s == 1.0 else "fail" if s == 0.0 else "not_observable"),
+            status=("pass" if s == 1.0 else "fail" if s == 0.0 else
+                    "near_threshold" if near else "not_observable"),
+            near_threshold=near,
             s=s, value=item.get("value"), frame=item.get("frame"),
             reason_not_observed=item.get("reason") if s is None else None,
             textbook_lines=item.get("textbook_lines")))

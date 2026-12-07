@@ -186,6 +186,7 @@ function render(r) {
   h += corr(fb.primary, "Nên sửa trước");
   (fb.secondary || []).forEach((c) => (h += corr(c, "Sau đó")));
   if (fb.positive) h += `<div class="card"><strong>Làm tốt</strong><p>${esc(fb.positive.text_vi)}</p>${frameBlock(fb.positive)}</div>`;
+  if ((fb.near_threshold || []).length) h += `<div class="card"><strong>Sát ngưỡng (chưa kết luận)</strong><ul>${fb.near_threshold.map((n) => `<li>${esc(n.text_vi)}</li>`).join("")}</ul></div>`;
   if ((fb.recapture_tips || []).length) h += `<div class="card"><strong>Để kiểm tra được nhiều tiêu chí hơn</strong><ul>${fb.recapture_tips.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></div>`;
   if (refData && frames.length) h += `<p class="muted">Tư thế mẫu (nét đứt): ${esc(refData.note_vi)} Nguồn: ${esc(refData.source)}.</p>`;
   $("out").innerHTML = h; $("out").hidden = false; $("out").scrollIntoView({ behavior: "smooth" });

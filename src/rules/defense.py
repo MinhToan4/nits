@@ -10,6 +10,7 @@ from scipy.signal import find_peaks, savgol_filter
 import yaml
 
 from .verdict import apply_verdict
+from .borderline import BANDS, STRAIGHT_CEILING, near_threshold, reason as near_reason
 from .event_checks import enrich, CITATIONS
 from .defense_events import enrich_sliding
 
@@ -100,8 +101,28 @@ def judge_defense(kp2d, conf, fps, action, *, extras=None):
             unknown(key, 'Insufficient confident nondegenerate projected landmarks for this check')
             return
         # Require a contiguous failure, never bridge missing observations.
-        failures = [(a, b) for a, b in _runs(mask & bad)
-                    if b-a >= np.ceil(fps * LIMIT['failure_duration'])]
+        def sustained(flags):
+            return [(a, b) for a, b in _runs(mask & flags) if b-a >= np.ceil(fps * LIMIT['failure_duration'])]
+        failures = sustained(bad)
+        band = BANDS.get(threshold)
+        if band:
+            # Angles within the 2D measurement-error band of the threshold are not graded (borderline_thresholds.yaml).
+            clear = (np.abs(values - LIMIT[threshold]) >= band) | (values >= STRAIGHT_CEILING)
+            loose, failures = failures, sustained(bad & clear)
+            centre = float(np.median(values[mask]))
+            near = None
+            if loose and not failures:
+                f0 = loose[0][0]
+                near = near_threshold(values[f0], threshold, LIMIT[threshold])
+                frame0 = f0
+            elif not loose:
+                near = near_threshold(centre, threshold, LIMIT[threshold])
+                frame0 = int(np.flatnonzero(mask)[0])
+            if near:
+                checks[key] = dict(status='unknown', reason=near_reason(near), value=float(near['value']),
+                                   frame=int(frame0), near_threshold=near)
+                metrics[key] = dict(median=centre, unit=THRESHOLDS[threshold]['unit'])
+                return
         frame = failures[0][0] if failures else int(np.flatnonzero(mask)[0])
         value = float(values[frame])
         checks[key] = dict(status='fail' if failures else 'pass', value=value, frame=int(frame))

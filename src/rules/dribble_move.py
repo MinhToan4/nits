@@ -10,6 +10,7 @@ from scipy.signal import find_peaks, savgol_filter
 import yaml
 
 from .verdict import apply_verdict
+from .borderline import near_threshold, reason as near_reason
 from .event_checks import enrich
 
 
@@ -51,6 +52,15 @@ CORE_CHECKS = {
     "A9": ("jump_stop", "knee_flexion", "balance", "post_stop_sway"),
     "A10": ("pivot", "knee_flexion", "bobbing", "balance", "pivot_foot_drift"),
 }
+
+
+def _check_frame(frame, offset=0):
+    """Frame index a check was measured at (None when the rule has no single frame)."""
+    try:
+        f = float(frame)
+    except (TypeError, ValueError):
+        return None
+    return int(offset + f) if f == f else None
 
 
 def _angle(a, b, c):
@@ -101,7 +111,13 @@ def judge(kp2d, conf, fps, action, *, segment=None, tier="P", pivot_foot=None, e
         q["checks"][rule] = dict(status="unknown", reason=reason)
 
     def check(rule, code=None, value=0., limit=None, bad=False, frame=0, detail=""):
-        q["checks"][rule] = dict(status="fail" if bad else "pass", value=float(value))
+        near = near_threshold(value, limit, THRESHOLDS[limit]["value"]) if limit in THRESHOLDS else None
+        if near:
+            q["checks"][rule] = dict(status="unknown", reason=near_reason(near), value=float(value),
+                                     frame=_check_frame(frame, begin), near_threshold=near)
+            return
+        q["checks"][rule] = dict(status="fail" if bad else "pass", value=float(value),
+                                 frame=_check_frame(frame, begin))
         if bad:
             out["errors"].append(dict(code=code, name_vi=ERROR_NAMES.get(code, detail), frame=int(begin + frame),
                                       value=float(value), threshold=THRESHOLDS[limit].copy(),

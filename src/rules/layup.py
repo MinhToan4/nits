@@ -12,6 +12,7 @@ import numpy as np
 import yaml
 
 from .verdict import apply_verdict
+from .borderline import near_threshold, reason as near_reason
 from .event_checks import enrich
 from src.action_window import action_windowed
 
@@ -46,6 +47,15 @@ NAMES = {
     "F1b": "Chân trụ nhấc trước khi bóng rời (proxy)",
     "F2b": "Chân trụ nhấc trước khi bóng rời (proxy)",
 }
+
+
+def _check_frame(frame, offset=0):
+    """Frame index a check was measured at (None when the rule has no single frame)."""
+    try:
+        f = float(frame)
+    except (TypeError, ValueError):
+        return None
+    return int(offset + f) if f == f else None
 
 
 @action_windowed
@@ -103,7 +113,13 @@ def judge(kp2d, conf, fps, action, *, events=None, extras=None, _action_window=N
             unknown(rule, "Measurement available but taxonomy has no corresponding error for this variant", tier)
             m[rule + "_observed"] = float(value)
             return
-        q["checks"][rule] = dict(status="fail" if bad else "pass", value=float(value), tier=tier)
+        near = near_threshold(value, limit, THRESHOLDS[limit]["value"]) if limit in THRESHOLDS else None
+        if near:
+            q["checks"][rule] = dict(status="unknown", reason=near_reason(near), tier=tier, value=float(value),
+                                     frame=_check_frame(frame), near_threshold=near)
+            return
+        q["checks"][rule] = dict(status="fail" if bad else "pass", value=float(value), tier=tier,
+                                 frame=_check_frame(frame))
         if bad:
             out["errors"].append(dict(code=code, name_vi=NAMES[code], frame=int(frame),
                                       value=float(value), threshold=THRESHOLDS[limit].copy(),

@@ -1,0 +1,23 @@
+# Near-threshold ("gần ngưỡng") band for 2D joint-angle criteria.
+# A measured angle within +-band of its threshold is NOT graded pass/fail: the difference is inside the
+# known measurement error of single-camera 2D pose, so the criterion is reported as near_threshold.
+# Bands are set from published 2D markerless-pose errors (side view); see docs/22_nang_cap_mo_hinh.md section 3:
+#   knee/hip  MAE 4-6 deg  (Stenum et al. 2021 PLoS Comput Biol; Washabaugh et al. 2022 Gait Posture)
+#   elbow     MAE ~9-10 deg, largest of the joints in sport movements (Fukushima et al. 2024 Sports Eng)
+# Only thresholds listed here get a band; every 'degree' threshold used by a check must be listed or excluded
+# (tests/test_borderline.py enforces this).
+knee:
+  band: {value: 7.0, unit: degree, source: "literature: 2D knee angle MAE 5.1-5.6 deg side view (Stenum 2021; Washabaugh 2022)"}
+  thresholds: [prep_knee_max, hook_knee, upright_knee, knee_high, knee_medium, knee_low, knee_max]
+elbow:
+  band: {value: 10.0, unit: degree, source: "literature: 2D elbow angle error ~9-10 deg in sport movements (Fukushima 2024)"}
+  thresholds: [release_angle, free_arm_extended, running_arm_angle, extension]
+trunk:
+  band: {value: 6.0, unit: degree, source: "literature: 2D hip/trunk angle MAE 3.7-4.0 deg side view plus margin (Stenum 2021; Washabaugh 2022)"}
+  thresholds: [max_lean, body_angle_min]
+# A limb measured at >= straight_ceiling degrees is (near-)collinear. A straight limb projects as a straight
+# line from ANY camera view, so the view-dependent part of the 2D error vanishes there; such values are graded
+# normally (otherwise 'knees locked straight' could never be reported against a 175 deg high-stance limit).
+straight_ceiling: {value: 178.0, unit: degree, source: "geometry: projection preserves collinearity; heuristic margin for keypoint noise"}
+# Degree thresholds deliberately WITHOUT a band: they are differences/excursions, not absolute joint angles.
+excluded: [angle_excursion]

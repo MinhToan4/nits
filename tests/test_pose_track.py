@@ -325,3 +325,23 @@ def test_cached_body_loads_once_per_configuration(monkeypatch):
     monkeypatch.setenv('POSE_MODE', 'performance')      # configuration change -> reload
     assert pt.cached_body() is not a and len(calls) == 2
     pt._BODY_CACHE.clear()
+
+
+def test_initial_point_selects_person_detected_a_few_frames_late(monkeypatch):
+    # Bystander is detected from frame 0; the tapped actor only from frame 3 (e.g. blur/occlusion).
+    n = 20
+    install_video(monkeypatch, n)
+    seq = [[person(300)] + ([person(700+2*t, size=80)] if t >= 3 else []) for t in range(n)]
+    out = pt.extract_subject('fake', body=sequence_body(seq), refine=False, initial_point=(700, 200))
+    x = out['kp17'][:, 11:13, 0].mean(1)
+    assert np.isnan(x[:3]).all()
+    np.testing.assert_allclose(x[3:], 700+2*np.arange(3, n))
+
+
+def test_initial_point_ignores_late_passerby(monkeypatch):
+    # Only a person entering after the tap window exists near the tap: nothing is selected.
+    n = 60
+    install_video(monkeypatch, n)
+    seq = [[person(300)] + ([person(700, size=80)] if t >= 45 else []) for t in range(n)]
+    out = pt.extract_subject('fake', body=sequence_body(seq), refine=False, initial_point=(700, 200))
+    assert np.isnan(out['kp17']).all()

@@ -11,6 +11,7 @@ import yaml
 
 from .judge import _angle
 from .verdict import apply_verdict
+from .borderline import near_threshold, reason as near_reason
 from .event_checks import enrich
 
 
@@ -77,6 +78,11 @@ def judge_chest_shot(kp2d, conf, fps, action="E1", *, extras=None):
 
     def check(key, value, threshold, bad, frame, detail):
         lines = LINES[key]
+        near = near_threshold(value, threshold, THRESHOLDS[threshold]["value"]) if threshold in THRESHOLDS else None
+        if near:
+            q["checks"][key] = dict(status="unknown", reason=near_reason(near), value=float(value),
+                                    frame=int(frame), textbook_lines=lines, near_threshold=near)
+            return
         q["checks"][key] = dict(status="fail" if bad else "pass", value=float(value),
                                 frame=int(frame), textbook_lines=lines)
         if bad:

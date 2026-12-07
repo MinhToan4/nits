@@ -110,10 +110,21 @@ def test_profile_straight_knees(action):
 def test_i1_height_is_not_guessed():
     p, c, fps = make_slide(profile=True)
     # A slightly bent high stance is legitimate for unqualified I1.
-    p[:, 13, 0] -= 39
-    p[:, 14, 0] -= 39
+    p[:, 13, 0] -= 45          # knee ~156 deg: clearly outside the +-7 deg band around the 145 deg low-stance limit
+    p[:, 14, 0] -= 45
     assert judge_defense(p, c, fps, 'I1')['verdict'] != 'SAI'
     assert judge_defense(p, c, fps, 'I1_LOW')['verdict'] == 'SAI'
+
+
+def test_knee_inside_measurement_band_is_not_graded():
+    # ~146 deg against the 145 deg low-stance limit: inside 2D angle error (borderline_thresholds.yaml).
+    p, c, fps = make_slide(profile=True)
+    p[:, 13, 0] -= 39
+    p[:, 14, 0] -= 39
+    r = judge_defense(p, c, fps, 'I1_LOW')
+    knee = r['quality']['checks']['knee']
+    assert r['verdict'] != 'SAI'
+    assert knee['status'] == 'unknown' and knee['near_threshold']['threshold'] == 145.0
 
 
 def test_frontal_knees_not_used_as_flexion():

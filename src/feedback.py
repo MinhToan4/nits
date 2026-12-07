@@ -87,6 +87,16 @@ def build_feedback(result, *, max_corrections=2):
         topic = _NAMES.get(f"{result.get('action')}/{c['id']}") or c["id"]
         positive = dict(criterion=c["id"], text_vi=f"Đã đo và đạt yêu cầu ở mục: «{topic}»",
                         frame=c.get("frame"), textbook_lines=c.get("textbook_lines"))
+    # Measured, but inside the 2D angle error band of the threshold: say so honestly, never call it an error.
+    near = []
+    for c in criteria:
+        if c["status"] == "near_threshold" and c.get("near_threshold"):
+            n = c["near_threshold"]
+            topic = _NAMES.get(f"{result.get('action')}/{c['id']}") or c["id"]
+            near.append(dict(criterion=c["id"], frame=c.get("frame"), textbook_lines=c.get("textbook_lines"),
+                             text_vi=(f"«{topic}»: đo được {n['value']:.0f}°, ngưỡng {n['threshold']:.0f}° "
+                                      f"± {n['band']:.0f}° (sai số đo góc từ video). Sát ngưỡng nên chưa kết luận; "
+                                      "hãy làm lại 3–5 lần để so sánh.")))
     tiers = sorted({c["tier"] for c in criteria if c["status"] == "not_observable"})
     tips = list(result.get("quality", {}).get("input", {}).get("advisories_vi", []))
     tips += [RECAPTURE[t] for t in tiers if t in RECAPTURE]
@@ -94,6 +104,7 @@ def build_feedback(result, *, max_corrections=2):
         primary=correction(picked[0]) if picked else None,
         secondary=[correction(c) for c in picked[1:]],
         positive=positive,
+        near_threshold=near,
         suppressed=[dict(criterion=c["id"], reason="lower_priority") for c in suppressed],
         recapture_tips=tips, llm_used=False, template_id="vi-v1")
     result["feedback"] = block

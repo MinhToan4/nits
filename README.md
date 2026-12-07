@@ -175,9 +175,9 @@ Kết quả là một JSON (đã rút gọn):
 | `evidence_level` | mức bằng chứng, bị chặn bởi độ phủ thấp nhất |
 | `unchecked[]` | tiêu chí chưa kiểm tra được và lý do |
 | `message_vi` | câu giải thích cho người dùng, nói rõ phạm vi của kết luận |
-| `schema_version` | phiên bản lược đồ kết quả (hiện `1.1`) |
+| `schema_version` | phiên bản lược đồ kết quả (hiện `1.2`) |
 | `score` | điểm `nits-weighted-v1`: `value_10`, `range_10`, `band_vi`, `display` (`value`, `band_only`, `coverage_low`, `withheld`), `summary_vi`. Tiêu chí không quan sát được **không** bị tính 0; độ phủ dưới 50 % thì không xếp loại. Điểm là bản thử nghiệm chưa hiệu chỉnh (`provisional_uncalibrated`) |
-| `criteria[]` | từng tiêu chí cốt lõi: `id`, `tier`, `weight`, `status` (`pass`, `fail`, `not_observable`), `value`, `textbook_lines` |
+| `criteria[]` | từng tiêu chí cốt lõi: `id`, `tier`, `weight`, `status` (`pass`, `fail`, `near_threshold` = góc đo nằm trong sai số đo quanh ngưỡng nên chưa kết luận, `not_observable`), `value`, `textbook_lines` |
 | `feedback` | gợi ý dạy: một lỗi chính, tối đa một lỗi phụ, một điểm làm tốt có thật, hướng dẫn quay lại cho phần chưa đo được (dựng từ mẫu + số đo + trích giáo trình, không dùng mô hình ngôn ngữ). Mỗi lỗi có `fix_vi` = **phương pháp sửa chữa nguyên văn giáo trình** (nếu giáo trình có) và `visual` = khung xương của người tập ở khung hình đó (toạ độ theo tỉ lệ khung) để app vẽ chồng lên video |
 
 **Chính sách phán quyết** (`src/rules/verdict.py`): `SAI` nếu bất kỳ tiêu chí cốt lõi nào đã đánh giá mà không đạt. `DUNG` nếu không có tiêu chí nào không đạt **và** độ phủ khung xương đủ ngưỡng. Còn lại là `KHONG_DU_DU_LIEU`. `DUNG` nghĩa là "các tiêu chí đo được đều đạt", không phải đảm bảo toàn bộ kỹ thuật.
@@ -257,7 +257,7 @@ Lưu ý: dòng "14 clip mẫu công khai" chỉ cho biết hệ thống không b
 | `data/*.json` | nhãn do người dùng gán (vị trí bóng, sự kiện) cho các bộ chấm |
 | `COLAB_HUONG_DAN.md` | hướng dẫn dùng Google Colab |
 
-Tài liệu đáng đọc: `docs/19_gpu_server_plan.md` (GPU, server, số đo tốc độ), `docs/20_cham_diem_va_day_hoc.md` (chấm điểm và dạy), `docs/01_taxonomy_dong_tac.md` (động tác), `docs/16_ball_tracking.md` (bóng), `docs/14_events.md` (sự kiện), `docs/10_traceability.md` (truy vết giáo trình), `docs/18_mobile_roadmap.md` (lộ trình di động).
+Tài liệu đáng đọc: `docs/22_nang_cap_mo_hinh.md` (thử mô hình mới, đối chiếu bài báo, vùng gần ngưỡng), `docs/19_gpu_server_plan.md` (GPU, server, số đo tốc độ), `docs/20_cham_diem_va_day_hoc.md` (chấm điểm và dạy), `docs/01_taxonomy_dong_tac.md` (động tác), `docs/16_ball_tracking.md` (bóng), `docs/14_events.md` (sự kiện), `docs/10_traceability.md` (truy vết giáo trình), `docs/18_mobile_roadmap.md` (lộ trình di động).
 
 ## 11. Chạy nặng trên Colab
 

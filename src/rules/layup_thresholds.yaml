@@ -11,6 +11,7 @@ event_window: {value: 0.8, unit: s, source: "heuristic - needs calibration"}
 hook_window: {value: 0.5, unit: s, source: "heuristic - needs calibration"}
 jump_height: {value: 0.18, unit: torso, source: "heuristic - needs calibration"}
 apex_lag: {value: 0.17, unit: s, source: "heuristic - needs calibration"}
+# literature (min_flight): lenient: layup COM rise 0.34 m (Alkhalaf, Pain & Hiley 2025, Appl Sci 15:3847) implies ~0.5 s flight
 min_flight: {value: 0.2, unit: s, source: "heuristic - needs calibration"}
 max_lean: {value: 35.0, unit: degree, source: "heuristic - needs calibration"}
 knee_parallel: {value: 0.25, unit: torso, source: "heuristic - needs calibration"}

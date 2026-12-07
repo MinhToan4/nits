@@ -10,6 +10,7 @@ from scipy.signal import savgol_filter
 import yaml
 
 from .verdict import apply_verdict
+from .borderline import near_threshold, reason as near_reason
 from .event_checks import enrich, CITATIONS
 from src.action_window import action_windowed
 
@@ -49,6 +50,15 @@ NAMES = {
     "E3_preparation": "Tư thế chuẩn bị chưa đúng",
     "E3_arm_raise": "Tay ném chưa đưa lên vùng đầu",
 }
+
+
+def _check_frame(frame, offset=0):
+    """Frame index a check was measured at (None when the rule has no single frame)."""
+    try:
+        f = float(frame)
+    except (TypeError, ValueError):
+        return None
+    return int(offset + f) if f == f else None
 
 
 def _angle(a, b, c):
@@ -119,7 +129,12 @@ def judge(kp2d, conf, fps, action, *, extras=None, _action_window=None):
         return result
 
     def check(rule, code, value, limit, bad, frame, evidence):
-        q["checks"][rule] = dict(status="fail" if bad else "pass", value=float(value))
+        near = near_threshold(value, limit, THRESHOLDS[limit]["value"]) if limit in THRESHOLDS else None
+        if near:
+            q["checks"][rule] = dict(status="unknown", reason=near_reason(near), value=float(value),
+                                     frame=_check_frame(frame), near_threshold=near)
+            return
+        q["checks"][rule] = dict(status="fail" if bad else "pass", value=float(value), frame=_check_frame(frame))
         if bad:
             out["errors"].append(dict(code=code, name_vi=NAMES[code], frame=int(frame),
                                       value=float(value), threshold=THRESHOLDS[limit].copy(),

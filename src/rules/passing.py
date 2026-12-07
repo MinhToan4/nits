@@ -10,6 +10,7 @@ from scipy.signal import savgol_filter
 import yaml
 
 from .verdict import apply_verdict
+from .borderline import near_threshold, reason as near_reason
 from .event_checks import enrich
 
 
@@ -168,6 +169,11 @@ def _judge(kp2d, conf, fps, action, specs, thresholds, extras=None):
 
     def check(key, value, limit, bad, frame, detail):
         entry = spec[key]
+        near = near_threshold(value, limit, thresholds[limit]["value"]) if limit in thresholds else None
+        if near:
+            checks[key] = dict(status="unknown", reason=near_reason(near), value=float(value), frame=int(frame),
+                               textbook_lines=entry["textbook_lines"], tier=entry["tier"], near_threshold=near)
+            return
         item = dict(status="fail" if bad else "pass", value=float(value), frame=int(frame),
                     threshold=thresholds[limit].copy(), textbook_lines=entry["textbook_lines"],
                     detail=detail, tier=entry["tier"])
